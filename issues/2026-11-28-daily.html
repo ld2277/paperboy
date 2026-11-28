@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, November 28, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, November 28, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">A three-and-a-half-hour session closed the S&amp;P 500&#x27;s best week since April 2025 — and after the bell, regulators shut a $5.9bn bank.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Anthropic&#x27;s closing exhibits put the Class T directors beyond a change-of-control trigger</h2>
+<p class="field">What happened</p><p>Three exhibits to Anthropic's closing 8-K, unread until this run, are now on the record. <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit103-closing8xk.htm" target="_blank" rel="noopener">EX-10.3</a>, a form indemnification agreement dated 20 November, defines a change in control to include a 15% voting-power acquisition or a two-year board turnover — then expressly excludes board changes made by holders of Class T common stock. EX-3.2, the bylaws effective at the offering's closing, splits the board into Class T and At-Large directors and requires at least one At-Large director present for a quorum. EX-10.2 makes the company “indemnitor of first resort” for Anthropic Founders, LLC, with fraud and wilful misconduct the only carve-outs.</p>
+<p class="field">What it means</p><p>Last run&#x27;s EX-10.1 named Chris Liddell a specified Class T director without saying what that buys. These three say it. The Class T holders can replace the board without tripping the indemnity&#x27;s change-of-control machinery, and the At-Large quorum rule means they cannot sit alone.</p>
+<p class="field">Watch next</p><p>The 2027 nomination window opens 1 February and shuts 3 March — the first chance anyone has to contest it.</p>
+</div>
+<div class="item">
+<h2>Five days after reinstating Huang, Nvidia has published nothing — and that is now documented rather than assumed</h2>
+<p class="field">What happened</p><p>Nvidia&#x27;s own newsroom was reached for the first time in three runs. Its most recent press release is still the 23 November announcement reinstating Jensen Huang as president, chief executive and director; the newest item of any kind is a 26 November GeForce NOW blog post. EDGAR shows nothing filed between Tuesday 24 and Friday 27 November, and Huang&#x27;s compensation terms remain undisclosed. S&amp;P Global&#x27;s CreditWatch article has now failed to load on four consecutive runs, and Moody&#x27;s own release has never been obtained.</p>
+<p class="field">What it means</p><p>Last run we called this silence unfound rather than established. We have now read the wire. Nvidia has said nothing about the shipment halt reported against it, nothing about what it is paying a chief executive it fired and rehired inside a week, and nothing about two ratings agencies marking that man as key-person risk. An on-record refusal to comment is a position; this is an absence.</p>
+<p class="field">Watch next</p><p>Huang is the sole witness at a Senate hearing on 3 December.</p>
+</div>
+<div class="item">
+<h2>Anthropic closed at a post-listing high, one session after closing below its offer price</h2>
+<p class="field">What happened</p><p>Anthropic shares closed Friday at $91.88, up 10.98%, their highest close since the 19 November listing. That implies a Wednesday close of $82.79 — under the $83.00 at which the shares were priced.</p>
+<p class="field">What it means</p><p>Eight sessions in, the shares have been above the offer price, below it and above it again, the last of those on a half session with thin volume. Nobody has a valuation anchor yet, which is what to expect of a company whose first 8-K and first exhibit set landed in the same fortnight as its first trade.</p>
+<p class="field">Watch next</p><p>Whether the leveraged Anthropic exchange-traded funds filed this month begin printing net asset values. We have failed to verify that count for six runs and are dropping it until we can.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Correction: we misdated the semiconductor rout by a day, and inverted one session&#x27;s sign</h2>
+<p class="field">What happened</p><p>This brief has reported in five consecutive issues that the PHLX Semiconductor Index rose 14.03% to 9,588.05 on 24 November with Nvidia at $165.05, then fell 7.88% to 8,832.50 on 25 November with Nvidia at $155.38. Both are out by a day. The rise and the $165.05 close were <a href="https://247wallst.com/investing/2026/11/25/chip-stocks-just-pulled-a-whipsaw-last-seen-at-the-april-2025-tariff-pause/" target="_blank" rel="noopener">Monday 23 November</a>; the fall and the $155.38 close were Tuesday 24 November. Wednesday closed lower again but barely — the index at 8,774.86, off 0.65%, with Nvidia at $149.30.</p>
+<p class="field">What it means</p><p>The error is worse than a misdating. We printed 24 November as a day the index rose 14.03%. It was a day the index fell 7.88%. The sign was inverted. The cause is ours: we carry a standing rule to re-probe our own asserted absences, and none at all to re-probe our own asserted figures.</p>
+<p class="field">Watch next</p><p>The rout is correctly a two-day decline, 24 and 25 November, the second of which recovered most of an 8% slide into the close.</p>
+</div>
+<div class="item">
+<h2>Friday was a memory rally, not an Nvidia rally, and the rout is about half retraced</h2>
+<p class="field">What happened</p><p>The semiconductor index closed Friday at 9,186.71, up 4.69%. Storage and memory led: SanDisk up 15.96%, Micron up 7.60% to $646.95, Dell up 6.70%, AMD up 4.56%. Nvidia rose 0.80% to $150.49, having fallen nearly 3% intraday first, and sits 8.82% below its 23 November close.</p>
+<p class="field">What it means</p><p>Measured from Wednesday&#x27;s trough to Monday&#x27;s peak, the index has taken back 50.6% of its fall. Nvidia has taken back 7.6% of its own. Calling this a round trip would be wrong twice over: it is half a round trip, and the stock that caused the drawdown is the one sitting out the recovery. The money went to the component makers, not to the company that assembles them.</p>
+<p class="field">Watch next</p><p>Monday 30 November is the month&#x27;s last session, so every “November down x%” figure now circulating is month-to-date.</p>
+</div>
+<div class="item">
+<h2>Two trade instruments we had wrong, and they point at the same map</h2>
+<p class="field">What happened</p><p>The <a href="https://public-inspection.federalregister.gov/2026-23529.pdf" target="_blank" rel="noopener">public-inspection copy</a> of the export bureau's remote-access rule is far larger than the two licence requirements we reported. It amends ten parts of the export rules and deletes the definition of “Model Weights” while adding “Aggregate TPP”. Its new section 742.6 requirement names Indonesia, Malaysia, Singapore, Thailand and Brazil; its new section 744.24 is a data-centre control keyed to Macau. Separately, the Trade Representative's 25 November determinations settle a count we had been keeping apart: 16 economies investigated, 14 given proposed tariffs, Mexico and Norway given none.</p>
+<p class="field">What it means</p><p>Deleting “Model Weights” while adding a compute-aggregate term moves the control surface off the model and onto the hardware it runs on. And the geography converges: Singapore, Malaysia, Thailand and Indonesia appear in the new licence requirement, in the proposed tariff list, and in the shipment halt reported against Nvidia. Three instruments, one map, and we are not claiming any one caused another.</p>
+<p class="field">Watch next</p><p>Nothing is in effect. Tariff comments close 5 January and the hearing opens 25 January.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Regulators shut a $5.9bn Indiana bank on Friday afternoon and sold it the same day</h2>
+<p class="field">What happened</p><p>The Office of the Comptroller of the Currency closed United Fidelity Bank, fsb of Evansville, Indiana, finding it in an unsafe or unsound condition, and named the FDIC receiver. <a href="https://finance.yahoo.com/economy/policy/articles/regulators-shutter-indiana-based-united-031616874.html" target="_blank" rel="noopener">First-Citizens Bank and Trust</a> bought substantially all its assets and assumed most of its deposits out of receivership. On 30 September estimates: $5.9bn of assets, $3.1bn of loans, and total deposits of about $5.4bn, of which $4.5bn transferred — certain brokered deposits stayed behind, and the winning bid carried a $2.6bn asset discount.</p>
+<p class="field">What it means</p><p>It is the seventh US bank failure of 2026 and, at $5.9bn, the largest since Republic First Bank&#x27;s roughly $6bn in April 2024, though on a margin of about 1.5% between two rounded estimates. Carriers put the cost to the Deposit Insurance Fund at about $1.83bn, citing the FDIC: roughly a third of the bank&#x27;s assets.</p>
+<p class="field">Watch next</p><p>Twenty-two branches open as a First Citizens division, normal hours Monday. The FDIC and OCC releases are both refused at this sandbox&#x27;s proxy, so the fund cost and the failure count are second-hand.</p>
+</div>
+<div class="item">
+<h2>The October goods deficit widened to $149.5bn, on a day two market outlets said nothing was scheduled</h2>
+<p class="field">What happened</p><p>The Census Bureau released its <a href="https://www.census.gov/econ/indicators/advance_report.pdf" target="_blank" rel="noopener">Advance Economic Indicators report</a> at 8.30am Friday, as its own 2026 calendar said it would. The October advance goods trade deficit came in at $149.5bn against $135.1bn in September, a widening of 10.7%. Meanwhile the December rate decision is still priced for a rise: Kalshi's contracts stood at 94% for a 25 basis-point hike as of 3.19am Saturday, with frenzycap at 99%. The target range is 3.75% to 4.00%.</p>
+<p class="field">What it means</p><p>A 10.7% widening in the goods gap in a single month is a large number, and it landed on a day two outlets we rely on described as having no US data at all. Those rate contracts sum to more than 100%, so they are prices on separate markets rather than a probability distribution — but the direction has not shifted in three days.</p>
+<p class="field">Watch next</p><p>The 8-9 December meeting is the last of the year.</p>
+</div>
+<div class="item">
+<h2>The EU budget summit broke up without a deal, and three countries are the holdouts</h2>
+<p class="field">What happened</p><p>The special European Council of 26 and 27 November ended in the early hours of Friday with no agreement on either the 2028-2034 budget or Ukraine&#x27;s 2027 financing. António Costa said 24 of 27 member states backed the Ukraine loan; the three holding out are Czechia, Hungary and Slovakia. Bulgaria, widely reported as a fourth, was counted among the 24. The €45bn at issue is a Commission proposal of 18 November covering Ukraine&#x27;s 2027 budget shortfall, not the budget&#x27;s own Ukraine line.</p>
+<p class="field">What it means</p><p>We have been carrying a €1.6tn figure for the next budget and it is not supportable from any Council text. The Commission&#x27;s proposal is €1,984,894m in commitments at current prices. We are dropping the €1.6tn.</p>
+<p class="field">Watch next</p><p>The European Council returns to both on 17 and 18 December; the conclusions are not yet posted.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">Nothing cleared the bar. The one funding roundup dated Friday sat on a site we had already marked unreliable, and checking it bore that out: its lead round traces to August, its second has no amount and no confirmation, and its third we reported on Thursday. A Saturday after a US holiday is allowed to be empty, and padding it would cost you two minutes for nothing.</p>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Thirteen days to the funding deadline, and the committee that would move a stopgap has nothing on its calendar</h2>
+<p class="field">What happened</p><p>Six congressional channels were read this run. The House Rules Committee — the body that writes the rule under which a stopgap reaches the floor — has announced a meeting for Monday 30 November at 4pm, posted on 23 November, naming no bills and setting no amendment deadline. House Appropriations has published nothing on funding since chairman Cole&#x27;s 18 November statement of intent to enact full-year bills before the year ends; its only item in the past week was a Thanksgiving piece about pie. House Budget&#x27;s most recent release is 20 November. Roll Call carries nothing dated 26 to 28 November at all. The Senate&#x27;s own schedule calls itself tentative and states no target adjournment date. Senate Appropriations&#x27; press page has failed to load on two consecutive runs.</p>
+<p class="field">What it means</p><p>An empty Rules calendar thirteen days out is a harder fact than a silence, because Rules meeting on named text is the step that has to come first. Whatever is coming has not been written down anywhere a reader can get at it.</p>
+<p class="field">Watch next</p><p>That Monday meeting, and whether any legislative text is posted before it.</p>
+</div>
+<div class="item">
+<h2>The Guilford hearing finally has a character, and the recount record names House District 62</h2>
+<p class="field">What happened</p><p>Guilford County&#x27;s elections board page now describes its 1 December meeting, at 2pm, as being “for the protest hearing”, where last run it was a bare calendar entry. It still names no contest, no protestor and no protest. The same page says sample hand-eye recounts began on 19 November and have concluded, and lists completed recounts in US House District 5 and North Carolina House District 62. The state board has published nothing since its 24 November certification, and the result of the random partial hand recount in District Attorney District 21 is still unpublished. Separately: no presidential action has been posted since the Thanksgiving proclamation of 25 November, and the Supreme Court&#x27;s term page still shows one November opinion, from the 9th.</p>
+<p class="field">What it means</p><p>House District 62 being the only Guilford contest still before the state board makes it the overwhelmingly likely subject of a protest hearing in Guilford County, and the recount listing strengthens that. It remains an inference from elimination, and we are still labelling it one rather than printing it as fact.</p>
+<p class="field">Watch next</p><p>The meeting&#x27;s location posts on 30 November. The District 21 recount result has no published deadline.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Saudi air defences claim a Saturday interception, and Thursday&#x27;s refinery strike killed a worker</h2>
+<p class="field">What happened</p><p>Maj. Gen. Turki al-Maliki, the Saudi-led coalition&#x27;s spokesman, said on X that air defences intercepted and destroyed a Houthi ballistic missile aimed at the kingdom&#x27;s southern region on Saturday. No casualties were reported and the Houthis have claimed nothing. Separately, one Nepali worker was killed and several others injured in Thursday&#x27;s strike on the Jazan refinery. The energy ministry&#x27;s only quoted words are “hostile aerial projectile”; it does not name the Houthis.</p>
+<p class="field">What it means</p><p>Three distinct events in four days, which the coverage keeps merging: a drone on a tower in Riyadh&#x27;s financial district on Tuesday, 11 injured; Jazan port on Wednesday, minor damage; the refinery on Thursday, one dead. And a belligerent&#x27;s account of its own air defence is not confirmation that an interception happened.</p>
+<p class="field">Watch next</p><p>Still no Aramco statement, no damage assessment and no restart at Jazan.</p>
+</div>
+<div class="item">
+<h2>The deadly Kuwait attack is dated at last, and our own Hormuz tanker record turns out to be three incidents in one</h2>
+<p class="field">What happened</p><p>Two Italian technicians working for Rheinmetall Italia were killed on Thursday 26 November by debris from Iranian-made drones intercepted over a Kuwaiti military site. Italy&#x27;s foreign minister, Antonio Tajani, said investigators had established the drone was manufactured in Iran — and that this did not necessarily mean it was launched from Iran or by Iranian forces. Meanwhile our Kun Peng record turns out to blend three strikes: the “outbound, six miles north of Khasab” detail belongs to an unnamed vessel hit on 18 November, and “all crew accounted for” to another hit on the 25th.</p>
+<p class="field">What it means</p><p>Four near-identical incidents in nine days, all engine-room strikes near one Omani headland, is the shape that merges inside a file. Kun Peng&#x27;s distinguishing fact is the opposite of the line we had: one crew member reportedly severely injured. And a drone&#x27;s country of manufacture is not an attribution of its launch.</p>
+<p class="field">Watch next</p><p>We are rebuilding the Kun Peng entry from scratch.</p>
+</div>
+<div class="item">
+<h2>The overnight drone count closes out as preliminary, and Germany locks in €11.6bn</h2>
+<p class="field">What happened</p><p>Ukraine&#x27;s air force put Friday&#x27;s overnight attack at 155 drones, 83 of them jet-powered, with 110 downed or suppressed as of 8am including 51 jet-powered. Two Ukrainian outlets carry a caveat the Kyiv Independent dropped: the figures were preliminary and the attack was still running. The Bundestag passed a 2027 defence budget of more than €139bn including €11.6bn for Ukraine. And a correction: Washington has told NATO it will miss a 1 December deadline for its review of US force posture in Europe, with decisions reportedly slipping into 2027 — not, as we had it, a wait for the 2 December ministerial.</p>
+<p class="field">What it means</p><p>A preliminary count that never gets a final one is the ordinary state of this beat, and 110 of 155 is one source: the party doing the intercepting. A missed deadline with no new date is a different thing from a deferral to a known one.</p>
+<p class="field">Watch next</p><p>NATO foreign ministers meet in Brussels on 2 December.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit103-closing8xk.htm" target="_blank" rel="noopener">Anthropic, PBC — EX-10.3, form indemnification agreement (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit32-closing8xk.htm" target="_blank" rel="noopener">Anthropic, PBC — EX-3.2, amended and restated bylaws (SEC)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/exhibit102-closing8xk.htm" target="_blank" rel="noopener">Anthropic, PBC — EX-10.2, Founder LLC reimbursement and indemnification (SEC)</a></li>
+<li><a href="https://nvidianews.nvidia.com/news" target="_blank" rel="noopener">NVIDIA newsroom — latest releases</a></li>
+<li><a href="https://data.sec.gov/submissions/CIK0001045810.json" target="_blank" rel="noopener">NVIDIA — EDGAR submissions index</a></li>
+<li><a href="https://247wallst.com/investing/2026/11/25/chip-stocks-just-pulled-a-whipsaw-last-seen-at-the-april-2025-tariff-pause/" target="_blank" rel="noopener">24/7 Wall St — chip stocks&#x27; whipsaw, labelled by weekday</a></li>
+<li><a href="https://www.techi.com/chip-index-november-2026-third-worst-since-1999-nasdaq-nvidia-close/" target="_blank" rel="noopener">Techi — chip index and per-ticker closes, 27 November</a></li>
+<li><a href="https://indexes.nasdaqomx.com/Index/Overview/SOX" target="_blank" rel="noopener">Nasdaq OMX — PHLX Semiconductor Index overview</a></li>
+<li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html" target="_blank" rel="noopener">Investopedia via Yahoo Finance — markets close, 27 November</a></li>
+<li><a href="https://public-inspection.federalregister.gov/2026-23529.pdf" target="_blank" rel="noopener">Bureau of Industry and Security — interim final rule, public inspection copy (2026-23529)</a></li>
+<li><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural" target="_blank" rel="noopener">USTR — determinations and proposed actions in 14 Section 301 investigations</a></li>
+<li><a href="https://www.federalregister.gov/api/v1/documents/2026-05214.json" target="_blank" rel="noopener">Federal Register — Section 301 initiation notice, 91 FR 12886</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/regulators-shutter-indiana-based-united-031616874.html" target="_blank" rel="noopener">American Banker via Yahoo Finance — regulators shutter United Fidelity Bank</a></li>
+<li><a href="https://www.census.gov/econ/indicators/advance_report.pdf" target="_blank" rel="noopener">US Census Bureau — Advance Economic Indicators report, CB26-195</a></li>
+<li><a href="https://www.census.gov/economic-indicators/calendar-listview-2026.html" target="_blank" rel="noopener">US Census Bureau — 2026 economic indicator release calendar</a></li>
+<li><a href="https://kalshi.com/economics/fed-rate-odds" target="_blank" rel="noopener">Kalshi — Fed rate odds</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve — FOMC calendars</a></li>
+<li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202611" target="_blank" rel="noopener">US Treasury — daily par yield curve, November 2026</a></li>
+<li><a href="https://data.consilium.europa.eu/doc/document/ST-16196-2026-INIT/en/pdf" target="_blank" rel="noopener">Council of the EU — MFF 2028-2034 summary table (16196/26)</a></li>
+<li><a href="https://data.consilium.europa.eu/doc/document/ST-18-2026-INIT/en/pdf" target="_blank" rel="noopener">European Council — provisional agenda, special meeting 26-27 November (EUCO 18/26)</a></li>
+<li><a href="https://www.theparliamentmagazine.eu/news/article/red-lines-and-no-concessions-eu-budget-summit-ends-in-walkout" target="_blank" rel="noopener">The Parliament Magazine — EU budget summit ends in walkout</a></li>
+<li><a href="https://www.marketscreener.com/news/european-shares-log-strong-weekly-gains-markets-await-spanish-election-ce7851d9de81f12d" target="_blank" rel="noopener">Reuters via MarketScreener — European shares log strong weekly gains</a></li>
+<li><a href="https://www.aol.com/articles/brent-trades-near-months-high-015047000.html" target="_blank" rel="noopener">Reuters via AOL — Brent trades near month&#x27;s high</a></li>
+<li><a href="https://rules.house.gov/" target="_blank" rel="noopener">House Rules Committee — meeting announcements</a></li>
+<li><a href="https://appropriations.house.gov/news" target="_blank" rel="noopener">House Appropriations Committee — news</a></li>
+<li><a href="https://www.senate.gov/legislative/2026_schedule.htm" target="_blank" rel="noopener">US Senate — 2026 tentative schedule</a></li>
+<li><a href="https://www.guilfordcountync.gov/government/board-elections/board-elections-meetings" target="_blank" rel="noopener">Guilford County Board of Elections — meetings</a></li>
+<li><a href="https://www.ncsbe.gov/news/press-releases" target="_blank" rel="noopener">NC State Board of Elections — press releases</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/" target="_blank" rel="noopener">The White House — presidential actions</a></li>
+<li><a href="https://www.supremecourt.gov/opinions/slipopinion/26" target="_blank" rel="noopener">Supreme Court of the United States — slip opinions, October Term 2026</a></li>
+<li><a href="https://www.arabnews.com/saudi-arabia/air-defenses-intercept-houthi-ballistic-missile-targeting-saudi-arabias-southern-region-3014357" target="_blank" rel="noopener">Arab News — air defences intercept missile targeting southern region</a></li>
+<li><a href="https://www.arabnews.com/saudi-arabia/houthi-attack-on-saudi-arabias-jazan-refinery-kills-nepali-worker-3014153" target="_blank" rel="noopener">Arab News — Jazan refinery attack kills Nepali worker</a></li>
+<li><a href="https://www.arabtimesonline.com/news/iran-made-drone-killed-two-italian-technicians-in-kuwait/" target="_blank" rel="noopener">Arab Times — Iran-made drone killed two Italian technicians in Kuwait</a></li>
+<li><a href="https://www.gulfnews.com/world/gulf/oman/tanker-hit-by-unknown-projectile-near-oman-in-latest-hormuz-attack-1.500752860" target="_blank" rel="noopener">Gulf News — tanker hit by unknown projectile near Oman, 18 November</a></li>
+<li><a href="https://www.rivieramm.com/news-content-hub/two-tankers-hit-in-hormuz-as-pgsa-adds-tugs-and-osvs-to-non-compliant-list-90704" target="_blank" rel="noopener">Riviera Maritime Media — two tankers hit in Hormuz</a></li>
+<li><a href="https://censor.net/en/news/4035838/russia-attacked-ukraine-with-155-uavs-air-defence-forces-neutralised-110-targets" target="_blank" rel="noopener">Censor.net — Russia attacked Ukraine with 155 UAVs, 110 neutralised</a></li>
+<li><a href="https://newsukraine.rbc.ua/news/russia-attacks-ukraine-with-155-drones-overnight-1795762321.html" target="_blank" rel="noopener">RBC-Ukraine — Russia attacks Ukraine with 155 drones overnight</a></li>
+<li><a href="https://militarnyi.com/en/news/germany-allocates-11-6-billion-in-military-aid-to-ukraine-for-2027/" target="_blank" rel="noopener">Militarnyi — Germany allocates EUR 11.6 billion in military aid for 2027</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-11-28-daily.pdf">PDF</a></span>
+</div></div></body></html>
