@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-11-29",
+  "kind": "weekly",
+  "dateline": "Sunday, November 29, 2026",
+  "month": "November 2026",
+  "href": "issues/2026-11-29-weekly.html",
+  "pdf": null,
+  "standfirst": "The AI trade did not break this week \u2014 it went round in a circle, and the one mechanism with a paper trail under it turns out to have a cliff on 21 December."
+ },
+ {
+  "date": "2026-11-29",
   "kind": "daily",
   "dateline": "Sunday, November 29, 2026",
   "month": "November 2026",
