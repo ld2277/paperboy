@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Sunday, November 29, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Sunday, November 29, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Black Friday’s first hard numbers landed on a day with no markets open — and our own record of the export-control rule turned out to be wrong.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Google’s new rule for AI agents in Gmail is five days old, not a weekend announcement</h2>
+<p class="field">What happened</p><p>Google’s <a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Workspace Updates blog</a> posted on Tuesday 24 November that “AI agents or similar access tools must use Workspace MCP servers or the Workspace CLI to access Workspace data”, and that “Technical enforcement begins on February 1, 2027”. The only thing new in our window is the reaction: The Information reported developer backlash late Saturday afternoon. We could not read that piece and no second outlet carries it.</p>
+<p class="field">What it means</p><p>Google is doing to agents what it once did to third-party mail clients: routing them through an interface it controls, meters and can withdraw. The February date is the one that matters, and fourteen months is generous by Google’s standards — which suggests it expects resistance.</p>
+<p class="field">Watch next</p><p>1 February 2027, when technical enforcement starts. Before then, whether Google attaches real numbers to its usage tiers.</p>
+</div>
+<div class="item">
+<h2>“Super Intelligence” is now a defined term in US export law</h2>
+<p class="field">What happened</p><p>The <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm">BIS interim final rule</a> we confirmed this morning (see Semiconductors) uses “Super Intelligence” and the abbreviation “SI” as its own terms. That settles a naming discrepancy we have carried for ten days: BIS’s 16 November press release calls the measure “BIS Issues Rule Addressing Remote Access to American Super Intelligence Technology”, while the Federal Register title is “Addressing Remote Access to Advanced Semiconductors”. Same docket, two names — and “American Super Intelligence” appears nowhere in the rule. Washington Times reporting dated 28 November has Trump pressing for AI to be called “super intelligence”; the page failed twice and the rest is aggregators, so we are not printing it.</p>
+<p class="field">What it means</p><p>A defined term in an export regulation is not branding. Once “Super Intelligence” carries a meaning inside 15 CFR, licence applications, classification requests and enforcement actions all turn on where its edges sit — and the people drafting those edges are not the people who write model cards.</p>
+<p class="field">Watch next</p><p>Whether the comment period, which closes 19 January 2027, draws submissions on the definition rather than the controls.</p>
+</div>
+<div class="item">
+<h2>Two AI-lab stories in the window, both behind sources we cannot reach</h2>
+<p class="field">What happened</p><p>The Financial Times published an interview just before 1am Eastern in which Google DeepMind’s Koray Kavukcuoglu credits recursive self-improvement for the lab’s recent capability jump. Half an hour later the South China Morning Post reported that a DeepSeek-commissioned evaluation found its V4 Pro model showed limited ability to self-replicate or to deceive its creators. Both are single-outlet, both sit on domains this sandbox cannot fetch, and all we hold is an aggregator’s paraphrase of each — its summary, not the articles’ words.</p>
+<p class="field">What it means</p><p>The DeepSeek item carries its problem on the surface: a vendor-commissioned dangerous-capability evaluation is not an independent one, and “limited ability” is the commissioner’s framing of its own result. A lab paying for an eval and publicising the finding is a governance fact before it is a safety one.</p>
+<p class="field">Watch next</p><p>Whether DeepSeek publishes the evaluation itself, and names who ran it.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Correction: the export rule we called unpublished has been in effect for ten days</h2>
+<p class="field">What happened</p><p>We reported across several issues that the Federal Register citation 91 FR 74970 could not be confirmed at any primary, and we described a public-inspection PDF as the published rule. Both were wrong. The Federal Register’s <a href="https://www.federalregister.gov/api/v1/documents/2026-23529.json">single-document record</a> and the <a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm">govinfo text</a> agree: 91 FR 74970, Volume 91, Number 222, 19 November 2026, pages 74970 to 74999, an interim final rule from Commerce’s Bureau of Industry and Security under docket 261116-0005 and RIN 0694-AK50, amending ten parts of 15 CFR. Effective 19 November 2026; comments close 19 January 2027.</p>
+<p class="field">What it means</p><p>A rule released is not a rule in effect, which is why we hedged — but this one was both, and we had it as neither. It has been binding for ten days while we called it pending. The comment period is post-promulgation, so anyone caught by it is already complying and arguing afterwards.</p>
+<p class="field">Watch next</p><p>19 January 2027, when comments close. That is a comment deadline, not a compliance date — see the next item.</p>
+</div>
+<div class="item">
+<h2>The 17 February compliance date is our arithmetic, and the rule carries a typo</h2>
+<p class="field">What happened</p><p>We have carried a 90-day, 17 February 2027 compliance date as single-source. Having now read the rule, the strings “compliance date” and “February 17, 2027” appear nowhere in it. What it does contain is section 744.24(b)(3): a data centre supplying significant compute to companies headquartered in Macau or Country Group D:5 “must obtain a license with 90 days of the effective date of this IFR or face future export restrictions”. Two conversions, of the HTML and the PDF, agree word for word on “with” — almost certainly a slip for “within”, and we quote it as published rather than repair a primary.</p>
+<p class="field">What it means</p><p>19 November plus 90 days is 17 February 2027, but that is our sum and not BIS’s stated deadline, and the difference matters to anyone counting days against a licence. A typo inside an operative licensing provision is also the sort of thing a well-funded respondent litigates.</p>
+<p class="field">Watch next</p><p>A technical correction in the Federal Register. Also the rule’s last seventeen pages, which our fetches could not reach.</p>
+</div>
+<div class="item">
+<h2>Singapore’s first on-record word on the reported Nvidia shipment halt</h2>
+<p class="field">What happened</p><p>Deputy Prime Minister Gan Kim Yong, speaking at a summit in Singapore on Friday, said of the US controls: “We are in the process of engaging our businesses, to reach out to them to see how this impacts their businesses.” The remarks were carried by AFP and <a href="https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868514">published in the Taipei Times</a> on Saturday. The same report names Megaspeed International, a Singapore-based company, as under investigation over alleged chip transfers to China, and recounts the FT’s account of Nvidia halting server shipments to Malaysia, Singapore, Thailand and Indonesia — without confirming it.</p>
+<p class="field">What it means</p><p>This is not corroboration of the halt, which remains single-outlet five days on. It is something else: the first government among the four named countries to say anything on the record. A government engaging its businesses about an impact is not a government disputing there is one.</p>
+<p class="field">Watch next</p><p>Whether Malaysia, Thailand or Indonesia follow, and whether Nvidia or its assembly partners say anything at all.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Black Friday’s first two reads disagree, and they are not measuring the same thing</h2>
+<p class="field">What happened</p><p>Adobe Analytics put US online spending on Black Friday at <a href="https://business.adobe.com/resources/holiday-shopping-report.html">$13.1bn, up 11.1%</a> on a year earlier — an actual, and a beat on Adobe’s own September forecast of $12.9bn and 9.2%. <a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html">Mastercard SpendingPulse</a>, published Saturday, put US retail sales excluding gas and automotive up 5.8%, with e-commerce up 13.4% and in-store up 3.8%. Mastercard’s figures are preliminary and “not adjusted for inflation” in its own words. PassBy, cited by Reuters, put foot traffic down 2.2% at nearly 930 million visits.</p>
+<p class="field">What it means</p><p>Adobe’s 11.1% and Mastercard’s 13.4% are both labelled e-commerce and neither checks the other: Adobe measures transactions on US retail websites, Mastercard the online slice of a universe that excludes petrol and cars. Two instruments, not a discrepancy. What they agree on is direction, and it is stronger than the cracking-consumer story allows. Mastercard calls it the strongest in-store Black Friday since 2022 — its superlative, with no back series attached.</p>
+<p class="field">Watch next</p><p>Cyber Monday tomorrow, which Adobe forecasts at $15.1bn and 6.2%. A forecast is not a print.</p>
+</div>
+<div class="item">
+<h2>The Trump-linked World Liberty token halved overnight and Binance says it is reviewing</h2>
+<p class="field">What happened</p><p>The World Liberty Financial token traded at about $0.018 on Saturday morning, down from $0.039 the day before. <a href="https://whbl.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/">Reuters called the fall “around 50%”</a>; those two levels are a 53.8% drop, and we print the arithmetic rather than round it down. Binance posted that it was “aware of the reports regarding WLFI perpetual futures positions” and that “Our team is actively reviewing the market activity and execution data.” Reuters reports that World Liberty said on social media that Binance had automatically settled and closed outstanding perpetual futures contracts — Reuters’ paraphrase of a post we cannot read. No trigger is established.</p>
+<p class="field">What it means</p><p>A perpetuals desk force-closing positions is a liquidity event, not a verdict on an asset, and the order decides the story: if the settlement caused the fall this is about Binance; if the fall caused the settlement it is about the token.</p>
+<p class="field">Watch next</p><p>Any Binance post-mortem on the execution data, and whether World Liberty says anything with its name attached.</p>
+</div>
+<div class="item">
+<h2>The FDIC’s own numbers on last week’s bank failure, finally</h2>
+<p class="field">What happened</p><p>We published the United Fidelity Bank failure without a regulator primary because fdic.gov is blocked to this sandbox. The FDIC’s own release, reached through its <a href="https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523">GovDelivery channel</a>, now confirms the figures: $1.83bn estimated cost to the Deposit Insurance Fund, $5.9bn in total assets and $5.4bn in total deposits as of 30 September, twenty-two branches, and the Office of the Comptroller of the Currency as the agency that closed the bank. First Citizens agreed to assume “substantially all deposits”, with no dollar figure given — so the $5.4bn is total deposits, not deposits assumed.</p>
+<p class="field">What it means</p><p>$1.83bn of fund cost against $5.9bn of assets is a loss rate near a third, very large for a resolution with a willing acquirer, and the release does not explain it. Nor does it mention a loss-share arrangement, which is not the same as saying there is none. Still absent from any primary: the CERT number, any premium paid, and the 2026 failure count.</p>
+<p class="field">Watch next</p><p>The FDIC’s next failed-bank-list update, where a seventh-failure count becomes confirmable.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">Nothing cleared the bar. A window-scoped sweep for rounds announced on Saturday returned aggregator index pages with no primary behind any single round, plus a 27 November digest recycling WaterSense’s €5.75m, which we printed two days ago. Saturday is structurally a dead day for funding announcements, and that is the honest explanation rather than a search failure.</p>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Twelve days to the funding cliff and the vehicle still carries no text</h2>
+<p class="field">What happened</p><p>The <a href="https://rules.house.gov/">House Rules Committee’s</a> only scheduled meeting is Monday 30 November at 4:00pm, announced 23 November, naming no bills. The committee’s site still states: “There are no upcoming amendment deadlines scheduled at this time.” That meeting is the natural vehicle for a continuing resolution and it is empty. Of the channels we could read, House Budget’s newest item is dated 20 November and Appropriations’ newest substantive one is Chairman Tom Cole’s 18 November statement on the push to enact full-year funding before year’s end. The Senate Appropriations news page has client-errored twice, so we did not attempt it and cannot report its silence as a fact.</p>
+<p class="field">What it means</p><p>A Rules meeting without text twelve days out is not proof of trouble — leadership can post a bill the night before, and routinely does. What it means is that nobody outside the room can yet see what will be voted on, and that the room for anything but a short extension is closing by arithmetic.</p>
+<p class="field">Watch next</p><p>Monday at 4:00pm. If bills post beforehand, their titles will say whether this is a full-year deal or a punt.</p>
+</div>
+<div class="item">
+<h2>The Supreme Court hears the assault-weapons cases on Wednesday</h2>
+<p class="field">What happened</p><p>The Court’s own <a href="https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf">December calendar</a> sets Viramontes v. Cook County, No. 25-238, consolidated with Grant v. Higgins, No. 25-566, for Wednesday 2 December, one hour. The laws at issue are Connecticut’s state assault-weapons ban and Cook County, Illinois’s ordinance — not, as wire summaries have it, an Illinois state law; there is no third case on the calendar. Certiorari was granted in both on 30 June and the argument set on 4 September, so nothing was docketed inside our window.</p>
+<p class="field">What it means</p><p>About a dozen states have comparable bans, which is how a case about one county ordinance and one New England statute reaches most of the country. The question underneath is whether the text-and-tradition test leaves legislatures any room to act against a weapon already in circulation.</p>
+<p class="field">Watch next</p><p>Wednesday’s argument. A decision is conventionally expected by the end of June — the term’s convention, not something the Court has said.</p>
+</div>
+<div class="item">
+<h2>Guilford County’s protest hearing is Tuesday, and the venue is still unannounced</h2>
+<p class="field">What happened</p><p>The county board of elections meets on 1 December at 2:00pm for the protest hearing, with its <a href="https://www.guilfordcountync.gov/government/board-elections/board-elections-meetings">notice</a> still saying details of the location “will be posted the day prior”. Sample hand-eye recounts begun on 19 November have concluded, and the page names completed recounts in US House District 5 and North Carolina House District 62 — but connects neither to Tuesday’s hearing, so reading the hearing as the HD-62 contest between John Blust and Shelly Headen remains an inference from elimination. The District Attorney District 21 partial hand recount, requested by candidate Todd G. Scott, is still unpublished.</p>
+<p class="field">What it means</p><p>A protest hearing whose subject is absent from its own notice is a procedural oddity rather than a scandal, but it does mean the only people who know what Tuesday is about are the parties to it. In a race close enough to trigger a recount, that is a gap worth closing beforehand.</p>
+<p class="field">Watch next</p><p>Monday, when the location posts. Guilford’s next regular meeting is 15 December.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Saudi Arabia says it struck back, and will not say where</h2>
+<p class="field">What happened</p><p>The Houthis said in a statement that they attacked Riyadh’s King Khalid International Airport, Aramco’s 400,000 barrel-a-day Jazan refinery, two power stations in the south-west, and the Hawiyah gas plant in the Eastern Province. The Saudi-led coalition said it <a href="https://www.arabnews.com/node/3014357">downed four Houthi missiles</a> on Saturday, one fired toward al-Shuqaiq in Jazan province. The new element, carried by one wire and not in quotation marks, is that joint forces had struck what the coalition called vital resources supporting Houthi operations — no target, no location.</p>
+<p class="field">What it means</p><p>Each side is describing its own operations, which confirms neither. But the shape has changed: until Saturday the coalition had reported only interceptions, and an unlocated claim of offensive action is the first move the other way.</p>
+<p class="field">Watch next</p><p>Any Aramco statement on Jazan’s status — its newest release is still 25 November — and whether the coalition identifies what it hit. The Saudi energy ministry, unlike the coalition, named no group.</p>
+</div>
+<div class="item">
+<h2>101 of 140 drones, preliminary, on a night that had not finished</h2>
+<p class="field">What happened</p><p>Ukraine’s Air Force Command said on Telegram that 140 drones were launched overnight, 93 of them jet-powered Shahed types, and that 101 were shot down or neutralised as of 7:30am, with impacts at 27 locations. The count is explicitly preliminary, and the only words either outlet <a href="https://censor.net/en/news/4036107">sets in quotation marks</a> are the Air Force’s own: “The attack is ongoing; there are several enemy UAVs in the airspace.” Both outlets transcribe the same post, so they are one source; no final tally has been issued, and one rarely is. Casualties run on a different clock: two women killed and eight injured across Zaporizhzhia and Kremenchuk, one of them a 14-year-old girl pulled alive from rubble. We could not source reported Odesa deaths, so we print no total.</p>
+<p class="field">What it means</p><p>Russia’s defence ministry separately claimed 1,017 Ukrainian drones downed. That figure and Ukraine’s 101 share neither a source nor a clock and are not a dispute. The number to watch is the jet-powered share, two-thirds of the launch — what Ukraine’s gun-based defences handle worst.</p>
+<p class="field">Watch next</p><p>Whether the energy ministry reports outages from this night, and the next Patriot deliveries.</p>
+</div>
+<div class="item">
+<h2>Taiwan’s KMT holds Taipei by eight points and the big-city map splits three-three</h2>
+<p class="field">What happened</p><p>Chiang Wan-an was re-elected mayor of Taipei with <a href="https://focustaiwan.tw/politics/202611280023">776,736 votes, 53.74%</a>, against the DPP’s Puma Shen on 660,210 and 45.68% — about eight points by our arithmetic, with 99.5% of precincts counted and unofficial until the Central Election Commission confirms it. The six special municipalities split three-three: the KMT holds Taipei, New Taipei and Taoyuan, the DPP Taichung, Tainan and Kaohsiung. Across the 22 cities and counties the tally stood at KMT 10, DPP 9 and one independent, with Hualien in a recount and Yunlin unreported; the Taiwan People’s Party won none.</p>
+<p class="field">What it means</p><p>Shen was the DPP’s attempt to make a Taipei mayoral race about Beijing, and it did not take: both campaigns ran on domestic questions. A three-three split with the KMT holding the north is close to the pre-existing map, and holding steady is itself the finding two years out from a presidential election.</p>
+<p class="field">Watch next</p><p>The commission’s certification, Hualien’s recount, and who the KMT puts forward for 2028.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.federalregister.gov/api/v1/documents/2026-23529.json" target="_blank" rel="noopener">Federal Register — single-document record, BIS interim final rule (91 FR 74970)</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm" target="_blank" rel="noopener">govinfo — full text, 91 FR 74970, 19 November 2026</a></li>
+<li><a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html" target="_blank" rel="noopener">Google Workspace Updates — agent access, MCP servers and the CLI</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/11/28/2003868514" target="_blank" rel="noopener">Taipei Times (AFP) — Singapore engaging businesses over US chip controls</a></li>
+<li><a href="https://business.adobe.com/resources/holiday-shopping-report.html" target="_blank" rel="noopener">Adobe — 2026 holiday shopping report</a></li>
+<li><a href="https://business.adobe.com/resources/holiday-shopping-report/2026/table/spending-on-key-dates.html" target="_blank" rel="noopener">Adobe — spending on key dates (live table)</a></li>
+<li><a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/november/black-friday-2026-retail-sales.html" target="_blank" rel="noopener">Mastercard SpendingPulse — Black Friday 2026 retail sales</a></li>
+<li><a href="https://whbl.com/2026/11/28/trump-backed-world-liberty-crypto-token-falls-around-50-overnight/" target="_blank" rel="noopener">Reuters (via WHBL) — World Liberty token falls around 50% overnight</a></li>
+<li><a href="https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523" target="_blank" rel="noopener">FDIC (GovDelivery) — First Citizens assumes United Fidelity Bank</a></li>
+<li><a href="https://rules.house.gov/" target="_blank" rel="noopener">House Rules Committee — meeting announcements and amendment deadlines</a></li>
+<li><a href="https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf" target="_blank" rel="noopener">Supreme Court — December 2026 argument calendar</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html" target="_blank" rel="noopener">Supreme Court — docket, Grant v. Higgins (No. 25-566)</a></li>
+<li><a href="https://www.guilfordcountync.gov/government/board-elections/board-elections-meetings" target="_blank" rel="noopener">Guilford County — board of elections meetings</a></li>
+<li><a href="https://www.arabnews.com/node/3014357" target="_blank" rel="noopener">Arab News — Saudi air defences down four Houthi missiles</a></li>
+<li><a href="https://www.irishtimes.com/world/middle-east/2026/11/28/houthis-claim-attacks-on-riyadh-airport-and-energy-sites-in-saudi-arabia/" target="_blank" rel="noopener">Irish Times (Reuters) — Houthis claim attacks on Riyadh airport and energy sites</a></li>
+<li><a href="https://www.aramco.com/en/news-media/" target="_blank" rel="noopener">Aramco — news and media</a></li>
+<li><a href="https://censor.net/en/news/4036107" target="_blank" rel="noopener">Censor.net — Air Force Command on the overnight drone attack</a></li>
+<li><a href="https://newsukraine.rbc.ua/news/russian-forces-attack-ukraine-with-140-drones-1795935729.html" target="_blank" rel="noopener">RBC-Ukraine — 140 drones launched overnight</a></li>
+<li><a href="https://focustaiwan.tw/politics/202611280023" target="_blank" rel="noopener">Focus Taiwan — Chiang Wan-an wins second term in Taipei</a></li>
+<li><a href="https://focustaiwan.tw/politics/202611285002" target="_blank" rel="noopener">Focus Taiwan — municipality and county tallies</a></li>
+<li><a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026" target="_blank" rel="noopener">BEA — personal income and outlays, October 2026</a></li>
+<li><a href="https://kalshi.com/economics/fed-rate-odds" target="_blank" rel="noopener">Kalshi — December FOMC contract prices</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve — FOMC calendars</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-11-29-daily.pdf">PDF</a></span>
+</div></div></body></html>
