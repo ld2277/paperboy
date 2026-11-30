@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Monday, November 30, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Monday, November 30, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Spain’s right took a 184-seat majority and Vox stands to enter a Spanish government for the first time since Franco — on a provisional count this desk could not read at a single Spanish source.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Jensen Huang is still the chief executive, and he answers to Congress twice this week</h2>
+<p class="field">What happened</p><p>Nvidia’s board reinstated Huang as president, chief executive and a director on 22 November and filed it under Item 5.02 of an 8-K the next day. Worth saying plainly, because outlets still call him Nvidia’s former chief executive — the House Select Committee on China’s own release did on 17 November, before the reversal. He appears twice this week: a non-public transcribed interview on Tuesday before three House committees sitting jointly, and an open Senate Banking hearing on Thursday at 10:00 in Dirksen 106, titled “Protecting America’s AI Advantage: Oversight of U.S. Export Controls”, where the notice lists him as the only witness. General counsel Tim Teter takes a third, non-public interview on Wednesday.</p>
+<p class="field">What it means</p><p>What went undisclosed is his pay and employment terms, not his title — a distinction the coverage keeps collapsing into “no word from Nvidia”. Only one of the three sessions is public, so the week yields one transcript and two silences.</p>
+<p class="field">Watch next</p><p>Thursday 10:00 ET; and the 10-Q for the quarter ended 25 October, due Friday and still unfiled.</p>
+</div>
+<div class="item">
+<h2>An Indian vibe-coding startup is winding up, and its backers and founders disagree about what it earned</h2>
+<p class="field">What happened</p><p>Rocket, founded in 2021 as DhiWise and based in Gujarat, will shut on 31 December. It has stopped new purchases, told users to export their code, and handed the wind-down to an agency verifying liabilities and liquidating. Chief executive Vishal Virani suffered a serious medical event in late September, after which investors cancelled a round the company says sought 40 to 50 million dollars at about a 500 million valuation. It had raised a 15 million dollar seed in September 2025 led by Salesforce Ventures, claiming 400,000 users and 4.5 million dollars of run-rate revenue. Moneycontrol reported diligence put that revenue in the single-digit millions against roughly 60 million presented — which reaches us only as TechCrunch’s characterisation of that reporting. Rocket denies any mismatch.</p>
+<p class="field">What it means</p><p>Two unverified numbers, one from each side, and nothing audited between them. The shape is familiar across this cohort: a company priced on self-reported run-rate revenue, with the diligence that would test it arriving only at a round that never closed.</p>
+<p class="field">Watch next</p><p>Whether any investor states a figure on the record, or the agency publishes a creditor statement.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Chip names led Asia’s last session of November, and part of the Taipei move was a rebalance</h2>
+<p class="field">What happened</p><p>SK hynix closed up 11.44% at 1,237,000 won in Seoul and Samsung Electronics up 7.04%. In Taipei, TSMC added NT$100 to NT$2,280, a gain of 4.59%; MediaTek rose 8.56%, ASE 9.53% and UMC 4.69%, and foreign investors bought a net NT$34.287bn, ending ten consecutive sessions of selling that had totalled more than NT$500.4bn. In Tokyo, Kioxia closed up more than 10%, and Advantest, Tokyo Electron and SoftBank together supplied about 680 of the Nikkei’s 1,360 points. Taiwanese coverage attributes TSMC’s final-minute surge to MSCI weight changes taking effect at the close, with more than 30,000 TSMC lots crossing in the closing auction.</p>
+<p class="field">What it means</p><p>A rebalance auction is flow, not conviction: it buys the same shares at the same moment whatever anyone thinks of them. That makes the Taipei point total a weaker signal than its size suggests.</p>
+<p class="field">Watch next</p><p>Whether foreign buying continues into December once the index flow is gone.</p>
+</div>
+<div class="item">
+<h2>One Korean paper says SK hynix wants to break ground in the US next month, and a tax deadline explains why</h2>
+<p class="field">What happened</p><p>Maeil Business Newspaper carried an exclusive on Monday saying SK hynix is seeking to begin construction of a US DRAM wafer fab in December. SK hynix has said nothing, and the site is in dispute between two secondary carriers: a Digitimes headline says Ohio, while another write-up says the location was withheld and no investment figure or capacity given. The reason December matters sits outside this window. The US advanced-manufacturing investment credit rises from 25% to 35%, and construction must start by 31 December to qualify — a difference of 100 million dollars on a billion-dollar investment.</p>
+<p class="field">What it means</p><p>That deadline is doing the work. A December groundbreaking reported by one paper, denied by nobody and confirmed by nobody, is what a tax cliff produces: companies racing a date, and a reporting vacuum until they clear it. Treat the Ohio siting as unresolved.</p>
+<p class="field">Watch next</p><p>An SK hynix statement, or a state-level permit filing, before 31 December.</p>
+</div>
+<div class="item">
+<h2>Three weeks to the export rule’s cliff, and its last seventeen pages are still unread here</h2>
+<p class="field">What happened</p><p>The “Super Intelligence” export rule carries a savings clause at 91 FR 74974: goods already aboard a carrier on 19 November may ship under the old eligibility, provided the export, reexport or in-country transfer is completed no later than 21 December 2026. That is three weeks from today. The rule’s last seventeen Federal Register pages, 74983 to 74999, remain unread here after a fifth route failed — an API term search returned four documents, none with a start page of 74970, so the document number is still unresolved and the govinfo path cannot be built.</p>
+<p class="field">What it means</p><p>Scope the gap correctly. What the rule does and when its grace period ends are settled; what we cannot read is the amendatory text listing which control classifications moved. For anyone with hardware in transit, 21 December is the operative date and nothing about it is in doubt.</p>
+<p class="field">Watch next</p><p>21 December; and whether Thursday’s hearing produces a licence-approval count.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Asia closed November with a rally, and the month still ended down</h2>
+<p class="field">What happened</p><p>The Kospi closed at 5,221.17, up 6.21%, a third straight gain and its first close above 5,000 since 24 November, on foreign net buying of about 2.87 trillion won. The Nikkei 225 closed at 60,070.75, up 2.32%, back above 60,000 for the first time since 13 November — and still finished November down 5.09%. Taipei’s Taiex rose 4.61% to 41,119.55, which Taiwan’s central news agency puts as the fourth-largest closing point gain on record. Shanghai closed up 1.89% and Hong Kong’s Hang Seng up 0.92%. Five financial groups agreed at an emergency Financial Services Commission meeting to expand Korea’s stock stabilisation fund, and began paying into the existing 10.76 trillion won.</p>
+<p class="field">What it means</p><p>Read the Korean fund carefully. It is capitalised by private financial groups, not the state, and the expansion to as much as 20 trillion won is an agreement in principle, with the amounts and the activation conditions unresolved. The fund has sat largely idle, so buying anything would be a first.</p>
+<p class="field">Watch next</p><p>The FOMC meets 9 December, where Kalshi contract prices put a 25 basis-point hike — a rise, not a cut — at 94 cents.</p>
+</div>
+<div class="item">
+<h2>China’s factory gauge ticked up and stayed below the line; big firms were the only ones going backwards</h2>
+<p class="field">What happened</p><p>The National Bureau of Statistics published November’s purchasing managers’ indices at 09:30 Beijing time. Manufacturing came in at 49.4%, up 0.1 percentage point from October’s 49.3% and still below the 50 mark separating expansion from contraction. Non-manufacturing business activity was unchanged at 49.7%, and the composite output index rose 0.3 points to exactly 50.0%. Underneath, production rose 0.7 points to 50.5%, back above the line, while new orders were unchanged at 49.4%. Medium firms rose 1.4 points to 49.8% and small firms 0.3 to 47.8%, but large firms fell 0.6 points to 49.6% — the only size class moving the wrong way.</p>
+<p class="field">What it means</p><p>A composite at exactly 50.0% is a coin landing on its edge, so the detail matters more than the headline. Production above the line with new orders flat is output running ahead of demand, which shows up later as inventory. And large firms slipping while small ones improve inverts the usual pattern of a Chinese slowdown.</p>
+<p class="field">Watch next</p><p>The Caixin manufacturing PMI on 1 December, which samples smaller and more export-exposed firms.</p>
+</div>
+<div class="item">
+<h2>OPEC+ pushed the 2027 quota fight to June, and Brent’s benchmark changed contract today</h2>
+<p class="field">What happened</p><p>Sunday’s OPEC+ ministerial left production targets unchanged and set no 2027 quotas. The group endorsed its Maximum Sustainable Production Capacity assessment as the reference for next year’s baselines, but sent further deliberations with independent consultants out to the end of March 2027, and put the baseline decision itself at the 43rd ministerial on 6 June 2027, or earlier “if market conditions may permit”. The statement names no individual countries, so reporting that Iraq rejected its capacity figure as too low belongs to The National, not the communiqué. Separately, Brent’s January contract expired today at $96.20; February, the benchmark from tomorrow, traded around $92.</p>
+<p class="field">What it means</p><p>Deferring the baselines while endorsing the audit that would set them keeps the disagreement alive without resolving it. And the two Brent numbers in circulation today are two contracts, not a discrepancy: the gap is the spread between an expiring month and the next one.</p>
+<p class="field">Watch next</p><p>Capacity deliberations to end-March; the joint monitoring committee meets every two months.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Riverlane raises $140m with Nvidia and AMD Ventures on the register</h2>
+<p class="field">What happened</p><p>Cambridge-based Riverlane, which builds real-time quantum error correction, announced a 140 million dollar Series D led by Planet First Partners at a stated valuation of more than 1.2 billion. AMD Ventures, Nvidia and Rigetti Computing took strategic participations, alongside Fidelity International for certain funds, Ten Eleven Ventures, Railpen, Liberty Global and Future Planet Capital, with existing holders Cambridge Innovation Capital, ETF Partners and Paeonia Group also taking part. The announcement does not say the round has closed, and the valuation is the company’s and its investors’ figure rather than an independent mark.</p>
+<p class="field">What it means</p><p>Error correction is the unglamorous half of quantum computing and the half that decides whether the rest works, so a round this size led by a generalist rather than a strategic says something about where the risk is now thought to sit. The Nvidia and AMD participations are the part to watch: both are buying optionality on a substrate that would eventually compete with their own silicon.</p>
+<p class="field">Watch next</p><p>Whether a filing confirms the amount, and whether either strategic takes a board seat.</p>
+</div>
+<div class="item">
+<h2>An Indian launch startup raises $75m for a reusable rocket it has not yet hot-fired</h2>
+<p class="field">What happened</p><p>Bengaluru-based Astrobase, founded in 2024 by CoinDCX co-founder Neeraj Khandelwal and former ISRO propulsion scientist Devakumar Thammisetty, raised a 75 million dollar all-equity Series A led by Peak XV Partners, with a subsidiary of the Abu Dhabi Investment Authority, Stargazer Fund and All In Capital. Total equity raised is now 84 million — a cumulative figure, not a round. It is building a medium-lift reusable rocket around the Everest, an 800-kilonewton oxygen-methane full-flow staged-combustion engine it says is roughly 80% 3D-printed, and targets a first orbital launch in early 2029. Components have been tested; no full-scale integrated hot-fire has been completed. It has no launch customers and will not take bookings until one is.</p>
+<p class="field">What it means</p><p>Full-flow staged combustion is the cycle SpaceX needed years and a great many destroyed engines to make work, and Astrobase is attempting it as its first engine rather than its third. The honest read is that this round buys the hot-fire campaign; 2029 is a target with no demonstrated engine behind it. A valuation near half a billion came from an unnamed source and is unconfirmed.</p>
+<p class="field">Watch next</p><p>The full-scale Everest hot-fire, which the company says is mid-campaign.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Senate Democrats pick a leader tomorrow morning, by secret ballot</h2>
+<p class="field">What happened</p><p>The Democratic caucus votes on its leader on Tuesday 1 December at 9:30 a.m., behind closed doors and by secret ballot, with Chris Van Hollen challenging Chuck Schumer. The caucus will number 56 in the next Congress and 28 votes wins — a figure that already assumes one abstention, since a majority of all 56 would be 29. On CBS’s Face the Nation on Sunday, Van Hollen put his own count at “we’re north of 15, I think” and said “you’ll get an answer on Tuesday, December 1”. Two wires put Schumer’s public backers at 16 as of 22 November. One outlet, and only one, reports 55 expected to vote because Amy Klobuchar plans to abstain.</p>
+<p class="field">What it means</p><p>The secret ballot is the whole story: there is no traceability on a private vote, so both sides’ commitment counts are softer than they look. Van Hollen’s “north of 15” and Schumer’s 16 are not even inconsistent — one is a private canvass, the other a public tally.</p>
+<p class="field">Watch next</p><p>9:30 a.m. Tuesday, and whether the result comes with a count or only an outcome.</p>
+</div>
+<div class="item">
+<h2>Eleven days to the funding deadline, and the week the House has noticed contains no funding bill</h2>
+<p class="field">What happened</p><p>Continuing appropriations run out on 11 December 2026; section 106(3) of Division A of Public Law 119-103 names the date, and that is eleven days from today. The House’s published text-of-bills schedule for this week lists 23 measures — 19 under suspension of the rules and four pursuant to a rule — and none is a continuing resolution or an appropriations bill. The Rules Committee meets at 4 p.m. today on four items, none of them a funding vehicle. Appropriations has published nothing since 25 November, Budget nothing since 20 November. Roll Call reports the White House has proposed a stopgap running to 31 March.</p>
+<p class="field">What it means</p><p>A holiday-weekend gap on a committee feed proves nothing on its own. But a noticed floor schedule is an affirmative document: as of this morning the chamber has said what it intends to do this week, and funding is not on the list. That leaves two working weeks and no text.</p>
+<p class="field">Watch next</p><p>Whether a continuing resolution reaches the Rules Committee’s calendar this week; 11 December.</p>
+</div>
+<div class="item">
+<h2>A House recount starts today, and the Supreme Court’s Wednesday case has lost the man it is named after</h2>
+<p class="field">What happened</p><p>Minnesota’s first district recount begins in each county today. The state canvassing board certified Jake Johnson of the DFL ahead of Republican Brad Finstad by 324 votes, or 0.1% — inside the 0.25% threshold for a publicly funded recount, which Finstad requested. The board reconvenes on 8 December and the state prints no end date. It is one of three races still uncalled, with Democrats at at least 259 seats — their largest since 1990, and unofficial. Separately, the Supreme Court hears a consolidated Second Amendment pair on Wednesday, listed on its December calendar as Viramontes v. Cook County and Grant v. Higgins — but the docket shows Cutberto Viramontes was dismissed under Rule 46.2 on 23 November, with a suggestion of mootness deferred to argument.</p>
+<p class="field">What it means</p><p>A 324-vote recount rarely moves a result. The court item is the live one: a case can keep its caption after losing the petitioner it is named for, and with mootness deferred, the first thing the justices may decide is whether they are deciding anything. Our file has called these the assault-weapons cases; neither docket states the question presented.</p>
+<p class="field">Watch next</p><p>8 December in St Paul; Wednesday at 10 a.m. in Washington.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Spain’s right wins a majority, and Vox is in line for a Spanish cabinet for the first time since Franco</h2>
+<p class="field">What happened</p><p>At 98.99% of Sunday’s snap general election counted, preliminary Interior Ministry results give the People’s Party 132 seats, the Socialists 116 and Vox 52. PP and Vox together hold 184 of 350, clearing the 176 needed for an absolute majority by eight; Vox held 33 in 2023, so the gain is 19. Turnout was provisionally about 79.5%, the highest in more than 40 years. Pedro Sánchez conceded and telephoned Alberto Núñez Feijóo. No coalition has been agreed: both parties are open to one and Vox is expected to seek cabinet posts, but no offer has been made or accepted. The new parliament convenes on 23 December, after which King Felipe VI nominates a candidate.</p>
+<p class="field">What it means</p><p>A concession is not a certification and a majority on paper is not a government: whether Vox sits in the cabinet or supports from outside is the whole remaining question. Our own caveat — every Spanish official source, the ministry’s results site included, is refused at this desk’s network, so this count reaches us through a wire citing the ministry rather than from the ministry.</p>
+<p class="field">Watch next</p><p>23 December, and the King’s consultations before a confidence vote needing 176.</p>
+</div>
+<div class="item">
+<h2>A 139-drone night, 104 claimed down, and 25 unaccounted for</h2>
+<p class="field">What happened</p><p>Ukraine’s air force said Russia launched 139 attack drones from 18:00 on 29 November. As of 07:30 it said 104 had been shot down or suppressed, with up to 10 still in Ukrainian airspace; strikes were recorded at 22 locations and debris or crashes at 11. Four outlets carry those figures and all four transcribe one air force statement, so this is one source and a belligerent’s account of its own air defence. Interfax says the attack was still running; Censor.NET does not. In Zaporizhzhia the regional administration head, Mykhailo Semikin, reported 10 injured by 06:46 and the emergency service later said 11. Across the border a drone struck about 7 kilometres from Dorohusk, and the Polish Operational Command said no violations of Polish airspace were observed.</p>
+<p class="field">What it means</p><p>104 down plus 10 still airborne is 114 of 139, leaving 25 unaccounted for, and the 33 strike-and-debris locations cannot be mapped onto them. That gap is the normal state of this beat, not an error: a count published while the attack is still running is interim by construction. Note the Polish wording — no violation observed is weaker than none occurred.</p>
+<p class="field">Watch next</p><p>Whether any closing figure is published; and the Polish air-defence posture along the Chełm stretch.</p>
+</div>
+<div class="item">
+<h2>Taiwan has three recount applications and a county that briefly could not find its ballots</h2>
+<p class="field">What happened</p><p>Three narrow losers from Saturday’s local elections are seeking recounts. Chang Chia-chun of the Kuomintang, who lost Yunlin County to the Democratic Progressive Party’s Liu Chien-kuo by 173 votes, applied citing discrepancies against her own records and “more than 8,000 invalid ballots”. The Yunlin District Court sent more than a dozen staff to secure the materials. Voter registers for two Douliu City polling stations were found missing during a noon inventory, and as sealing began around 4 p.m. nearly 2,000 county commissioner ballots and unused ballots from four other stations were also unaccounted for. None of the registers or unused ballots had been located by press time. Chang Chun, an independent who lost Hualien by 357 votes, filed on Sunday.</p>
+<p class="field">What it means</p><p>The filings are routine: a runner-up has seven days to apply where the margin is no more than 0.3% of valid votes, and margins of 173 and 357 votes are the statute working as designed. The missing paperwork is not. Nothing here suggests an altered result, but a county that mislays voter registers on the day a court arrives to seal them has handed the losing side its argument for nothing.</p>
+<p class="field">Watch next</p><p>Whether the registers surface; the seven-day application window runs out this week.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://nvidianews.nvidia.com/news" target="_blank" rel="noopener">NVIDIA — Board Reinstates Jensen Huang as President, CEO and Board Director (23 Nov)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm" target="_blank" rel="noopener">SEC — NVIDIA Form 8-K, Item 5.02, event 22 Nov 2026</a></li>
+<li><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank" rel="noopener">Senate Banking — Protecting America’s AI Advantage: Oversight of U.S. Export Controls, 3 Dec</a></li>
+<li><a href="https://chinaselectcommittee.house.gov/media/press-releases/jensen-huang-and-nvidia-agree-to-appear-before-congress" target="_blank" rel="noopener">House Select Committee on China — Jensen Huang and NVIDIA agree to appear before Congress</a></li>
+<li><a href="https://data.sec.gov/submissions/CIK0001045810.json" target="_blank" rel="noopener">SEC — NVIDIA filing index</a></li>
+<li><a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" target="_blank" rel="noopener">TechCrunch — Rocket, an Indian rival to Lovable and Replit, is shutting down</a></li>
+<li><a href="https://www.techi.com/kospi-jumps-korea-market-stabilization-fund-sk-hynix-samsung-skhy/" target="_blank" rel="noopener">TECHi — Seoul jumps 6.2%; SK hynix up 11%</a></li>
+<li><a href="https://money.udn.com/money/story/5612/9910873" target="_blank" rel="noopener">money.udn / CNA — Taiex closes up 1,811 points; TSMC up NT$100</a></li>
+<li><a href="https://newtalk.tw/news/view/2026-11-30/1074624" target="_blank" rel="noopener">Newtalk — foreign investors net buy NT$34.287bn, ending a ten-session streak</a></li>
+<li><a href="https://en.fnnews.com/news/202611301604268449" target="_blank" rel="noopener">FNN — Nikkei closes above 60,000 for the first time since the 13th</a></li>
+<li><a href="https://english.news.cn/20261130/ecac8f83d8954a2f8b05fd4bbdb19f1a/c.html" target="_blank" rel="noopener">Xinhua — Nikkei reclaims 60,000 on dip-buying of AI and chip shares</a></li>
+<li><a href="https://www.newsquawk.com/headlines/sk-hynix-000660-ks-is-reportedly-seeking-to-begin-construction-of-a-us-dram-fabrication-plant-in-december-maeil-reports" target="_blank" rel="noopener">Newsquawk — SK hynix reportedly seeking a December start on a US DRAM fab (Maeil)</a></li>
+<li><a href="https://www.koreajoongangdaily.com/business/koreas-top-financial-groups-move-to-double-stock-market-rescue-fund/12998294" target="_blank" rel="noopener">Korea JoongAng Daily — Korea’s top financial groups move to expand the stock market fund</a></li>
+<li><a href="https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes" target="_blank" rel="noopener">Korea Times — Seoul stocks surge more than 6% on foreign buying and stabilisation-fund hopes</a></li>
+<li><a href="https://www.fsc.go.kr/eng/pr010101" target="_blank" rel="noopener">Financial Services Commission — English press releases (newest item 26 Nov)</a></li>
+<li><a href="https://longbridge.com/en/news/307181119" target="_blank" rel="noopener">Longbridge — Hong Kong stocks close, 30 November</a></li>
+<li><a href="https://www.thestandard.com.hk/finance/article/350008/Hong-Kong-shares-close-higher-on-Novembers-last-trading-day" target="_blank" rel="noopener">The Standard — Hong Kong shares close higher on November’s last trading day</a></li>
+<li><a href="https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html" target="_blank" rel="noopener">National Bureau of Statistics — November 2026 PMI release</a></li>
+<li><a href="https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html" target="_blank" rel="noopener">National Bureau of Statistics — Huo Lihui, interpretation of the November PMI</a></li>
+<li><a href="https://app2.msci.com/webapp/index_ann/DocGet?format=html&amp;lang=en&amp;pub_key=t6TJpGLKQvg%3D" target="_blank" rel="noopener">MSCI — November 2026 Index Review, effective at the 30 November close</a></li>
+<li><a href="https://www.opec.org/pr-detail/2063628-29-november-2026.html" target="_blank" rel="noopener">OPEC — 29 November 2026 ministerial statement</a></li>
+<li><a href="https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/" target="_blank" rel="noopener">The National — OPEC+ holds output steady as capacity audit row delays 2027 quotas</a></li>
+<li><a href="https://financefeeds.com/brent-crude-oil-price-96-20-monday-opec-plus-defers-2027-quotas-to-june-bull-93-85-bear-89-87/" target="_blank" rel="noopener">FinanceFeeds — Brent January expires Monday at $96.20; February at $91.71</a></li>
+<li><a href="https://kalshi.com/markets/kxfeddecision/fed-meeting" target="_blank" rel="noopener">Kalshi — December Fed decision contract prices</a></li>
+<li><a href="https://tech.eu/2026/11/30/riverlane-secures-140m-series-d-to-scale-its-quantum-error-correction-technology" target="_blank" rel="noopener">Tech.eu — Riverlane secures $140m Series D</a></li>
+<li><a href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/" target="_blank" rel="noopener">TechCrunch — India’s Astrobase raises $75m to build reusable rockets</a></li>
+<li><a href="https://www.cbsnews.com/news/face-the-nation-full-transcript-11-29-2026/" target="_blank" rel="noopener">CBS News — Face the Nation full transcript, 29 November 2026</a></li>
+<li><a href="https://rollcall.com/2026/11/30/this-week-senate-democrats-elect-a-leader-nvidia-ceo-testifies" target="_blank" rel="noopener">Roll Call — This week: Senate Democrats elect a leader, Nvidia CEO testifies</a></li>
+<li><a href="https://www.thebanner.com/politics-power/national-politics/van-hollen-schumer-majority-lead-V3D4UCNBMBHB3JUBRQQWGAIVDA/" target="_blank" rel="noopener">Baltimore Banner — Van Hollen’s challenge to Schumer</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf" target="_blank" rel="noopener">govinfo — Public Law 119-103, Division A, section 106(3)</a></li>
+<li><a href="https://docs.house.gov/floor/Default.aspx?date=2026-11-30" target="_blank" rel="noopener">House — Text of bills for the week of 30 November 2026</a></li>
+<li><a href="https://rules.house.gov/media/announcement/meeting-announcement-november-30-2026" target="_blank" rel="noopener">House Rules Committee — meeting announcement, 30 November 2026</a></li>
+<li><a href="https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/" target="_blank" rel="noopener">Minnesota Secretary of State — State Canvassing Board certifies the 2026 general election</a></li>
+<li><a href="https://www.wral.com/news/ap/07b3c-democrats-clinch-a-historic-house-majority-of-at-least-259-seats-the-largest-since-1990/" target="_blank" rel="noopener">AP via WRAL — Democrats clinch a House majority of at least 259 seats</a></li>
+<li><a href="https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf" target="_blank" rel="noopener">Supreme Court — December 2026 argument calendar</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html" target="_blank" rel="noopener">Supreme Court — docket 25-238</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html" target="_blank" rel="noopener">Supreme Court — docket 25-566</a></li>
+<li><a href="https://english.news.cn/europe/20261130/29619c9ea0904648885d76c5e6c15e16/c.html" target="_blank" rel="noopener">Xinhua — Spain’s PP wins election; preliminary Interior Ministry results at 98.99%</a></li>
+<li><a href="https://www.thenationalnews.com/news/europe/2026/11/30/right-wing-parties-triumph-in-spanish-election-as-pedro-sanchez-defeated/" target="_blank" rel="noopener">The National — Right-wing parties triumph in Spanish election as Sánchez defeated</a></li>
+<li><a href="https://www.rte.ie/news/2026/1129/1601031-spain-election/" target="_blank" rel="noopener">RTÉ — People’s Party wins Spanish general election</a></li>
+<li><a href="https://censor.net/en/news/4036197/russia-attacked-ukraine-with-139-strike-uavs-air-defense-shot-down-and-suppressed-104-drones-air" target="_blank" rel="noopener">Censor.NET — Russia attacked Ukraine with 139 strike UAVs; 104 downed or suppressed</a></li>
+<li><a href="https://en.interfax.com.ua/news/general/1244213.html" target="_blank" rel="noopener">Interfax-Ukraine — attack ongoing, up to 10 UAVs still in the air</a></li>
+<li><a href="https://www.kyivpost.com/post/91560" target="_blank" rel="noopener">Kyiv Post — Zaporizhzhia casualties, 30 November</a></li>
+<li><a href="https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjski-dron-uderzyl-7-km-od-dorohuska-odwolano-alert-rcb" target="_blank" rel="noopener">Defence24 — Russian drone struck 7 km from Dorohusk; RCB alert lifted</a></li>
+<li><a href="https://www.taipeitimes.com/News/front/archives/2026/11/30/2003868613" target="_blank" rel="noopener">Taipei Times — Three candidates seek recounts; Yunlin ballots unaccounted for</a></li>
+<li><a href="https://focustaiwan.tw/politics/202611290003" target="_blank" rel="noopener">Focus Taiwan — 2026 local election results</a></li>
+<li><a href="https://focustaiwan.tw/business/202611240019" target="_blank" rel="noopener">Focus Taiwan — Taiwan shares post their largest single-day point gain on record, 24 Nov</a></li>
+<li><a href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener">NYSE — holidays and trading hours</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-11-30-daily.pdf">PDF</a></span>
+</div></div></body></html>
