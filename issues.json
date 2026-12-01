@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-01",
+  "kind": "daily",
+  "dateline": "Tuesday, December 1, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-01-daily.html",
+  "pdf": "pdf/2026-12-01-daily.pdf",
+  "standfirst": "Two of America's leading AI labs argued for limits on the frontier on Monday: Anthropic delayed its next model's pretraining by at least six weeks, and Dario Amodei urged legislation imposing a 60-to-90-day wait before a new frontier model may be used to improve the next one; OpenAI, later the same day and without mentioning Anthropic, endorsed evolving limits on capability while naming no number, no agency and no enforcer."
+ },
+ {
   "date": "2026-11-30",
   "kind": "daily",
   "dateline": "Monday, November 30, 2026",
