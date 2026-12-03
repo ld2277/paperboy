@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Thursday, December 3, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Thursday, December 3, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Two House committees published accounts of the same closed interview with Nvidia&#x27;s general counsel on Wednesday, and only one of them mentions the president.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>AWS will run Claude inside customers&#x27; own buildings, and OpenAI&#x27;s models too</h2>
+<p class="field">What happened</p><p>At re:Invent on Wednesday, Amazon said its AI Factories can now put frontier models on-premises: the customer provides the physical space and power, AWS deploys, operates and manages the hardware. Claude Opus, Sonnet, Haiku and Fable are covered, and customers can run Claude Code, Claude Cowork and a chat experience on the same systems. AWS says its Nitro v7 layer provides what it calls Zero Operator Access, and that neither it nor the model providers use customer content for training. Akbank in Turkiye, and Forlex and Petrobras in Brazil, are named as wanting it. The AWS headline names OpenAI&#x27;s models in the same breath. No pricing was disclosed.</p>
+<p class="field">What it means</p><p>This is the sovereignty trade made concrete. Banks, oil companies and governments that cannot put prompts on someone else&#x27;s servers now have a route, and the price is letting AWS operate a rack in your building. Note what is not first here: Google shipped Gemini into customer data centres in August 2025 and Microsoft followed in February. What is new is that both of the largest closed labs are now shippable behind a customer&#x27;s own wall, which turns data residency from a reason to buy an open-weight model into a procurement line item.</p>
+<p class="field">Watch next</p><p>Whether Petrobras converts. A named oil major in production is the reference customer this product needs.</p>
+</div>
+<div class="item">
+<h2>Sanders calls AI a national emergency, pushing a bill that has existed since September</h2>
+<p class="field">What happened</p><p>In prepared floor remarks on Wednesday, Bernie Sanders said that “in my view AI is a national emergency and demands immediate and bold action from Congress,” invoked Geoffrey Hinton&#x27;s ten-to-twenty-percent extinction estimate and Yoshua Bengio&#x27;s “we&#x27;re playing with fire,” and closed with “I would rather be safe than sorry.” His office describes the ask as a pause on advanced AI and a ban on superintelligence. That is not a new bill. The Ban Artificial Superintelligence Act was introduced on 23 September as H.R. 10538 and S. 5493 with Representative Greg Casar, and would create a cabinet-level AI regulator, pause advanced development until it is running, and carry prison terms of up to twenty years.</p>
+<p class="field">What it means</p><p>The arithmetic underneath is more interesting than the rhetoric. Sanders anchored the case in local data-centre referendums rather than existential risk, and those are going one way: Ballotpedia counts 55 measures decided this year, with voters favouring limits in 52. That is a local-politics coalition rather than a safety coalition, and it is the thing that could actually move a chamber. He said 46 of 47 communities; the count has since moved twice.</p>
+<p class="field">Watch next</p><p>Hollis, Maine votes on 8 December and Mandan, North Dakota on 15 December.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Two committee readouts of one closed room, and only one of them mentions the president</h2>
+<p class="field">What happened</p><p>Nvidia&#x27;s general counsel Tim Teter sat for a transcribed interview with the House Foreign Affairs Committee on Tuesday, and on Wednesday both sides published an account. The majority&#x27;s five takeaways cover Teter&#x27;s own feelings about Jensen Huang&#x27;s reinstatement, export conditions he received from a Commerce under secretary and shared with Alibaba and ByteDance, two facilitators Chinese customers asked Nvidia to use, the October 2025 block on Megaspeed, and Alice Huang&#x27;s refused request for a China government-affairs job. Ranking Member Gregory Meeks&#x27;s release leads with what is absent from all five: that Teter testified “the president personally negotiated with Jensen Huang over a government cut of H200 chip sales to China,” that he warned there was “no legal or constitutional way to simply hand over company profits to the U.S. government,” and that the administration then “concocted a workaround to collect a 25% tariff on H200 chip exports.”</p>
+<p class="field">What it means</p><p>We went looking for the tariff and found five documented zeroes. The Federal Register has nothing; its only H200 document is a licensing rule from January. Commerce&#x27;s export bureau has published no such release, no presidential action covers it, and Nvidia&#x27;s own filings disclose revenue sharing with neoclouds and nothing with the government. The allegation is also strange on its face, because the Constitution forbids taxes on exports, which is plausibly the very objection Meeks says Teter raised. A sentence in a minority press release is not a record.</p>
+<p class="field">Watch next</p><p>The transcript, promised midweek, is published at neither committee. It is the one document that would turn four press releases into a record.</p>
+</div>
+<div class="item">
+<h2>Huang testifies in the open this morning, and his written statement is already up</h2>
+<p class="field">What happened</p><p>Senate Banking has Huang as its sole witness at ten o&#x27;clock in Hart 216, under the title “Protecting America&#x27;s AI Advantage: Oversight of U.S. Export Controls.” His statement is posted ahead of the gavel. In it he says he “did not see clearly enough, until recently, NVIDIA&#x27;s place in geopolitics”; that “I did not believe Megaspeed was diverting chips to China”; that “diversion is not acceptable and will not be tolerated”; and that Nvidia has deployed detection technology it calls Fleet Intelligence. It names a new chief compliance officer, a vice president of global intelligence, and a board committee for national security and export control. No committee document says an oath was administered, so we are not calling it sworn; Meeks&#x27;s release about Tuesday&#x27;s House session does say Huang “admitted under oath,” and that is Meeks&#x27;s characterisation.</p>
+<p class="field">What it means</p><p>Tuesday&#x27;s session was closed and reached the public only as competing press releases. This one is open, on camera and transcribed, which is why the written statement matters: it is the company&#x27;s position fixed in advance of questioning. The gap worth watching is between “I did not believe” and what a compliance reorganisation built in nine days implies the company had come to believe by 30 November.</p>
+<p class="field">Watch next</p><p>Nvidia&#x27;s 10-Q for the quarter ended 25 October is due tomorrow and is not yet filed.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>The ten-year is back above five percent, six days before the last projections meeting of the year</h2>
+<p class="field">What happened</p><p>Treasury&#x27;s par yield curve puts the ten-year at 5.06% on Monday 1 December, up 13 basis points from 4.93% on 30 November. That is the first reading at or above five percent since 19 November, and it is not a high: 13 November printed 5.15% and the 2026 peak is 5.31% on 5 October. Nothing has published for 2 December, so this is Monday&#x27;s number, and a par yield is a curve construction rather than a traded quote.</p>
+<p class="field">What it means</p><p>The Fed meets on 8 and 9 December, and it is a projections meeting, the last of the year. The target range is 3.75 to 4.00 percent, September was a quarter-point increase, and the October hold carried two dissents from governors who wanted another one. So the long end is repricing into a meeting where the hawkish case is already on the record with names attached.</p>
+<p class="field">Watch next</p><p>The projections on 9 December, and whether Cook and Hammack dissent again or win. No governor has spoken since 25 November; the Board is in blackout.</p>
+</div>
+<div class="item">
+<h2>New York sold the chip complex and Asia bought it back the next morning</h2>
+<p class="field">What happened</p><p>Wednesday&#x27;s US close was a rotation: the S&amp;P 500 finished at 7,401.26, down 2.94 points, and the Nasdaq composite at 24,689.01, down 111.03, while the Dow added 321.99 to 51,257.32. Nvidia did the damage, closing at 151.72 dollars, down 3.16%. Thursday in Asia went the other way on the same names: the Nikkei 225 closed at 61,609.90, up 977.17 or 1.6%, a sixth straight gain; the Kospi at 5,518.27, up 3.17%; the Taiex up 1.92%. Hong Kong and the mainland did not join, the Hang Seng closing at 22,536.62 and the Shanghai Composite at 3,664.02, both slightly lower.</p>
+<p class="field">What it means</p><p>Two sessions, one stock, opposite conclusions. New York marked Nvidia down on congressional risk; Tokyo, Seoul and Taipei bought the memory and foundry names that sell into it, on the view that an export fight over Chinese demand does not reduce the American demand they are filling. Oil held its spike behind both: ICE Brent February settled at 95.33 dollars on Wednesday, NYMEX WTI January at 86.99.</p>
+<p class="field">Watch next</p><p>ISM&#x27;s services survey at ten this morning. October&#x27;s reading was 54.5%.</p>
+</div>
+<div class="item">
+<h2>Tesla&#x27;s shareholders vote on its chair today, and the headline valuation is not a disagreement</h2>
+<p class="field">What happened</p><p>The annual meeting is at four this afternoon Eastern at Giga Texas; voting closed at 11:59 last night. Of three ballot items only one is contested, the re-election of chair Robyn Denholm, against whom both ISS and Glass Lewis have recommended — ISS on the board&#x27;s unresponsiveness to a shareholder vote, Glass Lewis on board gender diversity. Tesla&#x27;s own letter called the advice “myopic, misguided and based on misconceptions.” Last year&#x27;s worst result was 35% against a director, and Musk votes about a fifth of the company.</p>
+<p class="field">What it means</p><p>One number needs correcting, including in our own earlier framing. The 1.5 trillion dollars and roughly 3.5 trillion in circulation are not rival estimates of a deal: the first is Tesla&#x27;s own market capitalisation, 1.59 trillion at Wednesday&#x27;s close, and the second describes a combined Tesla-and-SpaceX entity. Different denominators. The merger talks themselves remain unconfirmed, and Tesla has filed nothing disclosing them.</p>
+<p class="field">Watch next</p><p>The Denholm tally. Anything near a third against, with no deal yet to vote on, is the number a special committee would have to live with.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Jeff Dean&#x27;s four-month-old company raised a 1.2 billion dollar seed, and Alphabet is on the register</h2>
+<p class="field">What happened</p><p>Discovery Loop, the Palo Alto public benefit corporation Dean founded in August with Sanjay Ghemawat, Quoc Le and Oriol Vinyals, says it has closed an oversubscribed seed round of 1.2 billion dollars. Radical Ventures and Khosla Ventures co-led; Lightspeed, Kleiner Perkins, Doerr Capital and Alphabet participated, alongside more than 200 angels including Geoffrey Hinton, Yann LeCun, Fei-Fei Li, John Hennessy, Jennifer Doudna and Vint Cerf. The company has 43 people, hired through more than 400 in-person interviews, and has built its own version control, file system, cluster scheduler and coding harness so that agents improve its internal tools. It says it has run more than 5,000 automated improvement loops. No valuation is disclosed by the company or its investors, and a 50 billion dollar figure circulating on aggregator sites has no first-party source.</p>
+<p class="field">What it means</p><p>The cap table is the story: Alphabet writing a cheque to the company its own chief scientist left in August, with Hinton and LeCun in the same angel list. And Dean&#x27;s own claim is the clearest statement anyone has made of the thing Washington spent Wednesday worrying about — “Based on various metrics, we are at least 10x as productive per person as what we have seen elsewhere” — agents improving the tools that build the agents, asserted as an operating result rather than a forecast.</p>
+<p class="field">Watch next</p><p>A Form D, due within fifteen days of the first sale, which would put the raise on the public record.</p>
+</div>
+<div class="item">
+<h2>Planet A closes 200 million euros and drops the climate-only mandate</h2>
+<p class="field">What happened</p><p>The Berlin firm has closed its second fund at 200 million euros, up from 160 million in 2023, and widened its remit from climate to European foundational technologies, organised around what it calls autonomy, resilience and adaptive and restorative capacity. The European Investment Fund joins as a new limited partner alongside returning KfW Capital, EIFO and REWE Group, and Roel Janssen joins as a general partner. Defence is explicitly excluded, with general partner Nick de la Forge saying the reasoning is “honestly a very personal one,” and that “the fundraising environment right now is an absolute pain.” Both funds target around 30 investments. From the same day, the data startup Eon raised 250 million dollars at a seven billion valuation, led by Georgian.</p>
+<p class="field">What it means</p><p>Watch what the mandate change actually does. A climate fund that rebrands toward resilience while ruling defence out is threading a needle: European limited partners now want sovereignty exposure, and sovereignty is where the defence money lives. The EIF coming in on those terms is the signal, because it is the institution with the least freedom to be sentimental about the carve-out.</p>
+<p class="field">Watch next</p><p>Whether the next European generalist fund keeps the exclusion. Planet A is the test case.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The Supreme Court heard the AR-15 cases, and the escape hatch is still open</h2>
+<p class="field">What happened</p><p>The consolidated cases were argued on Wednesday on one question: whether the Second and Fourteenth Amendments guarantee a right to possess AR-15 platform and similar semiautomatic rifles. The pairing at the lectern was the detail of the day. Solicitor General D. John Sauer argued for the United States supporting the challengers, and Elizabeth Prelogar, his immediate predecessor in that office, argued for Cook County and Connecticut. Sotomayor asked “why can&#x27;t the legislature make the judgment that that kind of weapon is too dangerous to carry?”; Barrett suggested governments could “maybe regulate the heck out of it.”</p>
+<p class="field">What it means</p><p>The transcript runs 162 pages and the half carrying the respondents&#x27; argument is not retrievable to us, which matters more than it sounds. On 24 November the Court deferred Cook County&#x27;s request to dismiss the case as moot until after argument, citing a 2023 precedent, after one of the two named petitioners dropped out. So a merits ruling on the most-owned rifle in the country and a one-paragraph dismissal are both still live, and we cannot tell you whether the bench raised it.</p>
+<p class="field">Watch next</p><p>An order list. A dismissal, if it comes, arrives without further argument.</p>
+</div>
+<div class="item">
+<h2>A firing squad is set for Saturday and the stay application is sitting with one justice</h2>
+<p class="field">What happened</p><p>The Tenth Circuit on Wednesday vacated the district court stay blocking the military execution of Nidal Malik Hasan, the 2009 Fort Hood shooter, in a per curiam order from Chief Judge Jerome Holmes and Judges Timothy Tymkovich and Carolyn McHugh, no dissent recorded. The panel called an imminent-threat theory “patently frivolous” and the scheduling orders “facially neutral.” Hours later his ACLU counsel filed an application for a stay with Justice Gorsuch as circuit justice, its cover page reading “execution set for December 5, 2026, 1PM CST,” moved from 3 December. As of this morning the docket carries exactly one entry: the application. No order, no referral, no response ordered.</p>
+<p class="field">What it means</p><p>The surviving claim is constitutional rather than factual: that the President and the Secretary of War exercised unlawful command influence over the approval and scheduling of the execution, which counsel says did not exist as a claim until the President acted on 2 October. One justice now decides, over two days, whether it gets looked at before it becomes unreviewable. The judges below called this the first military execution since 1961.</p>
+<p class="field">Watch next</p><p>The 26A785 docket. Anything other than silence by Friday evening is the answer.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Six of Bennett&#x27;s seven MKs walk out on him, three days before the mandate dies</h2>
+<p class="field">What happened</p><p>Naftali Bennett said on Wednesday night that he would not sit in a minority government dependent on Israel&#x27;s main Arab factions. On Thursday morning all six other members of his own faction inside B&#x27;Yachad broke with him and met Gadi Eisenkot directly, acting, they said, independently of other factions. B&#x27;Yachad&#x27;s twelve seats are Bennett&#x27;s seven plus Yair Lapid&#x27;s five-member Yesh Atid, and Lapid commended the six. Eisenkot&#x27;s bloc stands at 48 of 120 against a Netanyahu-led 53, with Arab-led parties holding 19 and United Torah Judaism 7. His aides say that if the Joint List&#x27;s 11 and Ra&#x27;am abstain alongside UTJ, he wins a confidence vote 48 to 46.</p>
+<p class="field">What it means</p><p>The clock is the story. The mandate expires on Sunday 6 December and President Herzog may extend it by up to fourteen days, to 20 December. So Eisenkot has three days to turn a 48-seat bloc plus three abstentions nobody has secured into a government, or to ask for more time, which is itself an admission. Neither Arab party has agreed to abstain, there is no Haredi agreement, and the agreements announced on 1 December are not documented as signed.</p>
+<p class="field">Watch next</p><p>Sunday. Either a swearing-in, an extension, or a mandate handed back.</p>
+</div>
+<div class="item">
+<h2>Moscow tells embassies to leave Kyiv, and Germany&#x27;s ambassador declines to say he was targeted</h2>
+<p class="field">What happened</p><p>A daytime drone attack on central Kyiv on Wednesday killed nine city residents including a sixteen-year-old girl and injured 59 including a two-year-old, according to Mayor Vitali Klitschko; the emergency service counted ten dead in the city. Interior Minister Ivan Vyhivskyi put the national toll at 24 killed and more than 90 injured as of Wednesday evening. On Thursday morning a strike hit a shopping centre roof in Obolon, killing four, after 88 drones overnight. A drone struck a parking area across the street from the German embassy, damaging its facade and windows; no staff were hurt. Russian foreign ministry spokeswoman Maria Zakharova had already said foreign embassies should leave Kyiv, after the British ambassador&#x27;s residence was damaged on 1 December.</p>
+<p class="field">What it means</p><p>The restraint is the news. Ambassador Boris Ruge said at a Kyiv briefing on Thursday that it was “too early to make a precise assessment of this particular drone strike” and “we cannot say whether this strike was deliberately targeted, but it is clear that Russia is trying to intimidate the civilian population in Ukraine.” Every headline implies a deliberate strike on a NATO member&#x27;s mission; the one man with the file in front of him will not say it.</p>
+<p class="field">Watch next</p><p>Whether any embassy actually draws down. That, not the damage, is what Moscow&#x27;s message is aimed at.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls" target="_blank" rel="noopener">Senate Banking — hearing notice and Huang written testimony, 3 December</a></li>
+<li><a href="https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-nvidia-general-counsel-tim-teter-s-transcribed-interview-with-the-house-foreign-affairs-committee" target="_blank" rel="noopener">House Foreign Affairs majority — five takeaways from Tim Teter&#x27;s transcribed interview</a></li>
+<li><a href="https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/" target="_blank" rel="noopener">House Foreign Affairs Democrats — Meeks statement following the Teter interview</a></li>
+<li><a href="https://www.federalregister.gov/api/v1/documents/2026-00789.json" target="_blank" rel="noopener">Federal Register — BIS licensing rule for advanced computing commodities, 91 FR 1684</a></li>
+<li><a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents" target="_blank" rel="noopener">Amazon — Claude on-premises via AWS AI Factories, and Managed Agents</a></li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/" target="_blank" rel="noopener">AWS — AI Factories bring Anthropic and OpenAI models to customers&#x27; own data centers</a></li>
+<li><a href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/" target="_blank" rel="noopener">Senator Sanders — prepared remarks declaring a national emergency on AI</a></li>
+<li><a href="https://news.ballotpedia.org/2026/11/15/voters-have-decided-on-47-measures-related-to-data-centers-in-2026-in-december-they-will-consider-four-more/" target="_blank" rel="noopener">Ballotpedia — 2026 local measures on data centers</a></li>
+<li><a href="https://discoveryloop.com/blog/our-seed-round" target="_blank" rel="noopener">Discovery Loop — our seed round</a></li>
+<li><a href="https://techcrunch.com/2026/12/01/europes-planet-a-looks-beyond-climate-tech-with-new-215m-fund/" target="_blank" rel="noopener">TechCrunch — Planet A&#x27;s second fund looks beyond climate tech</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" target="_blank" rel="noopener">Federal Reserve — FOMC statement, 28 October 2026</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve — FOMC meeting calendar, 8-9 December projections meeting</a></li>
+<li><a href="https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&amp;cosd=2026-11-20" target="_blank" rel="noopener">FRED — 10-year Treasury par yield, daily (DGS10)</a></li>
+<li><a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1222026-nid02122026/" target="_blank" rel="noopener">AP session table — how major US stock indexes fared, Wednesday 2 December</a></li>
+<li><a href="https://longbridge.com/en/news/307587702" target="_blank" rel="noopener">Longbridge — Hong Kong and Shanghai closing levels, 3 December</a></li>
+<li><a href="https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/02/oil-extends-gains-gulf-concerns-eia" target="_blank" rel="noopener">DTN — oil futures settlements with contract months, 2 December</a></li>
+<li><a href="https://electrek.co/2026/12/02/tesla-tsla-annual-meeting-denholm-iss-glass-lewis-spacex-merger/" target="_blank" rel="noopener">Electrek — Tesla annual meeting, Denholm, ISS and Glass Lewis</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html" target="_blank" rel="noopener">Supreme Court — docket 25-238, Khaya v. Cook County</a></li>
+<li><a href="https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf" target="_blank" rel="noopener">Supreme Court — oral argument transcript, 25-238 consolidated, 2 December</a></li>
+<li><a href="https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/" target="_blank" rel="noopener">SCOTUSblog — Supreme Court appears divided over AR-15 bans</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26a785.html" target="_blank" rel="noopener">Supreme Court — docket 26A785, Hasan application for a stay of execution</a></li>
+<li><a href="https://www.stripes.com/theaters/us/2026-12-02/court-rejects-stay-execution-hasan-23645839.html" target="_blank" rel="noopener">Stars and Stripes — Tenth Circuit rejects a stay of the Hasan execution</a></li>
+<li><a href="https://www.jta.org/2026/12/01/israel/eisenkot-and-bennett-reach-coalition-agreement-paving-way-for-minority-government" target="_blank" rel="noopener">Jewish Telegraphic Agency — Eisenkot and Bennett reach a coalition agreement</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/3/six-israeli-mps-defect-from-bennetts-party-enter-talks-with-eisenkot" target="_blank" rel="noopener">Al Jazeera — six Israeli MPs defect from Bennett&#x27;s party and enter talks with Eisenkot</a></li>
+<li><a href="https://euromaidanpress.com/2026/12/03/russias-daytime-drones-killed-at-least-nine-in-kyiv-the-next-morning-a-strike-killed-four-at-a-shopping-center/" target="_blank" rel="noopener">Euromaidan Press — Kyiv drone casualties, 2 and 3 December</a></li>
+<li><a href="https://en.interfax.com.ua/news/general/1246490.html" target="_blank" rel="noopener">Interfax-Ukraine — Ambassador Boris Ruge on the strike near the German embassy</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-03-daily.pdf">PDF</a></span>
+</div></div></body></html>
