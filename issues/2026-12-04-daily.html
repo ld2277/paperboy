@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Friday, December 4, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Friday, December 4, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Jensen Huang told the Senate he now believes computers containing NVIDIA chips are being smuggled into China — and still does not believe his one blacklisted customer was the route.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>The $50 billion number nobody else can stand up</h2>
+<p class="field">What happened</p><p>The Wall Street Journal reported that OpenAI finished November with annualised revenue of roughly $50bn, growth having stalled since the end of the third quarter and running about 20% below the company&#x27;s own fourth-quarter target, citing people familiar with the matter. The Journal blames a slow start for GPT-6.2. No other outlet has matched the figure: every carrier we can reach credits the Journal, and OpenAI has not publicly commented anywhere — not a denial, not even a documented refusal to comment. Korean outlets attributed Friday&#x27;s equity reversal directly to the report. The Associated Press&#x27;s Friday wrap does not mention OpenAI at all.</p>
+<p class="field">What it means</p><p>A flat run rate matters because of what is leveraged against it. OpenAI has committed something on the order of $750bn in compute through 2030, and a quarter of stalled growth against a bill that compounds is the whole bear case in one data point. The caution is that this is a single anonymous number in a paper we cannot read at source, and it moved markets on three continents before anyone confirmed it.</p>
+<p class="field">Watch next</p><p>Whether a second outlet matches the $50bn, or OpenAI says anything at all. Microsoft&#x27;s next quarterly disclosure is the nearest third-party read.</p>
+</div>
+<div class="item">
+<h2>Eight companies agree on post-quantum, then disagree about what they agreed</h2>
+<p class="field">What happened</p><p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a one-paragraph joint statement urging organisations to move to NIST&#x27;s post-quantum algorithms &quot;as soon as possible&quot;. It names no deadline, and the two primary copies differ on the signatory list, so treat the count as eight with a caveat. Both are dated 2 December, just outside our window; the argument about it is not. Against it: the Office of the National Cyber Director, NSA and CISA concluded recent AI advances do not pose an &quot;immediate and widespread threat&quot;; a review group of 21 external cryptographers said the findings fall far short of compromising current NIST standards; Britain&#x27;s NCSC agreed.</p>
+<p class="field">What it means</p><p>Cloudflare&#x27;s Matthew Prince, who had posted that he was briefed on something and that it was a big deal, told Fortune his &quot;hunch is that this isn&#x27;t over&quot; and that the history books &quot;might actually record that what we were really preparing for was post-AI cryptography&quot;. He also conceded the labs&#x27; breakthroughs were &quot;notably absent&quot; of anything that compromises modern encryption. Vitalik Buterin called the handling of ambiguous findings a &quot;toxic social game&quot;. Bitcoin, which does not read footnotes, fell to a two-year low.</p>
+<p class="field">Watch next</p><p>The agencies promised further disclosures and Prince forecast two years of them. Nothing is dated.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Huang concedes the smuggling, refuses the case</h2>
+<p class="field">What happened</p><p>Jensen Huang was the sole witness before Senate Banking on Thursday — &quot;Protecting America&#x27;s AI Advantage: Oversight of U.S. Export Controls&quot;, Hart 216. No committee document records an oath. Asked by Chairman Tim Scott about diversion, he said: &quot;Regretfully, I do believe that computers are being smuggled with our chips in it.&quot; It is the first time he has said it. To Senator Mike Crapo, separately, he placed the leak down the road from his customer&#x27;s customer&#x27;s customer. On the one named case he did not move: he does not believe Megaspeed diverted chips to China. Asked by Senator John Kennedy whether he had had an affair with a senior employee: &quot;Yes, sir, I did.&quot;</p>
+<p class="field">What it means</p><p>The two positions are not logically contradictory — chips can leak downstream without leaving NVIDIA improperly — but they are politically unsustainable together, because the downstream is precisely what an export licence exists to govern. He has conceded the premise of the investigation while denying its only named instance.</p>
+<p class="field">Watch next</p><p>Commerce Secretary Howard Lutnick says he will appear publicly on 17 December. No committee primary lists it yet.</p>
+</div>
+<div class="item">
+<h2>The $25 million, and the rule nobody announced</h2>
+<p class="field">What happened</p><p>Two things this desk had chased for weeks landed together. Asked by Senator Raphael Warnock whether NVIDIA gave $25m toward the White House ballroom, Huang confirmed the amount: &quot;not for President Trump&#x27;s ballroom, for the United States&#x27; ballroom.&quot; Until Thursday the figure had no primary at all; the company&#x27;s own letter to Senator Warren named a recipient but no sum. Separately, the Entity List addition we had logged as trade-press rumour turns out to be a published rule: effective 23 November, listing seven Megaspeed-linked entities across Malaysia, Singapore and Thailand. Commerce issued no press release, which is exactly why it looked like a rumour.</p>
+<p class="field">What it means</p><p>Alibaba is not named in the rule, so &quot;Alibaba&#x27;s Apex&quot; remains an outside characterisation rather than a government finding. Confirming the amount settles only the amount: a solicitation, a date and any link to H200 approval are three separate claims, none established.</p>
+<p class="field">Watch next</p><p>NVIDIA&#x27;s 10-Q for the quarter ended 26 October was due Friday and had not reached EDGAR by mid-afternoon, with no late-filing notice.</p>
+</div>
+<div class="item">
+<h2>Washington names Korea&#x27;s memory concentration, then exempts chips</h2>
+<p class="field">What happened</p><p>Fourteen Section 301 notices from the US Trade Representative published in Thursday&#x27;s Federal Register, opening the comment phase on structural manufacturing overcapacity across fourteen trading partners. The Korea notice determines that its practices &quot;are unreasonable and burden or restrict U.S. commerce&quot; and proposes tariffs of up to 15% on all Korean goods, rising to 25% if consultations disappoint. The findings lean heavily on chips: &quot;overconcentration of production in memory semiconductors&quot;, the K-Semiconductor Belt Strategy, a stated goal of doubling semiconductor exports to $200bn by 2030.</p>
+<p class="field">What it means</p><p>The proposed remedy exempts goods already covered by Section 232, explicitly including semiconductor articles. So the United States has formally found that Korea&#x27;s memory strategy distorts trade, and proposed to tax everything except memory. The determinations came on 25 November; what is new is the clock.</p>
+<p class="field">Watch next</p><p>Comments and requests to appear are due 5 January; hearings begin 25 January at the International Trade Commission.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Services accelerate into a Fed blackout</h2>
+<p class="field">What happened</p><p>The ISM Services index rose 1.3 points to 55.8% in November, which the release itself calls the highest reading since February and a 29th consecutive month of expansion. The composition is lopsided. New Orders jumped 6.0 points to 61.9%, the highest since December 2021, and Business Activity rose 5.6 to 59.4%. Employment fell 2.5 points to 48.9% and is contracting. Prices eased 4.5 points to 68.5% — still a 114th consecutive month of increases, with the twelve-month average the highest since April 2023. Fifteen industries grew; construction, management of companies, and arts and entertainment shrank.</p>
+<p class="field">What it means</p><p>This is the wrong print for a central bank that has already tightened. The range is 3.75–4.00% after a quarter-point rise in September and a 10–2 hold in October, where both dissenters wanted another increase. Demand accelerating while prices keep rising is the case those two were making.</p>
+<p class="field">Watch next</p><p>The Federal Open Market Committee meets 8–9 December with new projections. No governor has spoken publicly since 25 November.</p>
+</div>
+<div class="item">
+<h2>Asia sells the AI trade, and two stories explain it</h2>
+<p class="field">What happened</p><p>The Kospi fell 5.01% to 5,241.55 after being up 2.98% intraday, and both Korean markets tripped sell sidecars — the Kosdaq at 14:13, the Kospi at 14:43, the first simultaneous trigger in ten sessions. Memory led it down: SK Hynix lost 6.28%, Samsung Electronics 6.07%, Kioxia 6.05%, SoftBank 7.04%. The Nikkei closed 2.70% lower at 59,944.73, back below 60,000; the Hang Seng fell 1.17% and the ChiNext 4.48%. Only Australia closed higher. Bitcoin had already touched a two-year low near $50,800 on Thursday. Brent for February settled at $92.94, down $2.39.</p>
+<p class="field">What it means</p><p>The day has two incompatible explanations on the record and we are not going to pick between them. Korean outlets blame the OpenAI revenue report; the Associated Press never mentions it, leads on the cryptography warning and calls world shares mixed. Thursday went the other way entirely in New York, where the semiconductor index closed above 10,000 for the first time since 13 November.</p>
+<p class="field">Watch next</p><p>Monday&#x27;s Korean open, and whether anyone matches the Journal&#x27;s number.</p>
+</div>
+<div class="item">
+<h2>Layoffs jump, and artificial intelligence is the reason again</h2>
+<p class="field">What happened</p><p>Challenger, Gray &amp; Christmas counted 75,321 announced American job cuts in November, up 71% from October and 6% above November last year — the highest November since 2022. Artificial intelligence was cited for 20,992 of them, 28% of the month, second only to market and economic conditions. The report&#x27;s own phrasing: &quot;AI was back in a big way in November after three quiet months.&quot; The annual picture runs the other way: 692,510 cuts through November, down 41% from 1,170,821. Announced hiring rose 152% year on year, though 72% of the year&#x27;s hiring plans are seasonal.</p>
+<p class="field">What it means</p><p>Both directions are true and the monthly series is the one that matters now. Last year&#x27;s total was inflated by federal cuts that have since washed out; what is left is a quieter labour market carrying a new and growing attribution. Twenty-eight per cent in a single month is the largest AI share the series has recorded.</p>
+<p class="field">Watch next</p><p>December&#x27;s report, and whether the AI share holds once seasonal hiring unwinds in January.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Cognition triples its valuation in three months</h2>
+<p class="field">What happened</p><p>Cognition, maker of the coding agent Devin, said it raised over $3bn at a $78bn valuation from Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. It raised $1bn at $26bn in May and $2bn at $48bn in September, so the price has tripled in a quarter and the company has now taken in over $6bn. It reports annualised revenue up from nearly $900m in September to over $1.4bn, daily merged Devin pull requests up 95% since September, and about a fifth of sessions now involving security work. Named customers include NVIDIA, Goldman Sachs, Citi, GE Aerospace, NASA and the US Navy; it says Citi has deployed Devin to 14,000 engineers.</p>
+<p class="field">What it means</p><p>Every growth and return figure here is the company&#x27;s own, published on the company&#x27;s blog, and the outside reporting corroborates only the round, the valuation and the revenue &quot;according to the company&quot;. Treat the $1.4bn as a claim. What is not a claim is the price. A threefold mark-up inside a quarter, in the same week the public market was marking the AI trade down, is a very specific bet that coding agents have become a durable line item rather than a pilot budget.</p>
+<p class="field">Watch next</p><p>A Form D at the SEC would date the first sale. Cognition has not filed one.</p>
+</div>
+<div class="item">
+<h2>Aikido quadruples, and bets on the other half of the problem</h2>
+<p class="field">What happened</p><p>Aikido, a Belgian developer-security company founded in 2022, raised a $370m Series C at a $4bn valuation, up from $1bn in January, taking total funding to $455m. PSG Equity, already an investor, led it; new money came from a subsidiary of the Abu Dhabi Investment Authority, Teachers&#x27; Venture Growth, Headline and Macquarie Capital Venture Capital. TechCrunch, attributing the figure to the Financial Times rather than the company, reports revenue up about 400% since January to nearly $100m, and more than 200,000 teams on the platform against 100,000 in January. Customers include Toyota, Revolut, Deel and Niantic. Staff are to grow from over 400 to over 700 next year.</p>
+<p class="field">What it means</p><p>Co-founder Madeline Lawrence put the pitch in one line: &quot;As detection becomes commoditized, the only metric that matters is speed to remediate.&quot; That is the same wager Cognition is making from the opposite end. If agents write most of the code, the bottleneck stops being the discovery of flaws and becomes the closing of them, and the budget follows the bottleneck. The claim that this is Europe&#x27;s most valuable cybersecurity company is the reporter&#x27;s, against no ranking.</p>
+<p class="field">Watch next</p><p>Whether a hiring plan that assumes 300 more people survives a down quarter for AI valuations.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The continuing resolution gets a vehicle and nothing else</h2>
+<p class="field">What happened</p><p>Majority Leader Thune filed cloture on Thursday on the motion to proceed to Calendar #462, H.R. 2913 — described on the Senate&#x27;s own floor log, verbatim, as the &quot;legislative vehicle for a Continuing Resolution&quot;. No text, no duration and no end date has been published anywhere. The Senate then adjourned until 3pm Monday, with its first roll calls at 5:30. Current funding, Division A of Public Law 119-103, expires on 11 December and a gap begins on 12 December. That leaves four session days. Separately, the Duckworth, Kaine and Merkley amendment text is now public: it bars Defense Department funds for the use of force in or against Iran until Congress authorises it, defining use of force to include &quot;the enforcement of a naval blockade&quot;, with exceptions for self-defence, intelligence, allied support and evacuations.</p>
+<p class="field">What it means</p><p>Senator Kennedy, an appropriator, told Politico that cutting off funding for the blockade means a shutdown. That is a named fuse on a dated charge. The House Appropriations majority, meanwhile, has published nothing about the continuing resolution since 18 November; its most recent release is about pie.</p>
+<p class="field">Watch next</p><p>Monday at 5:30pm, the cloture vote on the motion to proceed. The amendment still carries no number and names no vehicle.</p>
+</div>
+<div class="item">
+<h2>Hasan is fully briefed, and the Court says nothing</h2>
+<p class="field">What happened</p><p>Nidal Hasan&#x27;s application to halt his execution has been fully briefed at the Supreme Court since Wednesday evening, and the Court has not acted. The docket carries three entries and no fourth: the application, submitted to Justice Gorsuch on 2 December; the government&#x27;s response; Hasan&#x27;s reply. There is no order, no referral to the full Court and no distribution. The execution is set for 1pm Central on Saturday at Fort Hood, by firing squad, under a 6 October order from Acting Secretary of the Army Adam R. Telle, who moved the date from Thursday. The Tenth Circuit — Chief Judge Holmes with Judges Tymkovich and McHugh — vacated a district-court stay on 2 December, holding that Hasan had &quot;not made a strong showing&quot; of likely success.</p>
+<p class="field">What it means</p><p>Silence this close to an execution is itself the signal. The government&#x27;s brief leans on timing rather than merits: a roughly twenty-month delay followed by a filing nine days out. It never mentions 1961, the date everyone else is using, and its only comparator is a military capital defendant stayed in 2008.</p>
+<p class="field">Watch next</p><p>It would be the first American military execution since John Arthur Bennett was put to death on 13 April 1961, by Scripps News&#x27;s account. Anything at all before 1pm Central.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Israel&#x27;s next government now rests on two rabbis in their nineties</h2>
+<p class="field">What happened</p><p>Gadi Eisenkot&#x27;s mandate to form a government expires on Sunday, and the decision has moved outside the Knesset. A draft-exemption framework between his Yashar party and United Torah Judaism was agreed at negotiator level on Wednesday, but it requires the approval of Rabbi Dov Lando, 96, and Rabbi Moshe Hillel Hirsch, 90, who the Associated Press reports have already rejected two earlier drafts. UTJ&#x27;s leadership says no decision is expected before Saturday night, and the rabbi who represented Degel HaTorah in the talks is reported to have withdrawn, believing the framework would not survive the High Court. Eisenkot met President Herzog on Friday; the President&#x27;s office has said nothing, and Herzog may extend the mandate by up to fourteen days.</p>
+<p class="field">What it means</p><p>The arithmetic is now fully sourced and tighter than the bloc totals suggest. Eisenkot&#x27;s side holds 48 of 120 seats; with Ra&#x27;am&#x27;s eight that is 56, against 46 for Netanyahu&#x27;s camp without UTJ and 53 with it. Ynet reports UTJ has said it will vote for or against rather than abstain, which closes the 56-to-46 path and makes rabbinical approval not a stop on the road but the whole road. Meanwhile Yashar itself is splitting: Knesset Speaker Matan Kahana told a faction meeting that Israel must not be dragged into &quot;a crazy civil war&quot; and prefers a unity government with Likud, according to Channel 12.</p>
+<p class="field">Watch next</p><p>Saturday night, then Sunday: a government, an extension, or neither.</p>
+</div>
+<div class="item">
+<h2>The Kremlin answers Poland, and Poland&#x27;s top soldier answers NATO</h2>
+<p class="field">What happened</p><p>Dmitry Peskov told Interfax on Thursday that Poland shooting down Russian missiles over Ukraine &quot;would be a very confrontational step&quot; and &quot;would, of course, force Russia to take symmetrical actions&quot;. He did not say what they would be. Asked whether that would entitle Russia to intercept Ukrainian drones over Europe, he did not answer, saying instead that the Russian military monitors cases where European airspace is used for the overflight of Ukrainian drones — a Russian claim, offered without evidence. Separately, General Wiesław Kukuła, chief of Poland&#x27;s General Staff, wrote to allies on 30 November that NATO&#x27;s air-defence and surveillance capabilities are &quot;far insufficient to successfully deal with both intentional and unintentional threats created by Russia&quot;. NATO&#x27;s military headquarters, through Colonel Martin O&#x27;Donnell, and the Polish military both declined to comment.</p>
+<p class="field">What it means</p><p>Mark Rutte said on 1 December that the Supreme Allied Commander Europe &quot;has all the tools he needs to defend NATO territory&quot;. Poland&#x27;s chief of staff, in writing, says the opposite. That is not an argument about procurement; it is an argument about whether the alliance can presently do the thing its own secretary-general says it can do. Germany moved in the meantime: Boris Pistorius said Berlin would quickly supply IRIS-T missiles from its stocks after a drone strike near its Kyiv embassy, which he called dangerous and provocative, addressing Putin in Russian.</p>
+<p class="field">Watch next</p><p>Six people were killed and 53 injured in Kyiv and Kyiv region on Thursday, according to Mayor Klitschko and Governor Tkachenko; four died in the Obolon shopping-centre strike alone.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf" target="_blank" rel="noopener">Senate Banking Committee — Huang written testimony, 3 December 2026</a></li>
+<li><a href="https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang" target="_blank" rel="noopener">Senate Banking Committee — Warren questioning of Jensen Huang</a></li>
+<li><a href="https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang" target="_blank" rel="noopener">Senate Banking Committee — Warren closing questions for Jensen Huang</a></li>
+<li><a href="https://www.scott.senate.gov/media-center/press-releases/sen-tim-scott-issues-record-preservation-letter-to-nvidia/" target="_blank" rel="noopener">Sen. Tim Scott — record preservation letter to NVIDIA, 3 December 2026</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm" target="_blank" rel="noopener">Federal Register — Additions to the Entity List, 91 FR 76148</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24555.pdf" target="_blank" rel="noopener">Federal Register — USTR Section 301 determination, Korea</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm" target="_blank" rel="noopener">NVIDIA — Form 8-K, reinstatement of Jen-Hsun Huang</a></li>
+<li><a href="https://www.prnewswire.com/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html" target="_blank" rel="noopener">Institute for Supply Management — Services PMI, November 2026</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" target="_blank" rel="noopener">Federal Reserve — FOMC statement, 28 October 2026</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/2026-speeches.htm" target="_blank" rel="noopener">Federal Reserve — 2026 speeches</a></li>
+<li><a href="https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf" target="_blank" rel="noopener">Challenger, Gray &amp; Christmas — November 2026 report</a></li>
+<li><a href="https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent" target="_blank" rel="noopener">Seoul Economic Daily — Kospi reverses from a 3% gain to a 5% loss</a></li>
+<li><a href="https://longbridge.com/en/news/307722615" target="_blank" rel="noopener">Longbridge — Hong Kong stocks close, 4 December</a></li>
+<li><a href="https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/03/wti-settles-85-growing-us-supplies" target="_blank" rel="noopener">DTN — WTI settles, growing US supplies, 3 December</a></li>
+<li><a href="https://cognition.com/blog/cognition-at-78b" target="_blank" rel="noopener">Cognition — raising at $78bn</a></li>
+<li><a href="https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/" target="_blank" rel="noopener">TechCrunch — Aikido quadruples its valuation to $4bn</a></li>
+<li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/" target="_blank" rel="noopener">OpenAI — joint statement on post-quantum cryptography</a></li>
+<li><a href="https://fortune.com/2026/12/03/cloudflare-ceo-matthew-prince-ai-encryption-threat/" target="_blank" rel="noopener">Fortune — Cloudflare&#x27;s Matthew Prince on the encryption threat</a></li>
+<li><a href="https://www.periodicalpress.senate.gov/thursday-december-3-2026/" target="_blank" rel="noopener">US Senate — Periodical Press Gallery floor log, 3 December 2026</a></li>
+<li><a href="https://www.kaine.senate.gov/download/iran-war-funding-amendment" target="_blank" rel="noopener">Sen. Kaine — Iran war funding amendment text</a></li>
+<li><a href="https://www.everycrsreport.com/reports/R49353.html" target="_blank" rel="noopener">Congressional Research Service — R49353, continuing appropriations for FY2027</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate — roll call votes, 119th Congress, 2nd session</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119sres979pcs/xhtml/BILLS-119sres979pcs.html" target="_blank" rel="noopener">S.Res. 979 — en bloc consideration of nominations</a></li>
+<li><a href="https://www.supremecourt.gov/docket/docketfiles/html/public/26a785.html" target="_blank" rel="noopener">Supreme Court — docket 26A785, Hasan v. Sergent</a></li>
+<li><a href="https://www.supremecourt.gov/DocketPDF/26/26A785/434439/20261203083849829_26A785_Hasan_Opp.pdf" target="_blank" rel="noopener">Supreme Court — brief in opposition, 26A785</a></li>
+<li><a href="https://www.abc15.com/us-news/military/as-fort-hood-shooter-faces-the-firing-squad-a-look-at-the-us-militarys-history-of-executions" target="_blank" rel="noopener">Scripps News — the US military&#x27;s history of executions</a></li>
+<li><a href="https://www.breitbart.com/news/eisenkots-coalition-talks-hinge-on-2-ultra-orthodox-rabbis-ahead-of-a-sunday-deadline-in-israel/" target="_blank" rel="noopener">Associated Press — Eisenkot&#x27;s coalition talks hinge on two rabbis</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog-december-04-2026/" target="_blank" rel="noopener">Times of Israel — liveblog, 4 December 2026</a></li>
+<li><a href="https://www.ynetnews.com/article/sjmjts2k7g" target="_blank" rel="noopener">Ynet — the coalition vote scenarios</a></li>
+<li><a href="https://www.interfax.ru/russia/1133144" target="_blank" rel="noopener">Interfax — Peskov on Poland and Russian missiles</a></li>
+<li><a href="https://en.interfax.com.ua/news/general/1247053.html" target="_blank" rel="noopener">Interfax-Ukraine — Polish military chief urges allies to bolster air defences</a></li>
+<li><a href="https://unn.ua/en/news/germany-will-provide-ukraine-with-additional-iris-t-missiles-pistorius" target="_blank" rel="noopener">UNN — Germany to expedite IRIS-T deliveries</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-04-daily.pdf">PDF</a></span>
+</div></div></body></html>
