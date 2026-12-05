@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, December 5, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, December 5, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">On one Friday, NVIDIA told Congress its chief executive could not remember and told the SEC its own financial controls had failed.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>OpenAI answers the revenue report without denying it</h2>
+<p class="field">What happened</p><p>OpenAI has responded for the first time to the Wall Street Journal&#x27;s report that its annualised revenue run rate ended November at roughly $50bn, about 20% below its own internal expectations. A spokesperson told Fortune the advertising business is &quot;scaling rapidly&quot; and the company is &quot;rapidly growing&quot; into an &quot;increasingly diversified business&quot;, with enterprise revenue run rate doubling in the third quarter. &quot;We are still in the very early stages of realizing the economic potential of this technology,&quot; it said. It declined to comment on how it calculates the run rate - a refusal about methodology, and the only documented one. It has not denied the report and has not addressed the $50bn figure. Chief financial officer Sarah Friar told the Axios AI+ Summit on 3 December that the advertising run rate is now $3bn, up from $2bn in under a month.</p>
+<p class="field">What it means</p><p>A company that answers a revenue question by talking about advertising has chosen which number it wants discussed. Nothing in the statements contradicts the Journal. The more interesting admission is OpenAI&#x27;s own: a billing error at the GPT-6.2 launch on 17 November &quot;incorrectly discounted&quot; usage for most users, which is a revenue mechanism rather than a demand problem. The Journal attributes the shortfall partly to that model&#x27;s reception.</p>
+<p class="field">Watch next</p><p>The fundraise, where the reporting diverges: Fortune puts the target at $20bn citing the Financial Times, TechCrunch at $30bn sought in October and scaled back to about $20bn, citing Reuters. Both wires are behind blocks we cannot reach, so treat the number as unsettled.</p>
+</div>
+<div class="item">
+<h2>Anthropic rejects OpenAI&#x27;s proposed speed limit, and publishes its rival&#x27;s numbers to do it</h2>
+<p class="field">What happened</p><p>Anthropic published &quot;Measuring model capabilities for pacing the frontier&quot; on 4 December, written by co-founder and chief science officer Jared Kaplan. It replies to OpenAI chief scientist Jakub Pachocki, who in late November proposed that labs adopt shared &quot;common limits&quot; on pretraining loss - a measure of how well a model predicts text - and refuse to cross them until monitoring milestones are met. Kaplan&#x27;s objection is that loss is a research tool, not a capability limit: &quot;loss is not what customers or lab employees benefit from.&quot; He argues pacing needs several measures at once, including evasion evaluations and how much AI is accelerating AI research. To make the case Anthropic disclosed normally private comparative data, including its own loss curve, OpenAI loss values for GPT-4o, o1, o3 and GPT-4.5, and an estimate from the evaluations group METR that OpenAI&#x27;s loss has been falling four to ten times faster since early 2026.</p>
+<p class="field">What it means</p><p>Two laboratories arguing in public about where the brake pedal is, with each other&#x27;s numbers attached. The load-bearing sentence is not the methodological one: &quot;Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight.&quot; That is a commitment, published, against a named alternative proposal.</p>
+<p class="field">Watch next</p><p>Whether OpenAI replies, and whether the embedded-evaluator commitment both labs say they have already made produces a published protocol rather than a blog post.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>The Huang transcript lands, and he could not recall 138 times</h2>
+<p class="field">What happened</p><p>The House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party jointly released the complete redacted transcript of Jensen Huang&#x27;s 1 December interview, conducted in Room 2172 of Rayburn over more than seven hours. By the committees&#x27; own tally, Huang said &quot;I do not recall&quot; 138 and &quot;I don&#x27;t know&quot; 122 times. The exchange that will be quoted is on page 31. Moolenaar asked whether he holds a security clearance: &quot;From time to time, sir.&quot; Chairman Brian Mast pressed - &quot;You don&#x27;t know if you hold a TS?&quot; - &quot;I don&#x27;t know, sir.&quot; Then: &quot;I&#x27;m not familiar with those, sir.&quot; Asked where the evidence of diversion was, Huang himself asked, &quot;Is it Megaspeed?&quot; Later, to &quot;And so the buck stops with you?&quot;, he answered: &quot;I guess so. Yes, sir.&quot; The chairmen said jointly that the transcript shows &quot;a willful blindness to his role in our national security&quot;.</p>
+<p class="field">What it means</p><p>Five press releases are now a record. The value is that the memory failures are now countable, with his own counsel in the room. Two cautions. Both committees call the interview sworn, but they disagree on before whom, and the pages where an oath would sit carry no readable text - so that description is theirs. And much of what their summaries claim sits on unreadable pages - characterisation, not transcript.</p>
+<p class="field">Watch next</p><p>Export-control legislation, which the chairmen say Congress &quot;must act to pass&quot; before the end of the year.</p>
+</div>
+<div class="item">
+<h2>NVIDIA misses its filing deadline and disowns its own controls</h2>
+<p class="field">What happened</p><p>The same day, NVIDIA told the SEC it cannot file its quarterly report on time. The Form NT 10-Q, signed by CFO Colette Kress, says it &quot;identified material weaknesses in its internal control over financial reporting&quot; - that it &quot;did not design and maintain an effective control environment&quot;, that &quot;senior management failed to set an appropriate tone at the top&quot;, and that senior management &quot;failed to report their relationships&quot; as its own code of conduct required. On 3 December it said management&#x27;s conclusions on those controls, and PricewaterhouseCoopers&#x27; opinion on them, &quot;should no longer be relied upon&quot; - covering the 2026 annual report and the two quarterlies after it. A board investigation begun on 8 November covers Huang&#x27;s relationship with a former Megaspeed executive, a separate matter involving Ajay Puri, former head of worldwide field operations, and whether export rules were broken.</p>
+<p class="field">What it means</p><p>Read the limits, because they are the story. The filing says the weaknesses did not misstate any past financial statement, only that they could misstate future ones, and restatement never appears. This is a governance failure, not an accounting scandal. But a non-reliance determination normally arrives as its own Form 8-K, and NVIDIA filed none - it reached the public through a late-filing notice.</p>
+<p class="field">Watch next</p><p>The quarterly report, due by 9 December under the five-day extension it claims. NVIDIA also says it is &quot;re-evaluating certain shipments of controlled products in Taiwan for compliance with U.S. rules and regulations&quot;.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Payrolls fell, and the Fed is still going up</h2>
+<p class="field">What happened</p><p>November payrolls fell by 6,000, and September and October were revised down by a combined 78,000 - September to just 3,000 jobs, October to 144,000. The Bureau of Labor Statistics called employment &quot;essentially unchanged in November (-6,000)&quot;. Yet the unemployment rate was 4.0% and average hourly earnings rose eight cents to $38.10, up 3.0% on the year. Prediction markets price a quarter-point increase at Wednesday&#x27;s meeting at about 96%, with anything larger effectively off the table. The Fed meets on 8 and 9 December with a Summary of Economic Projections, from a target range of 3.75-4.00% it raised in September and held in October by 10 votes to 2 - both dissenters, Lisa Cook and Beth Hammack, wanting a further increase.</p>
+<p class="field">What it means</p><p>The tempting line is that markets turned hawkish on a weak jobs number. They did not. The price of a hold rose too, and the bet on a half-point move died in late November; what happened was a market narrowing onto a quarter point from both sides. A committee with two members who think it is moving too slowly does not stop over one soft print.</p>
+<p class="field">Watch next</p><p>Wednesday, and the projections that come with it. The blackout is real and provable: the Fed&#x27;s 2026 speeches page carries no December entries and stamps itself &quot;Last Update: November 25, 2026&quot;.</p>
+</div>
+<div class="item">
+<h2>Friday&#x27;s AI unwind erased the week</h2>
+<p class="field">What happened</p><p>The S&amp;P 500 closed at 7,297.07, down 108.91 or 1.5%, wiping out its entire week. The Nasdaq Composite fell 586.24 to 24,186.78, down 2.4%. The Dow lost 396.08 to 50,760.79 and broke a seven-session run. The Russell 2000 fell about 5.8 points, or 0.2% - so breadth was barely touched. NVIDIA closed at $138.81, down $11.76 or 7.81% on 338.5m shares, shedding $283bn of market value in a session, and the Philadelphia Semiconductor index closed at 9,362.48, down 639.82 points or 6.4%. That gave back more than Thursday&#x27;s breakout above 10,000, which lasted exactly one day. Europe closed before the worst of it, with the FTSE 100 setting a record at 10,976.</p>
+<p class="field">What it means</p><p>Two unrelated stories landed within hours - a demand-side question about OpenAI&#x27;s revenue and a governance question about NVIDIA&#x27;s filings - and the coverage has fused them into one AI selloff. They are not one thing, and the concentration says so: megacap technology and semiconductors, not the market.</p>
+<p class="field">Watch next</p><p>Whether the quarterly report lands on time, which is the specific fear the semiconductor complex was trading on.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">Quiet, and honestly so. This week&#x27;s rounds ran on Thursday, and both of today&#x27;s candidates failed verification - one was a months-old round re-dated and inflated, the other had no primary behind it at all. Nothing worth your two minutes.</p>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The Supreme Court clears the way; Hasan&#x27;s execution is set for this afternoon</h2>
+<p class="field">What happened</p><p>The Supreme Court denied Nidal Malik Hasan&#x27;s application for a stay of execution on 4 December. The order, the fifth entry on docket 26A785: the application &quot;presented to Justice Gorsuch and by him referred to the Court is denied&quot;. No dissent is recorded. His lawyers at the ACLU then filed a fresh emergency stay motion and habeas petition in the federal district court in Kansas, invoking the All Writs Act and citing McFarland v. Scott; as of 5:30am Central a judge had not ruled. Hasan, who was convicted of killing 13 people at Fort Hood in 2009, was flown from Fort Leavenworth on Friday morning. The execution is set for 1pm Central today, by firing squad, under an order signed on 6 October by acting Army secretary Adam Telle. Vacating the district court&#x27;s stay on 2 December, the Tenth Circuit held that Hasan &quot;bears the burden of demonstrating that he has a significant possibility of success on the merits of his claim&quot;.</p>
+<p class="field">What it means</p><p>The Associated Press frames this as the military&#x27;s first execution since 1961 and its first use of a firing squad since 1945 - two separate claims, and worth keeping separate. The 1961 case was John Arthur Bennett, hanged for rape; no source gives his rank, his place of burial or the method. Note also what is not on the record: nothing on the White House&#x27;s own actions page mentions this execution, on the morning of it.</p>
+<p class="field">Watch next</p><p>The Kansas ruling, and 1pm Central. Anyone reading this after that hour should assume the facts above have moved.</p>
+</div>
+<div class="item">
+<h2>Six days to a shutdown, and the vehicle is still an empty shell</h2>
+<p class="field">What happened</p><p>Funding expires on 11 December and the gap begins on the 12th. The Senate&#x27;s own floor log records that &quot;Leader Thune filed cloture on Cal. #462, H.R.2913, legislative vehicle for a Continuing Resolution&quot; - and no text, duration or end date for that resolution has been published anywhere. The Senate adjourned on Thursday until Monday at 3pm, with votes stacked for 5:30pm: first adoption of the resolution bundling 103 nominations, on which cloture was invoked 51-36, then cloture on the motion to proceed to H.R. 2913. The House Appropriations majority&#x27;s two most recent releases date from 25 and 18 November and mention neither a continuing resolution nor 11 December. The amendment to bar funding for military force against Iran, announced on 1 December by Tammy Duckworth, Tim Kaine and Jeff Merkley with six co-sponsors, remains unnumbered and attached to no named bill.</p>
+<p class="field">What it means</p><p>Six days out, with one chamber gone until Monday, the only published fact about the next stopgap is its bill number. That is not a negotiation in difficulty; it is a negotiation that has not yet produced a document. Treat anything you read about the duration as speculation until text appears.</p>
+<p class="field">Watch next</p><p>Monday at 5:30pm, when the cloture vote turns the question into a hard event.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Israel&#x27;s mandate expires tomorrow and the rabbis have not ruled</h2>
+<p class="field">What happened</p><p>Gadi Eisenkot&#x27;s mandate to form a government dies on Sunday. As of midday Israel time the Degel HaTorah rabbis - Dov Lando, 96, and Moshe Hillel Hirsch, 90 - had still not ruled on the Haredi conscription framework, and the party chairman Yaakov Asher has said no response would come before Saturday night, with officials unsure one would come even then. Eisenkot is now expected to declare he can form a government regardless. Channel 12 reports he believes the Haredi parties will support a swearing-in without approving the framework first; Channel 13 reports he was weighing a request for the 14 extra days President Herzog may grant. He has not formally notified Herzog, no extension has been requested, and the President&#x27;s Residence has said nothing. Netanyahu made a unity appeal on Friday - &quot;My hand is extended for unity&quot; - offering to freeze the judicial overhaul and accept a commission of inquiry under an agreed judge. Eisenkot refused.</p>
+<p class="field">What it means</p><p>The board is 48 seats for Eisenkot&#x27;s bloc against 53 for Netanyahu&#x27;s outgoing coalition, with 19 for the two Arab-led parties. And it is being rearranged as the clock runs: six of the twelve MKs in Naftali Bennett&#x27;s B&#x27;Yachad broke with him on Thursday, named Eitan Ginzburg interim leader and are negotiating separately. A majority has to be built out of parts still moving.</p>
+<p class="field">Watch next</p><p>Tonight, and tomorrow&#x27;s deadline.</p>
+</div>
+<div class="item">
+<h2>A forged phone call, summoned ambassadors, and a demand that Russia name a date</h2>
+<p class="field">What happened</p><p>Britain and France accused Russia of fabricating a transcript of a call between President Macron and Prime Minister Andy Burnham, in which the two are made to hope the war continues and to want Russia stripped of Kaliningrad and Crimea. It appeared on Medium in Japanese on Wednesday with an error-ridden English translation, was picked up unsourced by Russian media, and was gone by Friday. Foreign Secretary Ed Miliband: &quot;These are not just desperate tactics, they are the failing tactics of a losing side in this conflict.&quot; Russia summoned the French and British envoys on Friday; France said it would summon Russia&#x27;s charge d&#x27;affaires. Sergei Lavrov said Moscow had every ground to believe the recording was authentic, offering no evidence. Separately, after Friday&#x27;s virtual consultation, Ukraine, the EU, NATO and the national security advisers of France, Germany, Italy, Poland and the UK issued a joint statement: &quot;We call on Russia to agree on a date and to engage meaningfully in negotiations without further delay.&quot;</p>
+<p class="field">What it means</p><p>Note who signed and who did not. The statement comes from the Europeans, NATO and Ukraine; the United States is the party whose envoys attended - Steve Witkoff, Jared Kushner and General Alexus Grynkewich - not a co-signatory. A forgery dismantled in a day is still useful to whoever made it if it keeps Europeans out of the room, which is roughly what the Kremlin spokesman argued it should.</p>
+<p class="field">Watch next</p><p>Whether Russia names a date, and at what level its envoys turn up if it does.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview" target="_blank" rel="noopener">House Foreign Affairs Committee - Chairmen Mast and Moolenaar release complete Huang transcript</a></li>
+<li><a href="https://chinaselectcommittee.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/HFAC-SCC-HUANG-TI-TRANSCRIPT_R2.pdf" target="_blank" rel="noopener">HFAC / Select Committee - Huang transcribed interview, full transcript (PDF)</a></li>
+<li><a href="https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-publication-of-jensen-huang-transcribed-interview/" target="_blank" rel="noopener">Rep. Meeks - statement on publication of the Huang transcribed interview</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener">NVIDIA - Form NT 10-Q, filed 4 December 2026 (SEC)</a></li>
+<li><a href="https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/" target="_blank" rel="noopener">Fortune - OpenAI revenue growth stagnates, per report</a></li>
+<li><a href="https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener">TechCrunch - OpenAI&#x27;s annualized revenue reportedly hovers at $50B</a></li>
+<li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Anthropic - Measuring model capabilities for pacing the frontier</a></li>
+<li><a href="https://www.bls.gov/news.release/empsit.nr0.htm" target="_blank" rel="noopener">Bureau of Labor Statistics - Employment Situation, November 2026</a></li>
+<li><a href="https://fred.stlouisfed.org/series/PAYEMS" target="_blank" rel="noopener">FRED - Total Nonfarm Payrolls (PAYEMS)</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve - FOMC calendars and SEP meetings</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/2026-speeches.htm" target="_blank" rel="noopener">Federal Reserve - 2026 speeches</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm" target="_blank" rel="noopener">Federal Reserve - FOMC statement, 28 October 2026</a></li>
+<li><a href="https://polymarket.com/event/fed-decision-in-december-20260729232808632" target="_blank" rel="noopener">Polymarket - Fed decision in December</a></li>
+<li><a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/" target="_blank" rel="noopener">Associated Press session table - how the major US stock indexes fared, Friday</a></li>
+<li><a href="https://markets.financialcontent.com/stocks/quote?Symbol=NVDA" target="_blank" rel="noopener">FinancialContent - NVDA delayed quote, 4 December 2026</a></li>
+<li><a href="https://indexes.nasdaqomx.com/index/History/SOX" target="_blank" rel="noopener">Nasdaq OMX - PHLX Semiconductor Sector (SOX) index history</a></li>
+<li><a href="https://longbridge.com/en/news/307787014" target="_blank" rel="noopener">Longbridge - European stocks close mixed; UK stocks hit all-time high</a></li>
+<li><a href="https://supremecourt.gov/docket/docketfiles/html/public/26a785.html" target="_blank" rel="noopener">Supreme Court of the United States - docket 26A785, Hasan v. Sergent</a></li>
+<li><a href="https://www.ksat.com/news/texas/2026/12/05/army-still-mum-on-details-as-survivors-gather-for-the-execution-of-fort-hood-shooter-nidal-hasan/" target="_blank" rel="noopener">Associated Press via KSAT - Army still mum on details as survivors gather for the execution</a></li>
+<li><a href="https://abcnews.com/US/wireStory/army-firing-squad-set-execute-nidal-hasan-fatally-138685272" target="_blank" rel="noopener">Associated Press via ABC News - Army firing squad set to execute Nidal Hasan</a></li>
+<li><a href="https://www.scotusblog.com/2026/12/fort-hood-shooter-asks-supreme-court-to-put-his-execution-on-hold/" target="_blank" rel="noopener">SCOTUSblog - Amy Howe on the Fort Hood shooter&#x27;s stay application</a></li>
+<li><a href="https://www.findlaw.com/legalblogs/supreme-court/fort-hood-shooter-nidal-hasan-wins-then-loses-a-stay-of-execution/" target="_blank" rel="noopener">FindLaw - Fort Hood shooter Nidal Hasan wins, then loses, a stay of execution</a></li>
+<li><a href="https://www.periodicalpress.senate.gov/" target="_blank" rel="noopener">United States Senate Periodical Press Gallery - Senate floor log and schedule</a></li>
+<li><a href="https://www.everycrsreport.com/reports/R49353.html" target="_blank" rel="noopener">Congressional Research Service R49353 - continuing appropriations, FY2027</a></li>
+<li><a href="https://www.merkley.senate.gov/duckworth-kaine-merkley-announce-new-amendment-to-cut-off-funding-from-trumps-illegal-iran-war/" target="_blank" rel="noopener">Sens. Duckworth, Kaine and Merkley - amendment to cut off funding for the Iran war</a></li>
+<li><a href="https://www.timesofisrael.com/eisenkot-said-planning-to-declare-he-can-form-government-even-without-haredi-deal/" target="_blank" rel="noopener">Times of Israel - Eisenkot said planning to declare he can form a government even without a Haredi deal</a></li>
+<li><a href="https://www.ynetnews.com/article/bjiyvxeeqg" target="_blank" rel="noopener">Ynet - Eisenkot meets Herzog as the mandate runs down</a></li>
+<li><a href="https://www.ynetnews.com/article/vy9qzkvst" target="_blank" rel="noopener">Ynet - Netanyahu&#x27;s unity appeal</a></li>
+<li><a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-916942" target="_blank" rel="noopener">Jerusalem Post - breakaway B&#x27;Yachad MKs negotiate independently</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog_entry/breakaway-byachad-mks-appoint-eitan-ginzburg-as-interim-faction-chair/" target="_blank" rel="noopener">Times of Israel - breakaway B&#x27;Yachad MKs appoint Eitan Ginzburg interim faction chair</a></li>
+<li><a href="https://www.malaymail.com/news/world/2026/12/05/britain-and-france-accuse-russia-of-fabricating-transcript-to-derail-ukraine-peace-talks/246007" target="_blank" rel="noopener">AFP via Malay Mail - Britain and France accuse Russia of fabricating a transcript</a></li>
+<li><a href="https://www.bundeskanzler.de/bk-de/aktuelles/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910" target="_blank" rel="noopener">Bundeskanzler - E5/NATO/EU/Ukraine statement on the Ukraine peace and security consultation</a></li>
+<li><a href="https://www.interfax.ru/russia/1133253" target="_blank" rel="noopener">Interfax - Lavrov on the authenticity of the recording (Russian)</a></li>
+<li><a href="https://tass.ru/politika/28384279" target="_blank" rel="noopener">TASS - Peskov on the statements from Paris and London (Russian)</a></li>
+<li><a href="https://www.kyivpost.com/post/92134" target="_blank" rel="noopener">Kyiv Post - Ukraine, EU, NATO and E5 call on Russia to set a date</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-05-daily.pdf">PDF</a></span>
+</div></div></body></html>
