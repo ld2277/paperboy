@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-06",
+  "kind": "daily",
+  "dateline": "Sunday, December 6, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-06-daily.html",
+  "pdf": "pdf/2026-12-06-daily.pdf",
+  "standfirst": "Two AI labs said they had found weaknesses in the cryptography that protects the internet, pulled their own migration to post-quantum encryption forward to 2027, and stopped publishing their methods \u2014 while bitcoin, whose security rests on the same mathematics, closed the week down a quarter."
+ },
+ {
   "date": "2026-12-05",
   "kind": "daily",
   "dateline": "Saturday, December 5, 2026",
