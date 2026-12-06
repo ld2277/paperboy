@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-06",
+  "kind": "weekly",
+  "dateline": "Week of November 30, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-06-weekly.html",
+  "pdf": "pdf/2026-12-06-weekly.pdf",
+  "standfirst": "Two AI labs said their unreleased models had found weaknesses in the mathematics that protects the internet, reported it to Washington, and stopped publishing their methods."
+ },
+ {
+  "date": "2026-12-06",
   "kind": "daily",
   "dateline": "Sunday, December 6, 2026",
   "month": "December 2026",
