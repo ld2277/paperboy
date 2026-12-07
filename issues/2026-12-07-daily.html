@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Monday, December 7, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Monday, December 7, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Gadi Eisenkot told Israel&#x27;s president he had formed a government with less than three hours left on his mandate, and by one count it carries the Knesset by a single vote.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>The cryptography disclosure&#x27;s first quiet weekend</h2>
+<p class="field">What happened</p><p>Nothing moved. <a href="https://www.anthropic.com/news">Anthropic's newsroom</a>, read at 05:15 UTC Monday, still tops out at Saturday's joint statement with OpenAI; <a href="https://openai.com/news/">OpenAI's</a> carries nothing dated 6 or 7 December. <a href="https://csrc.nist.gov/news">NIST's computer-security news page</a>, read at 07:50 UTC, has exactly one December item — a second draft of a “CSF 2.0 Semiconductor Manufacturing Profile”, open for comment until March 2027 — and nothing at all on AI cryptanalysis. No lab has published a method, no agency has added to the 2 December statement from the national cyber director, the NSA and CISA, and nobody has named an affected protocol, key size or vulnerability.</p>
+<p class="field">What it means</p><p>A disclosure that took bitcoin from above $59,000 on Wednesday to below $42,000 on Friday has now gone two days without producing one checkable technical claim. That fits both readings — a real finding responsibly withheld, a thin one being managed — which is why the price and not the mathematics is still doing the talking.</p>
+<p class="field">Watch next</p><p>Any published method, and whether NIST moves its own migration deadlines. Its comment windows run into 2027, which implies no urgency whatever.</p>
+</div>
+<div class="item">
+<h2>Anything shuts its AI app builder a year after a $100m valuation</h2>
+<p class="field">What happened</p><p>Anything, a San Francisco vibe-coding startup, is closing its AI app builder and winding down Skydive, its agent platform. The editor shuts <strong>11 December</strong>, hosting ends 4 January, exports run to 4 March. It <a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">raised $11m at a $100m valuation</a> last year from Footwork, Uncork Capital, Bessemer and M13, claimed a $2m revenue run rate within two weeks of launch, spent $2m in December 2025 on the Anything.com domain, and claims 1.5 million builders. Its email to users says it “will no longer be an AI app builder.” No reason was given; the founders and investors did not comment.</p>
+<p class="field">What it means</p><p>The first notable casualty of the vibe-coding cohort, and the sequence is the item: $11m raised, $2m spent on a domain name, 1.5 million users, shut inside a year. Free-tier scale with no conversion path is not a moat when the model providers ship the same capability inside their own products.</p>
+<p class="field">Watch next</p><p>Whether the team and the Anything.com domain go separately, and whether another 2025-vintage app builder announces a pivot before January.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Two clocks run out on NVIDIA on Wednesday</h2>
+<p class="field">What happened</p><p>The third-quarter 10-Q is still not filed. An <a href="https://efts.sec.gov/LATEST/search-index">EDGAR full-text search</a> scoped to NVIDIA's CIK returns zero 10-Q filings for 1–7 December, against a control query on the same surface that returns the August one. The Rule 12b-25 extension expires <strong>Wednesday 9 December</strong>, and that is now company-sourced: the <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm">late-filing notice</a> signed by chief financial officer Colette Kress on 4 December commits NVIDIA to file within the fifth calendar day. That notice is also where the non-reliance sits — management concluded on 3 December that its internal-control conclusion for the year ended 25 January 2026, PwC's related report and two earlier quarterlies should no longer be relied on. There is still no Item 4.02 filing.</p>
+<p class="field">What it means</p><p>An Item 4.02 is normally due within four business days of that conclusion, putting it on roughly Wednesday too — the same day as the 10-Q and the same day as the Fed. Disclosing non-reliance inside a late notice rather than the form built for it is a filing calendar run day to day. Still no restatement, which keeps this governance rather than fraud.</p>
+<p class="field">Watch next</p><p>Wednesday, for two filings or a second delay. Then Thursday, when Huang testifies to the House Intelligence Committee behind closed doors.</p>
+</div>
+<div class="item">
+<h2>The attorney general says NVIDIA is not a target, four days before a closed hearing</h2>
+<p class="field">What happened</p><p>Todd Blanche did two Sunday shows and said the same thing on both. On <a href="https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803">ABC's This Week</a>: the department has “multiple, multiple investigations going” and NVIDIA is “part of that case” — meaning Megaspeed — “But they're not the targets,” featuring “not because of potential crimes they've committed, but because of who they are and other companies that they deal with.” On <a href="https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/">CBS's Face the Nation</a>: “it's not investigations into Nvidia; it's investigations into the servers that end up in China,” and asked whether the United States had concluded the company broke the law, “No, absolutely, positively not.”</p>
+<p class="field">What it means</p><p>Against the record this is continuity — he called NVIDIA a good corporate citizen on 3 December too. What is new is an attorney general pre-judging an open investigation in a company&#x27;s favour four days before its chief executive testifies behind closed doors. One caution: a wire headline circulating since Sunday carries only the tail of that sentence, which inverts it. The clause before the comma is his whole meaning.</p>
+<p class="field">Watch next</p><p>Whether anyone on either committee quotes him back on Thursday.</p>
+</div>
+<div class="item">
+<h2>Polysilicon gets carved out of the Section 301 duties</h2>
+<p class="field">What happened</p><p>Commerce's Bureau of Industry and Security <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24712.pdf">published clarifications today</a> to the tariff schedule implementing August's Proclamation 11052 on polysilicon, retroactive to goods entered from 4 December. It reclassifies polysilicon ingots, creates a heading for importers holding a Commerce-approved onshoring plan, and amends note 52(f) so that polysilicon is <strong>exempt from the Section 301 additional duties</strong>. Specific rates rise to $100/kg on ingots and doped wafers.</p>
+<p class="field">What it means</p><p>Two overlapping tariff regimes run on the same upstream material, and this notice exempts polysilicon from one of them. The onshoring heading is the part to read twice: an exemption for firms that commit to building domestically is industrial policy inside a customs notice.</p>
+<p class="field">Watch next</p><p>Which importers qualify under heading 9903.45.51.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>The Fed hikes on Wednesday and sees the inflation print on Thursday</h2>
+<p class="field">What happened</p><p><a href="https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec">Kalshi's December meeting market</a> prices a 25 basis point hike (a quarter of a percentage point) at 96% on the card and 97% in the header, no change at 2%, on volume of $51,468,586, read at 06:29 UTC — above last week's $49.1m, so a newer snapshot. Its separate market on the range after Wednesday reads 98% above 4.00%, reconciling exactly with 96 plus 2. The committee's own record agrees: the 28 October vote was <strong>10-2</strong>, Lisa Cook and Beth Hammack dissenting because they wanted to raise then. The <a href="https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting">Cleveland Fed's nowcast</a>, last updated 4 December, has November CPI at −0.06% on the month but 3.73% on the year, and December headline rising to 3.85%.</p>
+<p class="field">What it means</p><p>The sequencing is the story. The committee votes on the 9th, November CPI lands on the 10th, and the blackout does not lift until 23:59 that day — so it decides without the print and then cannot discuss it for a day. If the nowcast is right that annual inflation is climbing again into December, Wednesday&#x27;s hike is the first of a series rather than a correction to October.</p>
+<p class="field">Watch next</p><p>Wednesday&#x27;s statement, for whether the two October dissenters&#x27; language has become the committee&#x27;s. Then Thursday&#x27;s CPI, which arrives a day too late to inform the decision it describes.</p>
+</div>
+<div class="item">
+<h2>Everything else is waiting for Wednesday</h2>
+<p class="field">What happened</p><p>European equities opened flat: the DAX's official quote was <a href="https://www.finanzen.net/index/dax">25,899.80, down 17.25 or 0.07%</a>, stamped 11:02, with a realtime indication of 25,906.12 — both implying the same 25,917.05 prior close. Hong Kong closed up 0.36% at 22,351.86. The <a href="https://www.cboe.com/tradable_products/vix/">VIX</a> showed 22.07 against a 21.67 prior close, though the page's timestamp cannot be tied to a time zone, so take the direction and not the level. Bitcoin we will not price: the only quote we reached contradicted itself twice on one page and predates this window. <a href="https://alternative.me/crypto/fear-and-greed-index/">alternative.me's crypto fear and greed index</a> read 8 — extreme fear — against 9 a day earlier, 11 a week ago and 28 a month ago. There is no new oil settle; Friday's Brent at $91.63 stands until about 20:30 UTC.</p>
+<p class="field">What it means</p><p>Nothing is being priced this morning except Wednesday. The crypto fear index has lifted two points off its floor of 6 on 4 December and is still deep in extreme fear, which describes a market that has stopped selling rather than one that has decided anything.</p>
+<p class="field">Watch next</p><p>This evening&#x27;s US energy settle, for whether collapsing diesel against firm gasoline continues — last week ultra-low sulphur diesel fell 5.86% while gasoline rose 0.88%. Then nothing until the Fed.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Aries Global&#x27;s $500m, stood up — and the terms are what is missing</h2>
+<p class="field">What happened</p><p>We ran this as a named gap last week; here is the substance. Aries Global, a London AI rollup founded in 2024, raised <strong>$500m on 1 December</strong> led by General Catalyst's Customer Value Fund. TechCrunch's headline calls the capital non-dilutive; neither it nor <a href="https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/">tech.eu</a> gives the terms, so treat the structure as unconfirmed. The money goes to acquisitions, faster AI deployment across the portfolio and expansion in Europe and North America. The company reports over 400 employees and more than 6,000 customers across EMEA and North America, in healthcare, the public sector and financial services, with its first acquisition about two years ago. Prior funding, acquisition count and revenue are all undisclosed.</p>
+<p class="field">What it means</p><p>The shape matters more than the number. An AI rollup buys unglamorous software businesses with sticky contracts, cuts their cost base with models, and would much rather not finance that with equity — which is exactly why non-dilutive is the claim being made and the terms are the thing withheld. On what is disclosed, $500m against 6,000 customers is a leverage question, not a growth one.</p>
+<p class="field">Watch next</p><p>The terms. Until they exist, non-dilutive is a characterisation rather than a structure.</p>
+</div>
+<div class="item">
+<h2>India writes a documentation safe harbour for treaty investors</h2>
+<p class="field">What happened</p><p>The other gap we flagged. India <a href="https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/">amended Rule 75</a> of its income tax rules on Friday, setting out what overseas investors must produce to claim treaty benefits: where directors reside, where key decisions are made, where the principal bank account sits, plus financial statements and local returns. The split is the point. For investments made <strong>before 1 April 2017</strong>, officials must accept a foreign tax residency certificate once those documents are filed; for later ones, an officer demanding more must record reasons in writing and obtain senior approval, and disclose ultimate ownership and commercial rationale on a new Form 41. It follows Tiger Global's Supreme Court loss in January over a Mauritius-routed $1.6bn Flipkart stake, where the court found the fund's “head and brain” was in the United States.</p>
+<p class="field">What it means</p><p>That ruling turned every grandfathered pre-2017 structure into an open question, and the fix is procedural rather than substantive: India has not restored the exemption, it has capped the paperwork and made the assessing officer show his working. The industry body calls it a substantial answer to its concerns; a Dentons partner reads the same rules as a significant increase in compliance work. Both can be true.</p>
+<p class="field">Watch next</p><p>The first assessment under the new rule on a post-2017 holding, and whether the written-reasons requirement actually binds.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>CENTCOM says an American aircraft caused an American ejection</h2>
+<p class="field">What happened</p><p>US Central Command said on Sunday that the pilot of the F-16 lost near the Strait of Hormuz “conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft.” Its statement, carried verbatim by <a href="https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/">CBS News</a> and the <a href="https://www.bostonglobe.com/2026/12/06/world/incorrect-targeting-by-another-us-aircraft-downed-f-16-strait-hormuz/">Boston Globe</a>, says the incident “occurred in a highly dynamic operating environment” and followed “multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz,” that “A full investigation into the circumstances of the incident is ongoing,” and that “The pilot remains in good condition.” CENTCOM says it recovered him “following an emergency ejection near the coast of Oman”; a senior US military official told CBS the rescue was made by an unmanned surface vessel built by Saronic Technologies.</p>
+<p class="field">What it means</p><p>Note what CENTCOM did not say: not shot down, not hit, not struck. It says the pilot ejected because another American aircraft targeted incorrectly, which is narrower and the only version on the record. This is also a party describing its own operation two days later with its own investigation still open, so every clause here belongs to CENTCOM. Iran&#x27;s Khatam al-Anbiya command said the same thing first, on state television on Saturday — but a belligerent agreeing with you is not corroboration.</p>
+<p class="field">Watch next</p><p>The investigation&#x27;s findings, and whether rules of engagement in the strait change before they land. Trump, asked on Friday, would say only that it “could&#x27;ve been hit.”</p>
+</div>
+<div class="item">
+<h2>Vietnam draws 35%, and our own table was wrong twice</h2>
+<p class="field">What happened</p><p>The Section 301 determination we had been missing is Vietnam's, and it is the steepest of the set. The notice, at <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf">91 FR 78392</a> of 3 December, says the trade representative is “considering to apply tariffs of up to 35 percent, net of existing Section 301 tariffs, on all goods of Vietnam,” falling to “a tariff rate of 20 percent” were Vietnam to reach a reciprocal trade agreement. The finding is that its structural excess-capacity policies are “unreasonable and burden or restrict U.S. commerce” — the same statutory limb as the EU notice, not discrimination. No sunset is stated; comments close 5 January and a hearing is set for 25 January. Two corrections to ourselves, both from the primary: 35% <strong>displaces India's 25%</strong> as the highest headline rate, and the investigation covers <strong>sixteen economies, not fourteen</strong>.</p>
+<p class="field">What it means</p><p>The headline rates are not comparable with each other, because Vietnam&#x27;s is netted against existing Section 301 duties alone while the 15% group is netted against those and most-favoured-nation rates both. What is comparable is the gap between the threatened rate and the agreement rate — 35 against 20 for Vietnam, 25 against 17 for India. That spread is the posted price of a deal, and Vietnam&#x27;s is the widest yet.</p>
+<p class="field">Watch next</p><p>The eight determinations we have not read: Singapore, Norway, Indonesia, Malaysia, Cambodia, Thailand, Bangladesh and Mexico. Then the January hearing.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Eisenkot forms a government with three hours to spare</h2>
+<p class="field">What happened</p><p>Gadi Eisenkot told President Isaac Herzog on Sunday evening that he had formed a government, less than three hours before his mandate expired at midnight. “I am honored to inform you that I have decided to bring the 38th government of the State of Israel before the Knesset for approval,” he said, calling it an emergency government. It is a <strong>minority</strong> one, built on agreements with Avigdor Liberman's Yisrael Beytenu, Yair Golan's Democrats and B'Yachad — the last struck before that party's six MKs broke away — and <a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230">none with United Torah Judaism</a>. Speaker Matan Kahana, himself an MK for Eisenkot's own Yashar, must notify the plenum, expected today, then <a href="https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now">set the confidence vote within a week</a>. The threshold is a simple majority of the vote, not the 61 of an absolute majority.</p>
+<p class="field">What it means</p><p>The arithmetic is brutal. On the Times of Israel&#x27;s seat counts, Eisenkot&#x27;s 47 plus Ra&#x27;am&#x27;s eight makes 55 against Netanyahu&#x27;s 53 plus Naftali Bennett alone as 54, with the Joint List&#x27;s 11 abstaining — a one-vote government. Al Jazeera counts only 46 confirmed yes votes, which would be 54-54 and a failure. No outlet has published the margin and both Arab parties&#x27; positions are attributed to nobody, so the honest statement is that it lies between one vote and none. And the Speaker setting the date is the prime minister-designate&#x27;s own party colleague.</p>
+<p class="field">Watch next</p><p>The notification today, then the vote — sources close to Eisenkot say not before Thursday; the analyst Nomi Bar-Yaacov expects Wednesday. The outer limit is Sunday, and Netanyahu is caretaker until then.</p>
+</div>
+<div class="item">
+<h2>Pakistan blames India&#x27;s RAW for the Reko Diq attack; India calls it propaganda</h2>
+<p class="field">What happened</p><p>Interior Minister Mohsin Naqvi said on Sunday that India's Research and Analysis Wing was behind Saturday's attack on the <a href="https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india">Reko Diq copper and gold mine</a> in Chagai district, Balochistan, where a vehicle carrying 2,000kg of explosives was detonated near the camp before fighters drove a second into the compound. The Balochistan Liberation Front claimed responsibility. Naqvi's one specific allegation is that a RAW representative met a Balochistan Liberation <em>Army</em> commander in Kandahar in August — a different organisation from the one that claimed the attack. India's foreign ministry called it <a href="https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834">“part of the usual baseless propaganda by a state that is failing at getting its own house in order.”</a></p>
+<p class="field">What it means</p><p>Two things are solid: a mine producing copper at scale is offline indefinitely, and an Australian and two South Africans are among the dead. Attribution is one state&#x27;s claim against another&#x27;s flat denial, with the named group&#x27;s own claim pointing elsewhere. The casualty count is unreconciled, between eight and nine, and the 2,000kg figure rests on Naqvi alone.</p>
+<p class="field">Watch next</p><p>Barrick&#x27;s restart guidance, and whether Pakistan publishes any of the evidence it says it holds.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.anthropic.com/news" target="_blank" rel="noopener">Anthropic — newsroom</a></li>
+<li><a href="https://csrc.nist.gov/news" target="_blank" rel="noopener">NIST — Computer Security Resource Center news</a></li>
+<li><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" target="_blank" rel="noopener">TechCrunch — Anything shuts down its AI app builder</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm" target="_blank" rel="noopener">SEC — NVIDIA Form 12b-25 (NT 10-Q), filed 4 December 2026</a></li>
+<li><a href="https://abcnews.com/Politics/week-transcript-12-6-26-attorney-general-todd/story?id=138693803" target="_blank" rel="noopener">ABC News — This Week transcript, 6 December 2026</a></li>
+<li><a href="https://www.cbsnews.com/news/todd-blanche-attorney-general-face-the-nation-transcript-12-06-2026/" target="_blank" rel="noopener">CBS News — Face the Nation transcript, 6 December 2026</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-12-07/pdf/2026-24712.pdf" target="_blank" rel="noopener">Federal Register — BIS, HTSUS clarifications for Proclamation 11052 (7 December 2026)</a></li>
+<li><a href="https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec" target="_blank" rel="noopener">Kalshi — December FOMC market</a></li>
+<li><a href="https://www.clevelandfed.org/indicators-and-data/inflation-nowcasting" target="_blank" rel="noopener">Cleveland Fed — inflation nowcasting</a></li>
+<li><a href="https://www.cboe.com/tradable_products/vix/" target="_blank" rel="noopener">Cboe — VIX</a></li>
+<li><a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">alternative.me — crypto fear and greed index</a></li>
+<li><a href="https://tech.eu/2026/12/01/aries-global-secures-500m-to-accelerate-ai-transformation-across-b2b-technology-businesses/" target="_blank" rel="noopener">tech.eu — Aries Global secures $500m</a></li>
+<li><a href="https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/" target="_blank" rel="noopener">TechCrunch — India&#x27;s tax playbook after the Tiger Global setback</a></li>
+<li><a href="https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/" target="_blank" rel="noopener">CBS News — CENTCOM on the F-16 lost near the Strait of Hormuz</a></li>
+<li><a href="https://www.bostonglobe.com/2026/12/06/world/incorrect-targeting-by-another-us-aircraft-downed-f-16-strait-hormuz/" target="_blank" rel="noopener">Boston Globe — “Incorrect targeting by another US aircraft”</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24545.pdf" target="_blank" rel="noopener">Federal Register — Section 301 determination, Vietnam (91 FR 78392)</a></li>
+<li><a href="https://www.jpost.com/israel-news/politics-and-diplomacy/article-917230" target="_blank" rel="noopener">The Jerusalem Post — Eisenkot informs Herzog he has formed a government</a></li>
+<li><a href="https://www.timesofisrael.com/eisenkot-announced-he-formed-a-government-what-happens-now" target="_blank" rel="noopener">The Times of Israel — Eisenkot announced he formed a government: what happens now</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india" target="_blank" rel="noopener">Al Jazeera — Pakistan blames India for the Reko Diq attack</a></li>
+<li><a href="https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834" target="_blank" rel="noopener">ABC News (Australia) — Australian killed in Pakistan mine attack</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-07-daily.pdf">PDF</a></span>
+</div></div></body></html>
