@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Wednesday, December 9, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Wednesday, December 9, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Ulrich Siegmund was sworn in as premier of Saxony-Anhalt, the first time the AfD has led a German state government.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Anthropic bans cryptographic-attack research, and two disclosures turn out to be two stories</h2>
+<p class="field">What happened</p><p>Anthropic's <a href="https://www.anthropic.com/legal/aup">usage policy</a>, effective 8 December, added a section headed "Do Not Develop Cryptographic Attacks", barring use of its products to find new ways to break widely deployed cryptography. <a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">TechCrunch reports</a> the safeguards run in Mythos 5.2, Opus 5.5 and Fable 5.2 and cover even the Cyber Verification Program, Anthropic's channel for vetted security researchers, and that the company conceded they may block "some non-violative work".</p>
+<p class="field">What it means</p><p>A correction to our own copy, which ran a lattice framing twice. There are two disclosures here, not one. The Cryptography Incident Review Group's <a href="https://cirg.org/statements/1/">30 November assessment</a> is about lattices, and found that attack dearer than existing ones against the NIST standards. The <a href="https://www.anthropic.com/news/joint-statement-cryptography">5 December joint statement</a> covers something else and says so: the weaknesses are "unrelated to Anthropic's recent papers on lattice cryptography". Neither lab has named an algorithm.</p>
+<p class="field">Watch next</p><p>NIST promised a &quot;revised and more aggressive deprecation timeline&quot; on 3 December. Unpublished as of this morning.</p>
+</div>
+<div class="item">
+<h2>Brockman puts an OpenAI listing in 2027 and sells growth over burn</h2>
+<p class="field">What happened</p><p>At Fortune's Brainstorm AI on Tuesday, OpenAI president Greg Brockman said of a listing: "But I think we've also said that 2027 is kind of the area that we think is most likely to happen." He did not address cash burn, which <a href="https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/">Fortune</a> puts at $45bn this year, about 80% above February's $25bn plan. He offered scale instead: 1.2 billion weekly ChatGPT users and advertising at a "$2 billion, $3 billion" run rate.</p>
+<p class="field">What it means</p><p>The two halves do not meet. The Wall Street Journal put annualised revenue at roughly $50bn at end-November, flat and nearly 20% under internal expectations. Brockman&#x27;s answer is users and a new ad line; the question is revenue per user. Asked about the profile calling him leader-in-waiting, he said he and Sam Altman speak &quot;six times a day for like two minutes each&quot;.</p>
+<p class="field">Watch next</p><p>OpenAI&#x27;s Q4 close, and whether CFO Sarah Friar repeats the ad run-rate with a full quarter behind it.</p>
+</div>
+<div class="item">
+<h2>China&#x27;s legal route to American AI chips is renting them</h2>
+<p class="field">What happened</p><p>A Center for Technology and Statecraft report, <a href="https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/">reported by Fortune</a>, finds Chinese firms reach US AI chips mainly by renting them abroad, and that about 13% of that remote access runs through data centres on US soil, which Commerce's November rule does not cover. ByteDance is estimated to be renting the equivalent of some 60,000 Nvidia Blackwell chips by year-end, on a range of 10,000 to 200,000.</p>
+<p class="field">What it means</p><p>Smuggling gets the hearings; leasing is the larger channel and it is lawful. Jensen Huang told Senate Banking on 3 December there is &quot;largely no difference&quot; between remote use and possession, adding: &quot;Remote access is not a loophole of the last policy.&quot; The report wants export bans on immersion lithography tools and security checks on US data-centre customers.</p>
+<p class="field">Watch next</p><p>Commerce Secretary Howard Lutnick is due before Senate Banking on 17 December.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Synopsys closes its year with a record $14bn backlog</h2>
+<p class="field">What happened</p><p>Synopsys <a href="https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm">filed</a> results for the year ended 31 October. Revenue was $2.612bn in the quarter, up about 16%, and $9.774bn for the year, up about 39% on $7.054bn. Design Automation was $2,089.0m of the quarter at a 46.2% adjusted operating margin. Guidance for fiscal 2027 is $11.1bn to $11.2bn. CFO Shelagh Glaser: "Record backlog of approximately $14 billion, up more than $3 billion sequentially, shows our momentum".</p>
+<p class="field">What it means</p><p>The backlog is the number that matters — chip designers commit years ahead, so a $3bn sequential jump reads on 2027 design starts rather than on this quarter. The accounting is uglier than the business: GAAP diluted earnings were $0.84 against $4.42 non-GAAP. We have not read the reconciliation, so we are not attributing that gap to a cause.</p>
+<p class="field">Watch next</p><p>First-quarter results for the quarter ending 31 January 2027.</p>
+</div>
+<div class="item">
+<h2>Three chip bills race for a year-end ride, and Brussels objects to one</h2>
+<p class="field">What happened</p><p>Lawmakers are moving three bills this week to tighten China's access to advanced semiconductors, timed to attach to must-pass legislation, <a href="https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869120">AFP reports</a>. The CHIP Security Act would require location verification on key exported chips. The AI Overwatch Act would give Congress a larger role over Commerce's export decisions. The MATCH Act would press allies into matching curbs on chipmaking tools. Vice-President JD Vance backed stricter measures on Monday.</p>
+<p class="field">What it means</p><p>The MATCH Act is the one with a diplomatic cost. EU Trade Commissioner Maroš Šefčovič raised &quot;serious concerns&quot;, saying &quot;controls among allies must be agreed upon and not imposed&quot; — a reminder that export control is only as tight as the least willing ally with a lithography industry. Trump has argued against cutting China off entirely.</p>
+<p class="field">Watch next</p><p>Whether any of the three is attached to a year-end vehicle, the only way they pass this month.</p>
+</div>
+<div class="item">
+<h2>Thursday is a double bill: Huang behind closed doors, TSMC&#x27;s November number</h2>
+<p class="field">What happened</p><p>Jensen Huang appears before the House Intelligence Committee tomorrow in what its <a href="https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/">4 December announcement</a> calls "HPSCI spaces that are cleared for classified discussions". As of this morning there is no time, no room and no witness list beyond Huang. Chairman Rick Crawford said "The American people deserve transparency on this issue". TSMC's November revenue is due the same day.</p>
+<p class="field">What it means</p><p>A classified hearing produces no transcript, so Thursday&#x27;s only artefacts will be member statements on the way in and out — the framing will be set by whoever reaches a microphone first. TSMC&#x27;s monthly revenue is the cleaner signal, and the one that says whether AI order books are still filling.</p>
+<p class="field">Watch next</p><p>Both land Thursday. A claim circulating that Huang&#x27;s clearance was revoked has no reachable source; we are not printing it.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>SpaceX&#x27;s last lockup tranche frees about $108bn of stock</h2>
+<p class="field">What happened</p><p>The final tranche of SpaceX's staggered 180-day lockup expired after Tuesday's close, freeing up to 797.6 million shares from today. Its <a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R1.htm">10-Q cover page</a> puts shares outstanding at 13,581,063,709 as of 15 October, of which 8,246,541,218 are Class A. So the unlock is 5.9% of all shares but 9.7% of the listed class, and at Tuesday's $135.13 close it is worth about $107.8bn. Musk's own stake, more than five billion shares, stays locked until June 2027.</p>
+<p class="field">What it means</p><p>The timing looked grim a day ago and no longer does. SPCX closed Monday at $128.20, below its $135 IPO price, then gained 5.4% on Tuesday to close just above it. A stock entering an unlock with momentum is a different event from one entering it broken. The figure most likely to be misreported is the denominator: Class B is not listed, so the float effect is nearer a tenth than a twentieth.</p>
+<p class="field">Watch next</p><p>Today&#x27;s volume, and whether SPCX holds $135.</p>
+</div>
+<div class="item">
+<h2>The Fed decides at two o&#x27;clock, after a tech-led rebound</h2>
+<p class="field">What happened</p><p>The FOMC statement is due at 2:00pm Eastern with Powell's press conference at 2:30, times from the <a href="https://www.federalreserve.gov/newsevents/2026-december.htm">Board's own calendar</a>. Markets went in higher. <a href="https://krmg.com/2026/12/08/how-major-us-stock-indexes-fared-tuesday-12-8-2026/">Tuesday's closes</a>: the S&P 500 up 34.54 points, or 0.5%, to 7,257.08; the Dow up 318.19, or 0.6%, to 50,738.80; the Nasdaq composite up 200.07, or 0.8%, to 24,026.10. The Russell 2000 fell 0.3%. The ten-year Treasury yield rose to 5.02%.</p>
+<p class="field">What it means</p><p>A hike has been priced near 97 cents on the dollar in prediction markets all week, so the decision is not the event — the statement language and the vote split are. Two members dissented in favour of a hike in October; if the committee now adopts their position, they win the argument without having had to make it.</p>
+<p class="field">Watch next</p><p>The dissent count in the statement.</p>
+</div>
+<div class="item">
+<h2>Three sessions into 23-hour trading, nobody has published a volume figure</h2>
+<p class="field">What happened</p><p>Overnight trading went live at 9:00pm Eastern on Sunday, running to 8:00pm Friday with an hour's pause, across Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X. The New York Stock Exchange itself is not extending hours. <a href="https://www.tradersmagazine.com/featured_articles/23-5-trading-goes-live-as-exchanges-compete-for-overnight-liquidity/">Traders Magazine</a> states flatly that "Aggregate trading volumes for the first overnight exchange session have yet to be independently confirmed". Interactive Brokers is the only broker described as live.</p>
+<p class="field">What it means</p><p>Every figure in circulation is pre-launch: overnight venues averaged $7.4bn of notional a day in August, 0.9% of total share volume, with 43.4% of it in ten names. Citadel Securities research puts overnight spreads about 3.1 times wider for S&amp;P 500 stocks. Thin and concentrated is what to price, not the extra hours.</p>
+<p class="field">Watch next</p><p>The first published venue statistics, and whether today&#x27;s Fed decision produces an overnight move worth measuring.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Mecka raises $126m at $1.4bn, two months after its last round</h2>
+<p class="field">What happened</p><p>Mecka, which sells robot-training data drawn from first-person video of people doing physical tasks, raised a $126m Series C led by Lightspeed at a $1.4bn valuation — about two months after a $60m Series B led by Sequoia, <a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/">TechCrunch reports</a>. It says it recently passed $100m in annualised run-rate revenue and expects $300m by year-end. It was founded in April 2025.</p>
+<p class="field">What it means</p><p>Robotics has found the business model AI found first: sell the training data, not the robot. A valuation that more than doubles in two months is a bet on that revenue line holding, and the $300m figure is company guidance for a year ending in three weeks. No other investor in the round has been named.</p>
+<p class="field">Watch next</p><p>Whether the year-end revenue number is published or quietly dropped. Single-outlet so far.</p>
+</div>
+<div class="item">
+<h2>Uber leads $125m into Mottu, making it Brazil&#x27;s newest unicorn</h2>
+<p class="field">What happened</p><p>Uber led a $125m equity investment in Mottu, a Brazilian motorcycle-rental company, at about a $1.2bn valuation, more than double its 2023 mark, <a href="https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal">per TechCrunch</a>. Baillie Gifford and Valor Capital joined. Alongside the equity sits a commercial deal giving Uber drivers preferential access to Mottu's roughly 250,000 rental motorcycles. Mottu expects about $400m of revenue this year, up 64%, and has been profitable since 2024.</p>
+<p class="field">What it means</p><p>A profitable unicorn is the unusual part. Uber&#x27;s logic is stated plainly by its Latin America business chief: &quot;Rather than building fleet operations in-house, our strategy is to partner with best-in-class local operators.&quot; Renting supply-side capacity off someone else&#x27;s balance sheet is cheaper than owning 250,000 motorcycles, and it locks a rival out of them.</p>
+<p class="field">Watch next</p><p>Whether the motorcycle-taxi exclusivity is disclosed; Mottu named neither scope nor duration.</p>
+</div>
+<div class="item">
+<h2>Europe&#x27;s week: Istanbul commerce, British biogas, and access control for agents</h2>
+<p class="field">What happened</p><p>We named three unread European rounds on Monday, so here they are. HiCCUP, an Istanbul company letting brands integrate once and sell across marketplaces in more than 30 countries, raised $42m co-led by Balderton and Bek Ventures with a team of 30. Potenix, a UK engineering-biology startup, raised £3m led by Unconventional Ventures to break down food and farm waste for anaerobic digestion; treated waste produced 46% more energy in lab trials. Formal raised a $35m Series A led by Andreessen Horowitz for access control between AI agents and the systems they reach.</p>
+<p class="field">What it means</p><p>Formal is the one to watch, because it sells against a problem that only exists at scale: agents inherit whatever permissions an application grants them, and nobody wants to rewrite the applications. Its named customers include Cursor, Notion and Asana.</p>
+<p class="field">Watch next</p><p>All three rest on single outlets, and HiCCUP has disclosed neither a round type nor a valuation.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Funding runs out at the end of Friday, and the House votes on a stopgap today</h2>
+<p class="field">What happened</p><p>The deadline is now verified at the primary. Public Law 119-103, approved 2 September, makes appropriations available until the first of three events, the third being <a href="https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf">"December 11, 2026"</a>. The statute gives no clock time. House appropriators released a continuing resolution on Tuesday running to 19 March 2027, extending most accounts at current levels and enacting two full-year bills. The House votes today under suspension of the rules.</p>
+<p class="field">What it means</p><p>Suspension needs two-thirds, so this passes only with Democratic votes — and Senate Democrats want language limiting funds for offensive operations against Iran that the House bill omits. Speaker Mike Johnson&#x27;s case: the measure is &quot;the simplest, nonpartisan way to ensure that you take the bullet out of the gun, so to speak&quot;. John Thune wants a larger vehicle pairing an extension with the defence authorisation; a procedural vote on it was postponed on 7 December.</p>
+<p class="field">Watch next</p><p>First votes 1:00pm Eastern. The measure had no public bill number this morning — distrust any you see quoted.</p>
+</div>
+<div class="item">
+<h2>A draft Pentagon memo would halt Ukraine support and move forces out of Europe</h2>
+<p class="field">What happened</p><p><a href="https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/">CBS News reported Tuesday</a> that Defense Secretary Pete Hegseth is prepared to order a halt to all US military support for Ukraine, and to pull some American forces out of Europe, if Congress misses Friday's deadline. The source is one official describing a draft memo CBS saw. It does not say how many of the roughly 80,000 US personnel in Europe would move, from where, or to where. Trump posted on Monday that "we will not be in a position to give any further Foreign Aid, including to Ukraine."</p>
+<p class="field">What it means</p><p>A draft is not an order; we report a contingency plan, not a decision, and the Pentagon has not commented. The signal is that a domestic funding fight is being wired to a treaty alliance&#x27;s force posture. Senators Roger Wicker and Mike Rogers, both Republicans, said a Europe force change &quot;warrants a deliberate review process and close coordination with Congress&quot;.</p>
+<p class="field">Watch next</p><p>Whether the memo is issued at all.</p>
+</div>
+<div class="item">
+<h2>The Senate declines to block the Saudi nuclear deal, 49-50</h2>
+<p class="field">What happened</p><p>On Tuesday the Senate took <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">roll call vote 298</a>, a motion to proceed to S.J.Res. 221, disapproving the US-Saudi civil nuclear cooperation agreement. The motion was rejected 49-50, so the resolution never reached the floor. Three judicial votes went through the same day. Separately, the Supreme Court hears argument today in Department of Homeland Security v. D.V.D., on third-country deportations.</p>
+<p class="field">What it means</p><p>Expect aggregators to write that the Senate failed to block the deal. Precisely, it declined to take it up — the same distinction we drew on vote 294 last week, and the one that makes 49-50 readable: a majority was against proceeding, by a single vote. In D.V.D. the Court already let third-country removals continue in September, so the live question is whether lower courts may review the policy at all.</p>
+<p class="field">Watch next</p><p>Argument at 10:00am Eastern, after we publish.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>The AfD takes a German state government for the first time</h2>
+<p class="field">What happened</p><p>The Saxony-Anhalt Landtag elected Ulrich Siegmund, the AfD's group leader, as state premier on Tuesday. He fell short on a first ballot with 41 votes of 83, against 26 for the CDU's Tamara Zieschang and 10 for the Left's Eva von Angern; on a <a href="https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident">second he took 44</a>. The AfD holds 39 seats, so at least five members of other parties voted for him. He was sworn in that afternoon, in a ceremony interrupted by a fire alarm.</p>
+<p class="field">What it means</p><p>This is a minority government: 39 of 83, three short, no coalition partner, the CDU having run its own candidate. It governs only as long as it finds votes bill by bill. Friedrich Merz called it a &quot;tiefe Zäsur&quot;, a deep rupture, and restated that anyone joining an AfD government has no place in the CDU. The state intelligence agency has classified the AfD branch as &quot;gesichert rechtsextremistisch&quot; since November 2023.</p>
+<p class="field">Watch next</p><p>The first budget vote. The AfD took 43.8% here on 6 September, its best anywhere in Germany.</p>
+</div>
+<div class="item">
+<h2>A projectile hits Riyadh&#x27;s Kingdom Centre and the coalition&#x27;s numbers do not line up</h2>
+<p class="field">What happened</p><p>A projectile struck Riyadh's Kingdom Centre tower early Wednesday. <a href="https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733">Saudi Civil Defence reported 13 injured</a>, seven Saudi citizens and six foreign residents, and no deaths. Coalition spokesman Turki al-Maliki said air defences "intercepted and destroyed two ballistic missiles launched towards Riyadh" and that one tower "sustained material damage". Houthi spokesman Yahya Saree had called the tower a "legitimate target" on Tuesday.</p>
+<p class="field">What it means</p><p>The coalition acknowledged the impact, but its accounting shifts across Wednesday statements: two ballistic missiles, two cruise missiles, and a cruise missile plus two drones. A party&#x27;s account of its own operation is not confirmation, so we print the discrepancy rather than resolve it. A Houthi political bureau representative, Hezam Al-Assad, has claimed the strike; Saree has not. A drone hit the Faisaliah tower on Sunday.</p>
+<p class="field">Watch next</p><p>Whether the coalition reconciles its interception count, and whether Saree speaks.</p>
+</div>
+<div class="item">
+<h2>Lebanon shuts down as Aoun signs the explosives referral</h2>
+<p class="field">What happened</p><p>President Joseph Aoun signed a decree on Tuesday referring the seized-explosives case to the Judicial Council, Lebanon's top security court, formalising a cabinet vote of 1 December taken over Hezbollah's objection. It stems from the 5 October seizure of more than half a tonne of TNT and C4 at Dahr Al Baydar; 13 Hezbollah members are charged, and Hezbollah says the explosives were meant for Israel. Roads across Beirut were blocked Wednesday morning, and <a href="https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/">around 120 security personnel</a> have been injured in a week.</p>
+<p class="field">What it means</p><p>Who called the strike is unclear and it matters: Hezbollah backed the protests but an official said the call came from supporters, not the party — deniability while the roads close. Aoun&#x27;s office: &quot;We have no issue with Hezbollah as a political party, rather our issue is with its weapons&quot;. Berri&#x27;s Amal has not joined; by midday the army was reopening roads.</p>
+<p class="field">Watch next</p><p>Whether Amal joins, which would turn this into a Shia-bloc confrontation with the presidency.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.anthropic.com/legal/aup" target="_blank" rel="noopener">Anthropic — Usage Policy, effective 8 December 2026</a></li>
+<li><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Anthropic and OpenAI — joint statement on cryptography, 5 December</a></li>
+<li><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Cryptography Incident Review Group — initial assessment of Anthropic&#x27;s lattice findings, 30 November</a></li>
+<li><a href="https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security" target="_blank" rel="noopener">NIST — statement on the implications of recent research on cryptographic security, 3 December</a></li>
+<li><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" target="_blank" rel="noopener">TechCrunch — Anthropic bans use of Claude to research encryption vulnerabilities</a></li>
+<li><a href="https://fortune.com/2026/12/08/openai-greg-brockman-leader-in-waiting-ipo-2027-most-likely-simple-business/" target="_blank" rel="noopener">Fortune — Greg Brockman at Brainstorm AI on an IPO, burn and users</a></li>
+<li><a href="https://fortune.com/2026/12/09/us-lawmakers-crack-down-on-smuggled-chips-china-remote-access-loophole-american-data-centers/" target="_blank" rel="noopener">Fortune — remote access, US data centres and China&#x27;s chip supply</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm" target="_blank" rel="noopener">Synopsys — Q4 and FY2026 results, Exhibit 99.1 to Form 8-K</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/09/2003869120" target="_blank" rel="noopener">Taipei Times / AFP — US Congress eyes tightened chip controls</a></li>
+<li><a href="https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/" target="_blank" rel="noopener">House Permanent Select Committee on Intelligence — Huang classified hearing, 4 December</a></li>
+<li><a href="https://pr.tsmc.com/english/latest-news" target="_blank" rel="noopener">TSMC — investor news index</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/R1.htm" target="_blank" rel="noopener">SpaceX — Form 10-Q cover page, shares outstanding as of 15 October 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm" target="_blank" rel="noopener">SpaceX — IPO prospectus (424B4), dated 11 June 2026</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener">Federal Reserve — December 2026 events calendar</a></li>
+<li><a href="https://krmg.com/2026/12/08/how-major-us-stock-indexes-fared-tuesday-12-8-2026/" target="_blank" rel="noopener">AP via KRMG — how major US stock indexes fared, Tuesday 8 December</a></li>
+<li><a href="https://www.tradersmagazine.com/featured_articles/23-5-trading-goes-live-as-exchanges-compete-for-overnight-liquidity/" target="_blank" rel="noopener">Traders Magazine — 23/5 trading goes live as exchanges compete for overnight liquidity</a></li>
+<li><a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/" target="_blank" rel="noopener">TechCrunch — Mecka raises $126m at a $1.4bn valuation</a></li>
+<li><a href="https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal" target="_blank" rel="noopener">TechCrunch — Uber backs Brazil&#x27;s newest unicorn, Mottu, in a $125m deal</a></li>
+<li><a href="https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/" target="_blank" rel="noopener">TechCrunch — Formal raises $35m from a16z and Thrive</a></li>
+<li><a href="https://retailtechinnovationhub.com/home/2026/12/9/hiccup-raises-42-million-to-help-brands-sell-via-marketplaces-retailers-and-social-commerce-channels-in-30-countries" target="_blank" rel="noopener">Retail Technology Innovation Hub — HiCCUP raises $42m</a></li>
+<li><a href="https://tech.eu/2026/12/08/potenix-raises-ps3m-to-bring-ai-driven-innovation-to-renewable-gas-production" target="_blank" rel="noopener">tech.eu — Potenix raises £3m for AI-driven renewable gas production</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ103/pdf/PLAW-119publ103.pdf" target="_blank" rel="noopener">Public Law 119-103 — Continuing Appropriations and Extensions Act, 2027</a></li>
+<li><a href="https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year" target="_blank" rel="noopener">House Appropriations Committee — bipartisan measure to keep the government open, 8 December</a></li>
+<li><a href="https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/" target="_blank" rel="noopener">CBS News — House unveils short-term funding bill as the Senate eyes a broader deal</a></li>
+<li><a href="https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/" target="_blank" rel="noopener">CBS News — Hegseth set to halt US military support for Ukraine if the government shuts down</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate — roll call vote menu, 119th Congress, 2nd session</a></li>
+<li><a href="https://www.scotusblog.com/2026/12/justices-to-hear-challenge-to-trump-administrations-deportation-of-immigrants-to-third-party-cou/" target="_blank" rel="noopener">SCOTUSblog — justices to hear the third-country deportation challenge</a></li>
+<li><a href="https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident" target="_blank" rel="noopener">Landtag of Saxony-Anhalt — Ulrich Siegmund (AfD) is Minister-President</a></li>
+<li><a href="https://www.lto.de/recht/nachrichten/n/ministerpraesident-wahl-landtag-sachsen-anhalt-siegmund-afd-wahlgang-live" target="_blank" rel="noopener">Legal Tribune Online — the Saxony-Anhalt premiership ballots</a></li>
+<li><a href="https://www.arabnews.com/saudi-arabia/13-wounded-after-projectile-hits-riyadh-tower-3015733" target="_blank" rel="noopener">Arab News — 13 wounded after a projectile hits a Riyadh tower</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site" target="_blank" rel="noopener">Al Jazeera — Houthi strike on Riyadh&#x27;s Kingdom Tower injures 13</a></li>
+<li><a href="https://www.thenationalnews.com/news/mena/2026/12/09/hezbollah-supporters-to-stage-nationwide-shutdown-as-lebanon-tensions-soar/" target="_blank" rel="noopener">The National — Hezbollah supporters stage a nationwide shutdown</a></li>
+<li><a href="https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-across-beirut-as-lebanon-president-vows-to-press-explosives-case-3015736" target="_blank" rel="noopener">Arab News — Hezbollah supporters block roads as Aoun vows to press the explosives case</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-09-daily.pdf">PDF</a></span>
+</div></div></body></html>
