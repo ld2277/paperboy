@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Thursday, December 10, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Thursday, December 10, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The Fed raised rates to 4-4.25% on a unanimous vote, pencilled in two more for next year, and the bond market rallied on the news.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Nscale halts the data centre it is building for Anthropic</h2>
+<p class="field">What happened</p><p>Nscale has begun a "managed ramp-down" of construction at Monarch, the 2,250-acre West Virginia campus it is building to house compute for Anthropic. It told <a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/">Data Center Dynamics</a> that "Work will pause in stages, and there will not be an immediate sitewide stop", that full financing "is not yet secured", and that work "will resume and accelerate" once it closes, expected in the first quarter of 2027. Anthropic's reported $45bn six-year commitment originates with Bloomberg in August and has never been confirmed by either company.</p>
+<p class="field">What it means</p><p>A build-out financed on signed offtake has failed to raise against it. The bridge loan Nscale is arranging reportedly leans on credit guarantees from NVIDIA, its investor and its supplier — a detail reaching us only through AFP citing Bloomberg. NVIDIA&#x27;s own 10-Q, filed the same day, discloses $3.5bn of guarantees for neocloud partners and names nobody.</p>
+<p class="field">Watch next</p><p>Whether the financing closes. Nscale also ended its Anyscale acquisition talks.</p>
+</div>
+<div class="item">
+<h2>Huang goes behind closed doors at House Intelligence today</h2>
+<p class="field">What happened</p><p>The House Permanent Select Committee on Intelligence takes Jensen Huang in a classified hearing today, his third appearance on Capitol Hill in ten days. The committee <a href="https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/">announced it on 4 December</a>, following a 2 December letter from Chairman Rick Crawford asking Huang to answer questions about sensitive national security and intelligence matters.</p>
+<p class="field">What it means</p><p>Classified means no witness list, no opening statement and no transcript — the opposite of the Senate Banking session on 3 December and the 138 &quot;I do not recall&quot; answers in the Foreign Affairs transcript. Whatever moves after this will move through legislation rather than through a readout.</p>
+<p class="field">Watch next</p><p>Any statement from Crawford today. Commerce Secretary Howard Lutnick is due at Senate Banking on 17 December.</p>
+</div>
+<div class="item">
+<h2>Google will run its rivals&#x27; models inside its own agent platform</h2>
+<p class="field">What happened</p><p>Google is opening Gemini Enterprise, its agent platform, to models from OpenAI and Anthropic. Claude models are already supported; OpenAI's enter preview next week. The platform routes each task to whichever model suits it and connects to Microsoft 365 and Salesforce. The story is an Axios exclusive and we cannot reach Axios; every account we can read is <a href="https://cryptobriefing.com/google-gemini-agent-openai-anthropic-models/">secondary</a>, there is no Google primary, and nobody at Google is quoted.</p>
+<p class="field">What it means</p><p>Google launched this agent in October around its own models. Carrying competitors&#x27; weights two months later is a concession that enterprises buy the orchestration layer, not the model — and that whoever owns the routing decision owns the customer.</p>
+<p class="field">Watch next</p><p>The OpenAI preview going live, and whether Google Cloud publishes a model-availability page.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>NVIDIA&#x27;s own filing says Huang resigned over conduct violations, and pays him $1</h2>
+<p class="field">What happened</p><p>In an <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm">8-K</a> filed Wednesday, NVIDIA states for the first time that Jen-Hsun Huang "resigned on November 11, 2026 due to his violations of the Company's Code of Conduct and Conflict of Interest Policy". He "forfeited all equity awards that were unvested, valued at approximately $189 million". His base salary is now $1, with no cash incentive and no new equity through fiscal 2028. Colette Kress, interim chief executive, gets a $250,000 stipend and $20m in stock; she and three other officers get $15m each "to support leadership team continuity".</p>
+<p class="field">What it means</p><p>Five weeks of reporting on why Huang left and returned is now a company statement, and it is the harsher version: not a dispute, violations. The filing names the Compensation Committee as the body that set the pay, says nothing about who decided either move, and gives no reinstatement date.</p>
+<p class="field">Watch next</p><p>The Delaware derivative suit challenging the reinstatement, filed 4 December.</p>
+</div>
+<div class="item">
+<h2>And the delayed 10-Q lands with $518bn of commitments behind it</h2>
+<p class="field">What happened</p><p>The third-quarter <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">10-Q</a> was filed late Wednesday, inside the grace period, with no second delay. Total future commitments are $518bn, of which $390bn is supply and capacity. NVIDIA has guaranteed up to $105bn of lease and power payments to SB Energy for roughly 4.25GW at a Pike County, Ohio campus leased by "an affiliate of OpenAI Group PBC"; maximum exposure is $118bn and "we have not made any payments related to our guarantees." China and Hong Kong revenue was $11.05bn against $2.97bn a year earlier.</p>
+<p class="field">What it means</p><p>The guarantees are the story. NVIDIA is now standing behind its customers&#x27; power bills at close to a year of revenue, which turns a chip sale into a credit exposure. Eight shareholder suits have been filed since 9 November. Export penalties are &quot;reasonably possible and could be material&quot;, with no estimate given.</p>
+<p class="field">Watch next</p><p>Whether a remediation timeline for the material weaknesses appears before the Q4 report in late February.</p>
+</div>
+<div class="item">
+<h2>TSMC&#x27;s November was down on the month and up two thirds on the year</h2>
+<p class="field">What happened</p><p>TSMC <a href="https://pr.tsmc.com/english/news/3361">reported this morning</a> that November revenue "was approximately NT$561.91 billion", "a decrease of 4.3 percent from October 2026" and "an increase of 63.5 percent from November 2025". Revenue for January through November totalled NT$5,047.52 billion, up 45.3 percent on the same period last year.</p>
+<p class="field">What it means</p><p>A 4.3% monthly dip inside a 63.5% annual gain is seasonality, not a turn — the monthly prints have wobbled all year without breaking the trend. The number worth holding is the cumulative 45.3%: at that rate the foundry is adding more revenue in a year than most of its customers earn.</p>
+<p class="field">Watch next</p><p>December and full-quarter revenue around 10 January, then the Q4 call in mid-January.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>The Fed raised rates, nobody dissented, and the dots point to two more</h2>
+<p class="field">What happened</p><p>The <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm">FOMC</a> raised the federal funds target range a quarter point to 4 to 4-1/4 percent on Wednesday, 12-0, no dissent — its second increase of 2026. The statement says "Inflation remains elevated". The new <a href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf">projections</a> put the median funds rate at 4.6% for end-2027, implying two more rises, and lift the neutral rate to 3.4%. A White House aide emailed Fed governors Tuesday urging cuts; Chair Kevin Warsh got none.</p>
+<p class="field">What it means</p><p>In October it held, 10-2, with Lisa Cook and Beth Hammack dissenting for a hike; six weeks later it adopted their view unanimously. Warsh said inflation "has remained too high", while adding "I don't believe that the inflation situation is deteriorating". Equities barely moved — the <a href="https://www.stl.news/stock-market-closing-report-december-9-2026/">S&P 500 rose 0.99 points</a> — while the ten-year Treasury yield fell to about 4.9% on a tightening day: a market that believes him.</p>
+<p class="field">Watch next</p><p>The 27-28 January meeting; futures put another hike near 76%.</p>
+</div>
+<div class="item">
+<h2>Broadcom&#x27;s AI business nearly doubled the company</h2>
+<p class="field">What happened</p><p>Broadcom <a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026">reported</a> fiscal fourth-quarter revenue of $35.4bn for the quarter ended 1 November, up 97% year on year, of which AI semiconductor revenue was $22.3bn, up 245%. Full-year revenue was $106.5bn, up 67%. First-quarter guidance is about $38.7bn including $26.0bn of AI chips. Chief executive Hock Tan: "The fundamentals of our AI business continue to be strong." He told analysts on the call that full-year AI guidance rises to $125bn from $115bn — a figure not in the release, reaching us second-hand.</p>
+<p class="field">What it means</p><p>Two thirds of Broadcom&#x27;s quarter is now AI silicon, and the guide implies the next one grows again at nearly 100%. This is the custom-accelerator business — hyperscalers designing their own chips rather than buying NVIDIA&#x27;s — and at $26bn a quarter it is no longer the alternative.</p>
+<p class="field">Watch next</p><p>The dividend, raised 11% to $0.72, pays 31 December. Shares closed up 1.39% before the print.</p>
+</div>
+<div class="item">
+<h2>Micron&#x27;s two-year buyback handcuffs came off on exactly the right day</h2>
+<p class="field">What happened</p><p>Micron rose 11.1% on Wednesday to close at $739.08, <a href="https://www.fool.com/investing/2026/12/09/why-micron-stock-just-jumped/">the day's biggest large-cap move</a>, on a purely mechanical trigger. Its <a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/R21.htm">CHIPS Act agreements</a> run a five-year clock from "the Idaho and New York award date of December 9, 2024", during the first two years of which repurchases were capped. In October the board raised its authorisation to $35.16bn — effective 9 December 2026. Micron bought back $650m of stock in all of fiscal 2026 and holds $73.5bn in cash.</p>
+<p class="field">What it means</p><p>A $35bn authorisation against a company whose value moved $70bn on the news is the kind of thing a calendar does rather than a business. Note the nuance the coverage dropped: years three to five are not unconditional either, but tied to free-cash-flow tests. Total CHIPS grants are up to $6.4bn.</p>
+<p class="field">Watch next</p><p>Earnings on 17 December, and the first buyback disclosure in the fiscal Q1 10-Q.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>The founder who sold Fig to Amazon raises $41m to replace SAP</h2>
+<p class="field">What happened</p><p>Brendan Falk, who sold the terminal startup Fig to AWS in 2023, has raised a <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">$41m Series A for Hercules</a>, led by General Catalyst with Andreessen Horowitz, which also reveals a previously undisclosed $5m seed from last year. Hercules generates bespoke CRM, ERP and supply-chain software on infrastructure it built itself. Falk says annualised revenue went from about $1m in January to tens of millions in November, at roughly $3m per employee. Quentin Clark, once chief technology officer of SAP and of Dropbox, joins the board.</p>
+<p class="field">What it means</p><p>The pitch is that generated software eats the seat-licence business rather than the developer&#x27;s editor, and the named customers — one moving its CRM off Salesforce, one building an ERP in two months — are the proof points. Falk on the incumbents in his own category: &quot;Lovable and Replit just can&#x27;t get there.&quot;</p>
+<p class="field">Watch next</p><p>Whether any named enterprise confirms a full rip-and-replace rather than a departmental app.</p>
+</div>
+<div class="item">
+<h2>Two more rounds: a $1.5bn life-sciences valuation and $465m for data centres</h2>
+<p class="field">What happened</p><p><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/">Valkai</a>, an AI system for life sciences not quite two years old, is now valued at $1.5bn in a Series B led by Index Ventures with Sequoia and Andreessen Horowitz. It has raised more than $250m in total and names AbbVie and Bausch + Lomb as customers; the round size was not disclosed, which is unusual. Separately the Houston developer Giga Energy <a href="https://www.gigaenergy.com/news/giga-energy-raises-465m">raised $465m</a> led by CIV, for a portfolio of 14 utility-approved powered land sites totalling more than 7GW planned through 2030.</p>
+<p class="field">What it means</p><p>Valkai sells into regulatory filing and trial design, which is where pharma&#x27;s cost actually sits. Giga is the less glamorous half of the AI trade: land with a signed interconnection agreement. Set it against Nscale&#x27;s stalled campus above and the scarce input is neither chips nor sites but construction finance.</p>
+<p class="field">Watch next</p><p>A disclosed round size from Valkai; which of Giga&#x27;s 14 sites breaks ground first.</p>
+</div>
+<div class="item">
+<h2>And a $45m Series B for an Indian credit agent</h2>
+<p class="field">What happened</p><p>Oolka, an Indian consumer-finance startup, said this morning it has raised a $45m Series B led by Bessemer Venture Partners, with Prosus Ventures joining existing backers Accel, Lightspeed and Z47. The money goes to its AI agent for credit and personal finance, to expansion across India, and to partnerships with banks and non-bank lenders. Valuation was not disclosed. One caution: the syndicate reaches us through <a href="https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-10-2026">a single Indian outlet</a> and the company has published nothing we can read, so treat the line-up as unconfirmed.</p>
+<p class="field">What it means</p><p>Credit is the obvious first job for an agent in India, where the bureau file is thin and underwriting runs on alternative data. The interesting part is the regulated-lender partnerships: an agent that can originate inside a bank&#x27;s rails is a distribution business rather than a chatbot.</p>
+<p class="field">Watch next</p><p>A company release confirming the syndicate, and any disclosed user or loan-book number.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>One day from a shutdown, the Senate killed its own bill and took the House&#x27;s</h2>
+<p class="field">What happened</p><p>The Senate <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=119&session=2&vote=00300">rejected cloture 45-50</a> on Wednesday evening on the vehicle for Majority Leader John Thune's year-end package, fifteen short. Thune voted no to preserve a motion to reconsider; Kennedy, Lee, Paul, Schmitt and Rick Scott joined every Democrat present. Hours earlier the House had <a href="https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch">passed its own bill</a> 344-74 under suspension of the rules, funding the government to 19 March 2027 and enacting full-year Legislative Branch and MilCon-VA appropriations. Thune has now filed cloture on it.</p>
+<p class="field">What it means</p><p>Appropriations chairman Tom Cole: &quot;We voted to keep the government open, avoid a year-end omnibus, and pass two bipartisan, full-year funding bills.&quot; The farm bill, the defence supplemental and the NDAA were all in the package that died. Funding lapses at the end of Friday under Public Law 119-103; a shutdown begins Saturday.</p>
+<p class="field">Watch next</p><p>A Senate procedural vote possibly Friday. Without unanimous consent, passage slips into the weekend.</p>
+</div>
+<div class="item">
+<h2>The Supreme Court hears the third-country deportation case, and the reads disagree</h2>
+<p class="field">What happened</p><p>The Court <a href="https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/">argued</a> Department of Homeland Security v. D.V.D. on Wednesday, on whether the government may remove people to countries not named in their removal orders, under a process giving 24 hours to raise a fear of torture — and whether courts may hear the challenge at all. Sotomayor said they are "only asking for the right to notice, to know what country you're removing them to". Kavanaugh asked "why not 72 hours?" Alito called 24 hours a "short period of time" but warned "judicial review can go on forever".</p>
+<p class="field">What it means</p><p>The jurisdictional question may swallow the merits: Barrett said the challengers must &quot;get through an obstacle course&quot; before reaching them. SCOTUSblog read the bench as split; the Associated Press headlined it as unlikely to block the removals. Both describe the same two hours; we are not picking between them.</p>
+<p class="field">Watch next</p><p>A decision by late June or early July 2027. No interim order was issued.</p>
+</div>
+<div class="item">
+<h2>Congress quietly strips the US-Israel defence technology initiative from the NDAA</h2>
+<p class="field">What happened</p><p>House and Senate committee versions of the $1.15 trillion defence authorisation, released late Tuesday, <a href="https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package">dropped</a> the United States-Israel Defense Technology Cooperation Initiative, which would have expanded and accelerated bilateral defence research, testing and industrial cooperation. A provision limiting a president's ability to share intelligence with Israel went too. Existing missile-defence, counter-tunnelling and counter-drone programmes survive, as does the US weapons stockpile authority in Israel.</p>
+<p class="field">What it means</p><p>Senator Chris Van Hollen&#x27;s reading was that &quot;Netanyahu wanted to hardwire greater US-Israel military co-production into our laws&quot;. AIPAC, which backed the provisions, says the bill still carries &quot;the largest-ever authorization for US-Israel cooperative programs&quot;. Both can be true: the money is intact, the structural integration is not.</p>
+<p class="field">Watch next</p><p>Whether the NDAA now moves on its own, having gone down with the Senate package.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Israel&#x27;s Knesset votes on the Eisenkot government this afternoon</h2>
+<p class="field">What happened</p><p>The confidence vote is at 5:30pm in Jerusalem, 15:30 GMT, pushed back twice, with the swearing-in in the same sitting. It would be Israel's 38th government, a line-up of 26 including Gadi Eisenkot himself: Avigdor Liberman at defence, Yair Lapid foreign, Yair Golan public security, and three United Torah Judaism ministers. The Media Line puts the coalition at a "nominal 54 seats in the 120-member Knesset", with Ra'am's eight lawmakers outside it; <a href="https://www.themedialine.org/top-stories/netanyahu-rallies-opposition-as-eisenkot-faces-decisive-knesset-vote/">it reports</a> their support "could bring that figure to 62".</p>
+<p class="field">What it means</p><p>Fifty-four is seven short of a majority, but Israeli law requires only more votes for than against, so abstentions do the work. That is where the newest reporting splits: Mansour Abbas says Ra&#x27;am will vote in favour, Al Jazeera says both Arab parties will abstain. Naftali Bennett and Yashar&#x27;s Elyasaf Peretz say they will vote against.</p>
+<p class="field">Watch next</p><p>The result this afternoon. The coalition promises a commission of inquiry into 7 October within 14 days.</p>
+</div>
+<div class="item">
+<h2>Baidoa has fallen, and the Somali government has still not said so</h2>
+<p class="field">What happened</p><p>Forces loyal to Abdiaziz Hassan Mohamed Laftagareen, ousted as president of Somalia's Southwest state in March, hold most of Baidoa; the federally installed Adan Madobe is pinned at the airport behind Ethiopian peacekeepers, who reportedly refused landing clearance to a plane of federal troops. Exit talks <a href="https://www.garoweonline.com/en/news/somalia/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall">stalled Wednesday</a>. Casualty claims run from 20 bodies to 100 dead and none is verified. Overnight Laftagareen claimed Turkish aircraft struck the city's market and main mosque: "All Somalis know that it is Turkey carrying out the airstrikes that are happening."</p>
+<p class="field">What it means</p><p>This is the capital of a federal member state and an aid hub for half a million displaced people, taken from the government by a man it removed in March. MSF&#x27;s hospital has been hit and UN humanitarian flights are suspended. Mogadishu has issued no statement on the loss of the city.</p>
+<p class="field">Watch next</p><p>Whether Turkey or Mogadishu answers the airstrike claim, and whether Madobe leaves.</p>
+</div>
+<div class="item">
+<h2>Kabul says it hit a Pakistani intelligence site; Pakistan says it downed a drone</h2>
+<p class="field">What happened</p><p>Afghanistan's defence ministry says its forces struck an ISI-linked installation at Nushki in Balochistan at about 10:30pm, killing or wounding 24 Pakistani intelligence and military officers. Balochistan's provincial government calls that "baseless and unsubstantiated": it says electronic countermeasures brought down a drone, which crashed into a compound belonging to a local official, causing no casualties, injuries or damage. The exchange follows Pakistani strikes in Nimroz that Afghan officials say killed three of their security personnel. <a href="https://thedefensepost.com/2026/12/09/afghanistan-pakistani-intelligence-site/">Neither account</a> has been independently verified.</p>
+<p class="field">What it means</p><p>These are not two readings of one event. They are mutually exclusive accounts, each issued by the government whose own forces are at issue, and that is the point: every figure is a claim by an interested party, and there is no third witness in Nushki. The Taliban has promised stronger retaliation for any further strike.</p>
+<p class="field">Watch next</p><p>Any independent confirmation from Nushki, and whether Pakistan strikes again.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve — FOMC statement, 9 December 2026</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf" target="_blank" rel="noopener">Federal Reserve — Summary of Economic Projections, 9 December 2026</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm" target="_blank" rel="noopener">Federal Reserve — implementation note</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm" target="_blank" rel="noopener">NVIDIA — Form 8-K, Item 5.02, filed 9 December 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm" target="_blank" rel="noopener">NVIDIA — Form 10-Q for the quarter ended 25 October 2026</a></li>
+<li><a href="https://pr.tsmc.com/english/news/3361" target="_blank" rel="noopener">TSMC — November 2026 revenue report</a></li>
+<li><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" target="_blank" rel="noopener">Broadcom — fourth quarter and fiscal year 2026 results</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000023/R21.htm" target="_blank" rel="noopener">Micron — Form 10-K, government incentives note</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/roll_call_vote_cfm.cfm?congress=119&amp;session=2&amp;vote=00300" target="_blank" rel="noopener">US Senate — roll call vote 300, 9 December 2026</a></li>
+<li><a href="https://appropriations.house.gov/news/press-releases/house-passes-bill-keep-government-open-enact-milcon-va-and-leg-branch" target="_blank" rel="noopener">House Appropriations Committee — House passes bill to keep government open</a></li>
+<li><a href="https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/" target="_blank" rel="noopener">House Permanent Select Committee on Intelligence — Huang classified hearing</a></li>
+<li><a href="https://www.nscale.com/ai-infrastructure/monarch" target="_blank" rel="noopener">Nscale — Monarch Compute Campus</a></li>
+<li><a href="https://www.datacenterdynamics.com/en/news/nscale-and-anyscale-end-acquisition-talks-construction-paused-at-anthropic-monarch-campus/" target="_blank" rel="noopener">Data Center Dynamics — construction paused at the Monarch campus</a></li>
+<li><a href="https://www.gigaenergy.com/news/giga-energy-raises-465m" target="_blank" rel="noopener">Giga Energy — $465m raise</a></li>
+<li><a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/" target="_blank" rel="noopener">TechCrunch — Hercules raises $41m</a></li>
+<li><a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/" target="_blank" rel="noopener">TechCrunch — Valkai hits a $1.5bn valuation</a></li>
+<li><a href="https://www.scotusblog.com/2026/12/supreme-court-appears-split-over-trump-administrations-policy-for-deportation-of-immigrants-to-t/" target="_blank" rel="noopener">SCOTUSblog — argument in DHS v. D.V.D.</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/9/lawmakers-strip-us-israel-integration-section-from-pentagon-funding-package" target="_blank" rel="noopener">Al Jazeera — lawmakers strip US-Israel section from the NDAA</a></li>
+<li><a href="https://www.themedialine.org/top-stories/netanyahu-rallies-opposition-as-eisenkot-faces-decisive-knesset-vote/" target="_blank" rel="noopener">The Media Line — Netanyahu rallies opposition as Eisenkot faces the vote</a></li>
+<li><a href="https://www.garoweonline.com/en/news/somalia/baidoa-standoff-aadan-madoobe-faces-tough-choices-as-exit-talks-stall" target="_blank" rel="noopener">Garowe Online — Baidoa standoff as exit talks stall</a></li>
+<li><a href="https://thedefensepost.com/2026/12/09/afghanistan-pakistani-intelligence-site/" target="_blank" rel="noopener">The Defense Post — Afghanistan says it struck a Pakistani intelligence site</a></li>
+<li><a href="https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill" target="_blank" rel="noopener">Roll Call — shutdown risk ebbs as the Senate turns to the House bill</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/09/why-micron-stock-just-jumped/" target="_blank" rel="noopener">The Motley Fool — why Micron stock just jumped</a></li>
+<li><a href="https://www.stl.news/stock-market-closing-report-december-9-2026/" target="_blank" rel="noopener">STL News — market closing report, 9 December 2026</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-10-daily.pdf">PDF</a></span>
+</div></div></body></html>
