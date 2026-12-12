@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, December 12, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, December 12, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Washington avoided a shutdown with hours to spare - and Commerce quietly filed a worldwide licence rule on quantum cooling and backside power delivery that bites on Tuesday.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>OpenAI&#x27;s new flagship can hear, watch, and work for a day straight</h2>
+<p class="field">What happened</p><p>OpenAI released <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a> on Friday as the flagship for ChatGPT and Codex. It is the first OpenAI model to take in sound and video directly, processing audio as tokens so it registers tone and background noise. A new persistent mode lets it work a single request for up to 24 hours. Pricing is unchanged from 6.2. Under the company's own framework it is rated Critical for cybersecurity and High for biological and chemical capability; the <a href="https://deploymentsafety.openai.com/gpt-6-3-astra">system card</a> puts it at 90.0% on an internal exploit benchmark, against 60.0% for 6.2.</p>
+<p class="field">What it means</p><p>Persistent mode is what changes how the thing gets used: a model that holds one problem for a day is a different tool from one that answers in a minute. The Critical rating is OpenAI grading its own homework, but it is also the company saying its exploit-writing jumped by half in one release.</p>
+<p class="field">Watch next</p><p>Astra does not sweep - Claude Fable 5.2 still takes two of the benchmarks OpenAI prints.</p>
+</div>
+<div class="item">
+<h2>Two-thirds of Texas&#x27;s data-centre pipeline has no customer</h2>
+<p class="field">What happened</p><p>A grid operator put a number on the week's AI-financing nerves. ERCOT surveyed 465 data-centre facilities; 429 usable responses ask for 177.4 gigawatts, and two-thirds of them have <a href="https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf">no end-use customer under contract</a>. Only 35% of large loads and 11% of medium loads do. ERCOT's own text says requested demand “is not the same as a binding commitment to interconnect” and that “it is highly unlikely every project will be built”. The report is dated 10 December; Friday was when the market <a href="https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/">read it</a>.</p>
+<p class="field">What it means</p><p>177.4GW is several times Texas&#x27;s actual peak, so the headline number was never a forecast. The contracted share is the real figure: a pipeline where two-thirds of projects have no buyer is an option book, not a backlog, and options get dropped when borrowing costs rise.</p>
+<p class="field">Watch next</p><p>ERCOT&#x27;s next large-load update, and whether any of the 429 convert a contract.</p>
+</div>
+<div class="item">
+<h2>Anthropic raises its own catastrophic-risk ratings and holds a training run</h2>
+<p class="field">What happened</p><p>Dated 10 December, a day outside this window: Anthropic published two <a href="https://www.anthropic.com/news/risk-report-updates">updates</a> to its August risk report, moving automated AI research and development from low to uncertain and describing increased misalignment risk. It attributes the change to capability rather than any incident, and says it has “delayed pretraining for our next frontier model until January while we improve the security”. Coverage folding in six weeks and 100 staff is recycling a 30 November story; neither figure is on Anthropic's page.</p>
+<p class="field">What it means</p><p>A lab publishing a worse score for itself, with no incident behind it, is the rare case where the disclosure is the news. The mechanism to notice is mentioned almost in passing: a fourteen-day wait before a new frontier model is used for its own capabilities research. That is a speed limit inside the loop.</p>
+<p class="field">Watch next</p><p>January, when the held pretraining run is due to start.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Commerce puts worldwide licences on helium fridges, cryo-EDA and backside power</h2>
+<p class="field">What happened</p><p>The Bureau of Industry and Security filed an <a href="https://public-inspection.federalregister.gov/2026-25447.pdf">interim final rule</a> on Friday requiring a licence for export, re-export or in-country transfer anywhere in the world in four narrow categories: closed-loop helium refrigeration delivering 1,500 watts or more at 4.5 kelvin; EDA software for chips running at 4.5K or colder; ultra-stable resonator cavities and the lasers stabilised by them; and backside power delivery design software. Finished chips built with backside power are untouched, and only two licence exceptions survive.</p>
+<p class="field">What it means</p><p>This is a tooling-and-know-how rule, aimed at the steps before a chip exists, and “worldwide” is the word to notice: there is no country list to negotiate your way off. The thresholds are tight enough to catch dilution-refrigerator supply chains and the software that designs cryogenic logic. The rationale is quantum code-breaking.</p>
+<p class="field">Watch next</p><p>Publication is scheduled for Tuesday, which is when it bites - but the filed text still carries date placeholders, so that date and the 13 February comment deadline move if the Federal Register slips.</p>
+</div>
+<div class="item">
+<h2>Taipei takes the selloff on the chin; Broadcom sends Wall Street the other way</h2>
+<p class="field">What happened</p><p>The TAIEX fell 2,065.73 points on Friday to close at 36,814.39, down 5.31% and through the 37,000 line - on <a href="https://focustaiwan.tw/business/202612110012">CNA's count</a> its sixth-largest single-day point loss, though that ranking is the agency's own and carries no attribution. TSMC lost 4.74% to NT$2,010, MediaTek 8.17% and Delta Electronics 8.61%; the electronics subindex fell 5.74%. Hours later the American chip trade went the other way: Broadcom closed up 8.72% at <a href="https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/">$350.80</a> and Nvidia up 1.56% at $127.53, on 4pm quotes.</p>
+<p class="field">What it means</p><p>Taipei was pricing Thursday&#x27;s New York session, not Friday&#x27;s - the island&#x27;s market closes before Wall Street opens, so a one-day Asian crash can be a stale echo rather than new information. The split matters for next week: Broadcom&#x27;s AI guidance is holding the American chip complex up, and that is one company&#x27;s order book.</p>
+<p class="field">Watch next</p><p>Micron reports on 17 December - the first DRAM primary in weeks that is not second-hand.</p>
+</div>
+<div class="item">
+<h2>Volkswagen will design its own chips, in Dresden</h2>
+<p class="field">What happened</p><p>Volkswagen said on Friday it will develop custom semiconductors with technology partners for its next vehicle generation, designing processors around its own vehicle architecture rather than adapting parts off the shelf. Work centres on Dresden, where it is converting the Glaserne Manufaktur - the glass-walled plant opened in 2001 to build the long-discontinued Phaeton - into a research hub. The chips will run driver assistance, entertainment and connectivity, and are <a href="https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869310">due in cars in the first half of the 2030s</a>. No partners, node or budget were disclosed, and this reaches us through one carrier.</p>
+<p class="field">What it means</p><p>Tesla, Nio and Xpeng did this first, and the reason is always the same: a car&#x27;s software stack is now the product, and a generic automotive chip forces the product to fit the part. The Dresden choice is the tell - a dead luxury plant spent on design capability, not fabrication.</p>
+<p class="field">Watch next</p><p>The partner names, which are the whole question of how real this is.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Wall Street steadies, oil does not</h2>
+<p class="field">What happened</p><p>Friday halted Thursday's rout, unevenly. The <a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html">Nasdaq composite</a> rose 253.62 points, or 1.1%, to 23,587.96; the S&amp;P 500 rose 19.60 points to 7,066.17; the Dow fell 154.71 points to 48,993.88. The week was still ugly - the S&amp;P lost 3.2%, the Dow 3.5%. Brent crude settled at $84.77, down 6.00% and its lowest close since August, after the IEA said demand may be falling; United Airlines rose 10.8% on it. The 10-year Treasury closed at 4.88% on <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve">Treasury's own curve</a>, from 4.93% Thursday.</p>
+<p class="field">What it means</p><p>A 1.1% Nasdaq day inside a 2.5% Nasdaq week is a pause, not a turn, and the thing that actually moved was oil: a 6% drop driven by demand rather than supply is a growth signal dressed as an energy story. A yield falling two days after a rate rise says the bond market reads it the same way.</p>
+<p class="field">Watch next</p><p>The next rate decision is 26-27 January. Before that, Micron on the 17th.</p>
+</div>
+<div class="item">
+<h2>The New York Fed starts buying bills again, two days after a rate rise</h2>
+<p class="field">What happened</p><p>The New York Fed said on Friday it will resume reserve management purchases, buying about <a href="https://finance.yahoo.com/economy/policy/articles/ny-fed-restart-management-purchases-204903486.html">$10bn of short-term Treasuries between 14 December and 14 January</a>, its first such buying since August. These operations add reserves to the banking system and are not a policy signal. The timing earns the paragraph: it lands two days after the 8-9 December meeting raised the target range to 4%-4.25% on a 12-0 vote. One caveat - a single wire, and the Fed's own statements index stops at 2 December, so we could not reach the primary.</p>
+<p class="field">What it means</p><p>Buying bills while raising rates looks contradictory and is not. Year-end balance-sheet dressing and the spring tax date both drain reserves, and the Fed has been explicit since 2019 that it would rather top them up mechanically than let repo rates spike into an emergency.</p>
+<p class="field">Watch next</p><p>14 December, when the first operation runs - and whether the statement we could not find appears.</p>
+</div>
+<div class="item">
+<h2>Adobe&#x27;s record year, and a 3% guide</h2>
+<p class="field">What happened</p><p>Released 9 December, and included because the figures only became readable to us now: Adobe closed FY26 with <a href="https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf">revenue of $26.64bn</a>, up 12%, and fourth-quarter revenue of $6.87bn, up 11%, on operating cash flow of $2.80bn. Revenue from AI-first products more than tripled year on year, to over $450m. Annual recurring revenue left the year at $28.10bn, up 9.5%. The sore point is the guide: FY27 revenue of $27.90bn to $28.10bn, and ending recurring-revenue growth of “about 3%”.</p>
+<p class="field">What it means</p><p>Growth going from 9.5% to roughly 3% in one guide is the whole story, and the $450m AI line is the reason it is not worse. Adobe is the clearest public test of whether a software incumbent can charge for AI features faster than AI tools erode the seats it already sells.</p>
+<p class="field">Watch next</p><p>First-quarter results in March, and whether the AI line keeps tripling.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Runlayer raises $90m to police other people&#x27;s AI agents</h2>
+<p class="field">What happened</p><p>The New York company closed a <a href="https://www.finsmes.com/2026/12/runlayer-raises-90m-in-series-b-funding.html">$90m round led by ICONIQ</a>, taking total funding to $132m. Runlayer sells a runtime security and observability layer for enterprise AI agents: visibility across agents, tools and sessions including shadow deployments, connections to models through more than 18,000 connectors, and monitoring of agent drift, cost and return. Headline, Khosla Ventures and Felicis took part, alongside Satya Nadella, Mustafa Suleyman and Jeff Weiner personally. No valuation was disclosed. One fetched outlet; the newswire original would not load for us.</p>
+<p class="field">What it means</p><p>The angel list is the signal, not the round size. When the people who sell the agents put their own money into the layer that watches the agents, they are saying the deployment blocker is not capability but the absence of an audit trail. That is a procurement problem, and a steadier business.</p>
+<p class="field">Watch next</p><p>Whether a valuation surfaces, and which of those 18,000 connectors enterprises switch on.</p>
+</div>
+<div class="item">
+<h2>$24.5m, two instruments, and one conflict to disclose</h2>
+<p class="field">What happened</p><p>Palo Alto's Prime Minute has raised <a href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/">$24.5m to date</a> for GPS-guided firefighting canisters, and the structure matters more than the headline: $15m in a pre-seed led by Eclipse, plus $9.5m through a SAFE - a convertible instrument, not a priced round. Eclipse was founded by Lior Susan, who is also Prime Minute's executive chairman. The product is a steel and aluminium canister of water, foam or retardant, dropped from a helicopter or cargo plane, steering itself by GPS and releasing 110 gallons. The plan is 30 units on a C-130, leased aircraft and no hardware sales.</p>
+<p class="field">What it means</p><p>Anyone writing “$24.5m round” is wrong twice: the figure is cumulative, and nearly half of it is not equity. That decides what the company is worth to its backers and what the next round must clear. Selling availability rather than airframes puts the capital risk on the leasing market.</p>
+<p class="field">Watch next</p><p>The first contracted deployment, and whose fire budget pays for it.</p>
+</div>
+<div class="item">
+<h2>Tacit Labs takes $48m to chase a zero-person biotech</h2>
+<p class="field">What happened</p><p>Reported on 10 December by a single outlet: a roughly year-old company raised a <a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/">$48m Series A co-led by Andreessen Horowitz and Sequoia</a>. It does not build models for scientists. It works with the frontier labs to improve those models' life-sciences capability, aiming eventually at an AI-run drug developer running many programmes at once, and published a benchmark called LifeSciBench in June. Zetta, Basecase, Otherwise and Entrepreneurs First also invested; no valuation was disclosed. Fortune does not state the instrument, so read “Series A” literally.</p>
+<p class="field">What it means</p><p>Selling capability improvements to the labs rather than applications to pharma is an unusual position, and a precarious one: the customer is also the eventual competitor. The honest reading is a bet on benchmarks - whoever defines how life-sciences capability gets measured shapes what the frontier optimises next.</p>
+<p class="field">Watch next</p><p>Whether LifeSciBench scores get published alongside the next frontier model.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Shutdown averted, 82-14 - and not yet signed</h2>
+<p class="field">What happened</p><p>The Senate passed the House's stopgap on Friday night, hours before the deadline, <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml">82-14 on roll call 305</a>, after cloture at 85-14. The vehicle is H.R. 1520, a bill originally about organ-transplant discrimination, retitled as a continuing appropriations act. Most agencies run at current levels to 19 March 2027; Veterans Affairs, military construction and the legislative branch get full-year money. The House cleared it 344-74 on 9 December. Senator Duckworth tried to force a vote restricting funding for operations against Iran; Senator Barrasso <a href="https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/">objected</a>.</p>
+<p class="field">What it means</p><p>Thune gave up trying to ride the defence authorisation, the farm bill and surveillance reauthorisation on the funding vehicle, and the price of a clean bill was a short one. March hands the next deadline to a different Senate majority, which is why Republicans said out loud that they wanted longer.</p>
+<p class="field">Watch next</p><p>The signature - as of Saturday morning we can find no primary record of it.</p>
+</div>
+<div class="item">
+<h2>The farm bill passes the House, 376-43</h2>
+<p class="field">What happened</p><p>The Farm, Food, and National Security Act of 2026 passed the House on Friday at 10:53am on <a href="https://clerk.house.gov/evs/2026/roll355.xml">roll call 355</a>, 376 to 43 with 12 not voting - a five-year reauthorisation taken up alone once it was dropped from the funding package. It delays the food-stamp cost-shift enacted earlier this year, with state contributions now starting in FY2030 where error rates exceed 6%; raises the rural broadband standard to at least 100/20 megabits; lifts the organic conservation payment limit to $240,000; and permanently authorises year-round E15 fuel. The official bill-status file still shows only the rule as the latest action - a lag, not a doubt about the vote.</p>
+<p class="field">What it means</p><p>Pushing the state share of food-stamp costs out to FY2030 is the provision that bought 376 votes, and it is a bill-for-later rather than a repeal. The broadband and fuel provisions outlast this Congress, because they change standing standards instead of funding levels.</p>
+<p class="field">Watch next</p><p>Boozman and Klobuchar say they expect Senate passage “in the coming days”.</p>
+</div>
+<div class="item">
+<h2>600,000 Venezuelans lose status on Tuesday unless the Supreme Court steps in</h2>
+<p class="field">What happened</p><p>The Ninth Circuit ruled on 8 December that the Department of Homeland Security unlawfully ended Temporary Protected Status for roughly 600,000 Venezuelans. On 10 December the administration <a href="https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/">asked the Supreme Court</a> to overturn or pause that ruling. SCOTUSblog, our only working route to the orders list, shows no action on the application and nothing posted on 11 or 12 December; the justices held a conference on Friday and reported no results from it.</p>
+<p class="field">What it means</p><p>The deadline does the work here. An application filed five days before status lapses asks the Court to act on the administrative calendar rather than the judicial one, and a silent docket going into a weekend is the likeliest outcome either way - which in practice decides it.</p>
+<p class="field">Watch next</p><p>Tuesday 15 December, when protections lapse absent an order.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Trump announces holiday ceasefires; Kyiv says the dates are still under discussion</h2>
+<p class="field">What happened</p><p>After Friday calls with both leaders, Trump announced ceasefires in Ukraine covering 31 December to 2 January and 6 to 8 January, with 24 to 26 December requested by Washington and still unsettled. Zelenskyy's office says “The U.S. President proposed a ceasefire,” and lists <a href="https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789">all three windows as under discussion</a>. Kremlin aide Yuri Ushakov, via the state agency TASS, says Putin proposed them. The attached prisoner exchange - 3,404 people, tentatively 15-16 December - is Trump's figure; the Ukrainian readout gives no number, calling it “the largest exchange of this war”.</p>
+<p class="field">What it means</p><p>Nine days of quiet agreed by nobody in writing matters less than what the two sides are already arguing about: who thought of it. Both capitals want the credit and neither has signed anything, which is the whole character of this negotiation.</p>
+<p class="field">Watch next</p><p>15-16 December, when the exchange is meant to run - the first testable claim here.</p>
+</div>
+<div class="item">
+<h2>In Brussels, Kushner puts Europe in the lead and commits to nothing</h2>
+<p class="field">What happened</p><p>Jared Kushner said on Friday that two days of <a href="https://www.kyivpost.com/post/92742">talks in Brussels</a> had brought together military and political representatives of the United States, Ukraine, the E5, the EU and NATO to examine the future size, structure and capabilities of Ukraine's army. No final commitments were made and no troop ceiling was published. Security guarantees, he said, must be “credible, actionable and sustainable, with Europe in the lead”, with Europe bearing “a fair share of the responsibility and cost of securing its own continent.” It follows a coordination meeting chaired by Steve Witkoff on 9 December.</p>
+<p class="field">What it means</p><p>This is the table that matters. A holiday truce is nine days; the size of Ukraine&#x27;s postwar army is the actual settlement, and Washington has just said in public that it expects Europe to pay for and man the guarantee. Moscow spent October and November insisting Europeans had no seat at all.</p>
+<p class="field">Watch next</p><p>Whether any European capital puts a number on troops or money before the January windows.</p>
+</div>
+<div class="item">
+<h2>Beirut, day eleven: the cabinet cannot meet</h2>
+<p class="field">What happened</p><p>Prime Minister Nawaf Salam's cabinet session was postponed on Friday after roadblocks stopped ministers reaching the Grand Serail; the future of Solidere, which owns much of rebuilt downtown Beirut, was on the agenda. Hezbollah then changed tactics, holding rallies after midday prayers in the capital's majority-Christian northern suburbs - about 200 people, mostly women, in Roueissat - which passed without roadblocking attempts as the army deployed in force. By evening the blockades were back, including the main airport highway. The group's head of foreign relations <a href="https://www.naharnet.com/stories/en/324367-hezbollah-official-warns-no-one-will-stay-in-power-if-group-brings-full-force-to-the-streets">warned</a> that “What the country has witnessed so far is merely initial moves,” and that if its full force came out, “no authority will remain”.</p>
+<p class="field">What it means</p><p>Marching unarmed into Christian neighbourhoods is a more serious move than closing a motorway: it shows the group can appear anywhere in the capital without provoking a response. The army deploying in force and then standing down is the day&#x27;s most informative fact.</p>
+<p class="field">Watch next</p><p>Saturday&#x27;s planned rally on Hamra Street, in west Beirut.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI - Introducing GPT-6.3 Astra</a></li>
+<li><a href="https://deploymentsafety.openai.com/gpt-6-3-astra" target="_blank" rel="noopener">OpenAI - GPT-6.3 Astra system card</a></li>
+<li><a href="https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf" target="_blank" rel="noopener">ERCOT - Data Center State and Community Impact Report 2026 (PDF)</a></li>
+<li><a href="https://fortune.com/2026/12/11/stocks-ai-financing-data-centers-texas-dont-have-customers/" target="_blank" rel="noopener">Fortune - Two-thirds of Texas data centres have no customers</a></li>
+<li><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic - Updating the alignment and AI R&amp;D risk assessments</a></li>
+<li><a href="https://public-inspection.federalregister.gov/2026-25447.pdf" target="_blank" rel="noopener">BIS - Controls on Critical Quantum and Semiconductor Technologies (public inspection PDF)</a></li>
+<li><a href="https://focustaiwan.tw/business/202612110012" target="_blank" rel="noopener">Focus Taiwan (CNA) - TAIEX closes down 5.31%</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/11/why-broadcom-stock-is-jumping-again/" target="_blank" rel="noopener">The Motley Fool - Why Broadcom stock is jumping again</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869310" target="_blank" rel="noopener">Taipei Times - VW aims to design custom chips for future car models</a></li>
+<li><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html" target="_blank" rel="noopener">AP via Yahoo Finance - How major US stock indexes fared Friday</a></li>
+<li><a href="https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/11/wall-street-halts-global-sell-oil-ai" target="_blank" rel="noopener">AP via DTN - Wall Street halts global sell-off as oil slides</a></li>
+<li><a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve" target="_blank" rel="noopener">US Treasury - Daily Treasury yield curve</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/ny-fed-restart-management-purchases-204903486.html" target="_blank" rel="noopener">Reuters via Yahoo - NY Fed to restart reserve management purchases</a></li>
+<li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve - 2027 FOMC calendar</a></li>
+<li><a href="https://www.adobe.com/cc-shared/assets/investor-relations/pdfs/90216202/ay5t34tarergf.pdf" target="_blank" rel="noopener">Adobe - Adobe closes FY26 with record revenue (PDF)</a></li>
+<li><a href="https://www.finsmes.com/2026/12/runlayer-raises-90m-in-series-b-funding.html" target="_blank" rel="noopener">FinSMEs - Runlayer raises $90M in Series B funding</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/" target="_blank" rel="noopener">TechCrunch - Ex-special forces founders raise $24.5M</a></li>
+<li><a href="https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/" target="_blank" rel="noopener">Fortune - Tacit Labs lands $48 million Series A</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.xml" target="_blank" rel="noopener">US Senate - Roll call votes, 119th Congress, 2nd session</a></li>
+<li><a href="https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/" target="_blank" rel="noopener">AP via Federal News Network - Senate passes stopgap bill</a></li>
+<li><a href="https://clerk.house.gov/evs/2026/roll355.xml" target="_blank" rel="noopener">House Clerk - Roll call 355, H.R. 11270</a></li>
+<li><a href="https://www.agriculture.senate.gov/imo/media/doc/new_section_farm_bill.pdf" target="_blank" rel="noopener">Senate Agriculture Committee - Farm bill section-by-section (PDF)</a></li>
+<li><a href="https://www.scotusblog.com/2026/12/trump-administration-asks-justices-to-overturn-or-pause-lower-court-ruling-allowing-protections-/" target="_blank" rel="noopener">SCOTUSblog - Administration asks justices on Venezuelan TPS</a></li>
+<li><a href="https://www.president.gov.ua/en/news/prezidenti-ukrayini-ta-ssha-obgovorili-obmin-polonenimi-i-pr-107789" target="_blank" rel="noopener">President of Ukraine - Readout of the calls on the exchange and ceasefire</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire" target="_blank" rel="noopener">Al Jazeera - Putin and Zelenskyy support proposal for holiday ceasefire</a></li>
+<li><a href="https://www.kyivpost.com/post/92742" target="_blank" rel="noopener">Kyiv Post - Ukraine&#x27;s future army discussed in Brussels</a></li>
+<li><a href="https://www.naharnet.com/stories/en/324367-hezbollah-official-warns-no-one-will-stay-in-power-if-group-brings-full-force-to-the-streets" target="_blank" rel="noopener">Naharnet - Hezbollah official warns on bringing full force to the streets</a></li>
+<li><a href="https://www.thenationalnews.com/news/mena/2026/12/11/downtown-beirut-empties-out-as-hezbollah-unrest-locks-down-capital/" target="_blank" rel="noopener">The National - Downtown Beirut empties out as unrest locks down the capital</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-12-daily.pdf">PDF</a></span>
+</div></div></body></html>
