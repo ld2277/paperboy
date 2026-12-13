@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Weekly report - week of Sunday, December 13, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Weekly report - week of Sunday, December 13, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The week the money turned: a rate rise, a $3bn dilutive raise priced above market, an 8GW campus halted for want of financing, and a 40% cut to the neocloud capex forecast - against Broadcom booking $22.3bn of AI silicon in a single quarter.</p>
+<ul class="jump"><li><a href="#top-story">Top story</a></li><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#new-technologies">New Technologies</a></li><li><a href="#climate-change">Climate Change</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#vc---pe">VC &amp; PE</a></li><li><a href="#us">US</a></li><li><a href="#eu">EU</a></li><li><a href="#france">France</a></li><li><a href="#world-politics">World Politics</a></li><li><a href="#profile">Profile</a></li><li><a href="#calendar">Calendar</a></li></ul>
+<div class="section" id="top-story">
+<hr class="rule-hair"><p class="topic">Top story of the week</p>
+<div class="item"><h2>The AI buildout met the cost of capital, and the cost of capital won the week</h2></div>
+<div class="longform">
+<p class="drop">For eighteen months the AI infrastructure trade has run on an assumption so widely held it stopped being stated: that capital would show up. Chips were scarce, power was scarce, builders were scarce, but money was not. This week that assumption broke in four places at once, specifically enough to price. A company raised equity above its own market price because debt was unavailable. A 2,250-acre campus stopped mid-build. A forecast for neocloud capital spending was cut by roughly 40%. And the Federal Reserve raised rates into the middle of it, apparently content with what that did to equities.</p>
+<p>Start with the raise, because its terms say the most. CoreWeave priced <a href='https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/exhibit991-pricingpressrel.htm' target='_blank' rel='noopener'>a $3bn equity offering on 7 December</a>: seven million Class A shares at $60.00, pre-funded warrants over a further 43 million shares at the same price, and detachable warrants over 50 million shares exercisable at $95.00 for five years. By the company's own characterisation, the $60.00 strike was a premium of about 25% to its 4 December close and the $95.00 warrant strike a premium of 98%. J.P. Morgan led, with fourteen other banks on the cover. Read that plainly: a company selling stock above market with up to 100 million shares of potential dilution attached is not optimising its capital stack. It is taking the financing that exists.</p>
+<p>Then the construction stop. Nscale announced on 9 December that it was pausing work at the Monarch Compute Campus in Mason County, West Virginia, while it finalises financing, hoping to resume by spring, with a close now targeted for the first quarter of 2027. Monarch was planned at 8GW, with a 2GW first phase once aimed at the first half of 2028, and is tied to an August agreement with Anthropic reported at $45bn over six years. Bloomberg puts Nscale&#x27;s requirement at at least $30bn and reports months of bridge-loan talks with Nvidia. The company also abandoned a $1.65bn acquisition of Anyscale and postponed its IPO. Locally the numbers are smaller and more concrete: hundreds of construction jobs, and a school district expecting $90m a year. Governor Patrick Morrisey said he was very disappointed and would patiently watch.</p>
+<p>The analysts arrived in the same seven days, independently. Fitch published on Wednesday, writing that it sees GFC-like correlation and contagion risk as limited for now but rising. Apollo&#x27;s Torsten Slok flagged widening data-centre asset-backed spreads on Friday; TD&#x27;s Hans Mikkelsen argued the same day that a funding bust arrives in the second half of 2027, as margin pressure ends the party. And Bloomberg Intelligence, on Monday, cut its 2027 to 2030 neocloud capex forecast from $1.27 trillion to about $755bn - the week&#x27;s largest single revision, reaching us through one relay of a Bloomberg note, so treat it as unconfirmed. The hyperscalers that issued bonds in early November have been largely silent since.</p>
+<p class="pull">The bottom line is that pricier financing through wider credit spreads may soon force a slowdown in AI capex.</p>
+<p>Into the middle of that, on Wednesday 9 December, the Federal Open Market Committee <a href='https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm' target='_blank' rel='noopener'>raised the target range a quarter point to 4 to 4.25%</a>, twelve votes to none. Bank of America's Aditya Bhave read the resulting selloff as working as intended: the equity market has been the biggest driver of growth in household wealth in recent years, so the wobble in the equity market is a feature, not a bug. That is a central bank treating asset prices as the transmission mechanism, in the week the most asset-price-dependent capital structure in the economy stopped clearing.</p>
+<p>And yet. On the same Wednesday Broadcom reported quarterly revenue of $35.4bn, up 97%, with $22.3bn of AI semiconductor revenue, up 245%, guided $26bn of AI silicon for the current quarter alone, and - on the earnings call, in prepared remarks - raised full-year fiscal 2027 AI guidance to $125bn from $115bn. Hut 8 raised $1.49bn of debt against a Meta data centre in Louisiana. Giga Energy raised $465m for powered land. Demand is not softening; it is accelerating, and Broadcom&#x27;s visibility comes from multi-year contracts with named buyers rather than a market view. The distinction credit markets are drawing is tenant quality, not sector: debt against a Meta lease still clears, debt against a speculative campus does not.</p>
+<p>Over all of it sits Nvidia, which spent the week documenting its own governance: an 8-K dated 7 December <a href='https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm' target='_blank' rel='noopener'>cutting Jensen Huang's base salary to $1</a> and recording roughly $189m of forfeited equity, and a 10-Q two days later disclosing a December 2025 grand jury subpoena and conceding that export-control fines are reasonably possible and could be material. Nvidia is the lender of last resort in half the deals above. Its legal exposure is now a financing variable.</p>
+<p>None of this is a bust. Nobody missed a payment, no project was cancelled outright, and the operating numbers improved. What changed is the order of scarcity. The binding constraint on AI infrastructure has moved from silicon, to sites, to the rate at which a non-investment-grade borrower can fund a four-year build. That reordering sorts the field fast, because the neocloud model only works with cheap leverage: Monarch&#x27;s economics assume debt that no longer exists at the assumed price. Expect more pauses dressed as spring resumptions, more equity raised at terms nobody wanted, and consolidation into balance sheets that never needed the credit market.</p>
+<p>The two disclosures that could settle it arrive within four days. Oracle reports on Monday 14 December and is the most leveraged large operator in the trade; its capex line and any debt commentary test whether the financing question has reached an operating company&#x27;s numbers. Micron reports on Wednesday 17 December against guidance of $61.5bn of revenue and a gross margin near 86%, and will settle whether memory scarcity is still being priced. If Broadcom&#x27;s read generalises and Oracle funds comfortably, this was a repricing. If not, the 40% capex cut was early rather than wrong.</p>
+</div></div>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2><span class="num">1</span>OpenAI ships GPT-6.3 Astra, and Altman volunteers that it is not self-improving</h2>
+<p class="field">What happened</p><p>OpenAI launched <a href='https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/' target='_blank' rel='noopener'>GPT-6.3 Astra</a> on Thursday 11 December at 2pm ET, rolling it out the same day across ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise tiers, and in the API as gpt-6.3-astra. Paying tiers get three times the included Astra usage they had on GPT-6.2. API pricing is unchanged at $8 per million input tokens, $0.40 cached, $40 output, with both standard and fast modes running 25% faster at the same price. Sam Altman said he would not think of this model as a recursive self-improvement model in any way, called safety a commercial differentiator, and said OpenAI had revamped most of its processes.</p>
+<p class="field">Context</p><p>GPT-6.2 landed badly. Altman conceded that clearly, there was stuff people didn&#x27;t like about 6.2, that it had really spiky brilliance but users wanted it easier to work with. Thibault Sottiaux, who runs ChatGPT and Codex, framed Astra as a retreat from hyper-specialised models toward one model that can do lots of different things.</p>
+<p class="field">Who's affected</p><p>Every ChatGPT subscriber and every developer on the API, who get a price cut in effect rather than in list terms. Anthropic and Google, whose frontier releases now get measured against a cheaper, faster incumbent.</p>
+<p class="field">What it means</p><p>The unprompted disclaimer is the tell. Nobody asked whether Astra trains itself; Altman raised it anyway, which is what a company does when it expects the question from a regulator rather than a user. The consolidation message matters commercially too: one model served efficiently is a margin story, not a capability story.</p>
+<p class="field">Watch next</p><p>OpenAI published its benchmark comparison as an image with no scores in the body text, so any Astra benchmark number circulating this week is sourced to something else. On the same day Altman said the OpenAI hardware device will not be revealed in 2026 as planned, citing leak risk.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Nvidia put $10bn into Anthropic days before reinstating Huang, and Anthropic has not moved an inch on China</h2>
+<p class="field">What happened</p><p><a href='https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/' target='_blank' rel='noopener'>Fortune reported on Saturday</a> that Nvidia bought $10bn of Anthropic shares days before Nvidia's board reinstated Jensen Huang in November, as part of a $26bn private placement alongside Anthropic's record IPO. That is separate from the up-to-$10bn Nvidia committed a year earlier, under which Anthropic agreed to buy $30bn of computing capacity from Microsoft's Azure, which runs on Nvidia chips. By August, Nvidia had invested or committed nearly $50bn in frontier AI companies.</p>
+<p class="field">Context</p><p>Daniela Amodei said Anthropic&#x27;s view that China should be denied access to American chips has not changed, verbatim: I don&#x27;t think our views on that have changed. Asked whether Huang should have returned, she said it was not my business. Dario Amodei said in January that loosening H200 limits was a bit like selling nuclear weapons to North Korea, and in February that Anthropic chose to forgo several hundred million dollars of revenue by cutting Claude access to companies tied to the Chinese Communist Party.</p>
+<p class="field">Who's affected</p><p>Anthropic is now simultaneously Nvidia&#x27;s investee, Azure&#x27;s $30bn customer and, per Broadcom&#x27;s earnings call, Broadcom&#x27;s largest compute customer in 2027. That is the most concentrated single node in the AI capital graph.</p>
+<p class="field">What it means</p><p>Money and policy are pointing opposite ways through the same pipe. Huang argues export restrictions strengthen Chinese rivals; Anthropic argues the reverse, and takes his money. Neither party appears to think the disagreement is worth resolving, which tells you how little either expects policy to follow commercial logic.</p>
+<p class="field">Watch next</p><p>Whether Anthropic&#x27;s first full quarter as a public company discloses the Nvidia stake&#x27;s terms, and whether the Broadcom relationship dilutes the Nvidia one.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>The case against the capex wave stopped being a vibe and started being citations</h2>
+<p class="field">What happened</p><p>Four quantified sceptical findings landed inside six days. BCG published a study finding AI makes workers more exhausted rather than more productive, which Fortune labelled <a href='https://fortune.com/article/what-is-ai-brain-fry-more-exhausted-less-productive-bcg-study/' target='_blank' rel='noopener'>AI brain fry</a>. McKinsey put <a href='https://fortune.com/2026/12/10/mckinsey-ai-deflation-12-trillion-value-at-stake-consumers-middle-managers/' target='_blank' rel='noopener'>$12 trillion of value at stake</a> from AI-driven deflation, with consumers and middle managers on the receiving end. An Implan report costed a jobless Gen Z to the American economy as AI absorbs entry-level work. An EY survey found AI agents approving decisions with near misses and inadequate controls.</p>
+<p class="field">Context</p><p>The same week, Broadcom raised its FY27 AI revenue guidance by $10bn and OpenAI shipped a new flagship. Andrew Ng said AI chatbots are terrible for learning; Jamie Dimon tied a JPMorgan outage to a rush on AI; Microsoft&#x27;s Brad Smith gave three separate interviews on AI accident risk to critical infrastructure.</p>
+<p class="field">Who's affected</p><p>Enterprise buyers writing 2027 budgets, and the credit investors in this week&#x27;s top story, who are being asked to fund capacity against deployment evidence that is getting worse rather than better.</p>
+<p class="field">What it means</p><p>Note the asymmetry. The capex numbers are audited and specific; the productivity numbers are surveys and consultancy models. That is not a reason to dismiss them, but it is a reason the market keeps discounting them. The gap between accelerating spend and hardening doubt is the year&#x27;s defining tension, and it widened this week.</p>
+<p class="field">Watch next</p><p>The underlying BCG, McKinsey, EY and Implan documents, none of which we have read directly. Much of this reporting is one outlet covering named speakers at one conference.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>DeepMind alumni turn antibody design into a pharma contract</h2>
+<p class="field">What happened</p><p><a href='https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/' target='_blank' rel='noopener'>Latent Labs unveiled Latent-X3</a> on 10 December, a model for more selective antibody design, and signed a partnership with AbbVie on the same day. The company was founded by DeepMind veterans.</p>
+<p class="field">Context</p><p>Antibody design is where the protein-structure wave is closest to revenue, because the output is a molecule a pharmaceutical company can take into the clinic rather than a capability a company has to find a use for.</p>
+<p class="field">Who's affected</p><p>AbbVie&#x27;s discovery pipeline; the cohort of AI-for-biology startups that have models and no pharma counterparty.</p>
+<p class="field">What it means</p><p>A signed partnership with a top-ten pharma is worth more as validation than another benchmark. It is also the shape of the business that works in this field: sell the model&#x27;s output to someone with trials and a sales force, rather than trying to become them.</p>
+<p class="field">Watch next</p><p>Deal terms, which were not disclosed, and whether any molecule designed this way reaches an IND filing.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>Hut 8 borrows $1.49bn against a Meta data centre while everyone else cannot borrow at all</h2>
+<p class="field">What happened</p><p><a href='https://fortune.com/2026/12/10/meta-ai-data-center-developer-louisiana-debt/' target='_blank' rel='noopener'>Hut 8 raised $1.49bn in debt</a> on 10 December for a Meta data centre in Louisiana.</p>
+<p class="field">Context</p><p>This is the exception that proves the rule in our top story. AI debt issuance thinned sharply through the week and the hyperscalers that tapped the market in early November have been largely silent since.</p>
+<p class="field">Who's affected</p><p>Meta&#x27;s Louisiana buildout and its construction supply chain; Hut 8&#x27;s balance sheet, now carrying project debt against a single tenant.</p>
+<p class="field">What it means</p><p>The distinction credit markets are drawing is tenant quality, not sector. Debt secured against a Meta lease still clears; debt secured against a speculative neocloud campus does not. Nscale&#x27;s Monarch pause and this financing are the same market making two different decisions about the same asset class.</p>
+<p class="field">Watch next</p><p>Whether the next such financing carries a hyperscaler name. If it does not, the window has not reopened.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2><span class="num">1</span>The BIS quantum rule is finally readable, requires a licence to everywhere, and still has not published</h2>
+<p class="field">What happened</p><p>BIS filed <a href='https://public-inspection.federalregister.gov/2026-25447.pdf' target='_blank' rel='noopener'>Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies</a> for public inspection on Friday 11 December at 2pm, scheduled to publish Tuesday 15 December. It is document 2026-25447, RIN 0694-AK17, comment docket BIS-2026-0265, and it is an interim final rule: effective on publication, comments taken afterwards. It creates a Regional Stability control at section 742.6(a)(15) requiring a licence for export, re-export or in-country transfer to any destination worldwide, reviewed case by case. Only two licence exceptions survive, GOV and STA, and STA only to Country Group A:5.</p>
+<p class="field">Context</p><p>The items caught are specific: closed-loop helium refrigeration delivering at least 1,500W of cooling at 4.5K; electronic design automation software for CMOS chips running at 4.5K or colder; EDA and process technology for backside power delivery; mirrors with optical loss under 30 parts per million; sub-10kHz linewidth lasers; ultra-flat substrate blanks. This is the harsher successor to the September 2024 quantum rule, which at least offered License Exception IEC to partners with equivalent controls. There is no such escape hatch here.</p>
+<p class="field">Who's affected</p><p>Cryogenic plant makers including Bluefors and Oxford Instruments. The EDA trio of Cadence, Synopsys and Siemens EDA, now needing worldwide licences on backside-power-delivery flows exactly as Intel, TSMC and Samsung ramp those nodes. Because the control is worldwide, allied fabs and toolmakers in Taiwan, Korea, Japan and the EU need licences too.</p>
+<p class="field">What it means</p><p>Two dates keep getting confused and we have confused one of them ourselves. The rule&#x27;s effective-date line reads, verbatim, that it is effective on the date of publication in the Federal Register. The 60-day clock is the comment deadline, around 13 February 2027, not a compliance date. The only delay in the rule is a 30-day savings clause letting shipments already en route to a port of export complete, which expires around 14 January 2027.</p>
+<p class="field">Watch next</p><p>Publication on Tuesday 15 December. Reuters called the notice posted Friday, which describes the public-inspection filing, not publication. Both are true sentences about different events.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Beijing has said nothing about the quantum rule, and that is the story</h2>
+<p class="field">What happened</p><p>Six days of searching in English and Chinese turn up no Chinese government response to the quantum and semiconductor rule. The obvious explanation is that the rule does not legally exist yet. What MOFCOM did say on 10 December was that China <a href='https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/share_amp.html' target='_blank' rel='noopener'>opposes US bills targeting the chip, AI and computing sectors</a>, meaning the NDAA package: the Match Act, AI Overwatch Act, Chip Security Act, BLADE Act and Remote Access Security Act. Not this rule.</p>
+<p class="field">Context</p><p>MOFCOM does respond to BIS semiconductor measures, and promptly. It issued a spokesperson Q&amp;A on 17 November specifically about BIS restrictions on remote access to advanced semiconductors, and on 1 December said it resolutely opposes the US commercial risk advisory on China. English-language MOFCOM shows nothing newer than 30 November.</p>
+<p class="field">Who's affected</p><p>Anyone pricing Chinese retaliation risk into a 2027 semiconductor forecast, who currently has nothing to price.</p>
+<p class="field">What it means</p><p>Silence from a ministry that reacts within days to comparable measures is a procedural fact, not a diplomatic signal. Beijing responds to published rules. Reading restraint into the gap would be reading a filing calendar as foreign policy.</p>
+<p class="field">Watch next</p><p>On or just after 15 December. If MOFCOM is still silent a week after publication, that becomes a genuine finding rather than a paperwork artefact.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Broadcom books $22.3bn of AI silicon in a quarter and raises next year to $125bn</h2>
+<p class="field">What happened</p><p>Broadcom reported fiscal Q4 on Wednesday 9 December, the same day as the Fed: <a href='https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026' target='_blank' rel='noopener'>revenue $35.4bn, up 97% year on year</a>, against $34.8bn guided; AI semiconductor revenue $22.3bn, up 245%; non-GAAP EPS $3.91; free cash flow $13.3bn on capex of just $945m. Q1 guidance is about $38.7bn with $26bn of AI semiconductor revenue in a single quarter. On the earnings call, in prepared remarks rather than the release, Hock Tan raised full-year FY2027 AI revenue guidance to $125bn from $115bn.</p>
+<p class="field">Context</p><p>FY26 revenue was $106.5bn, up 67%, with AI revenue of $58bn up 188%. The $22.3bn and $26bn figures appear only inside Tan&#x27;s quote in the release, not in the financial tables, so they are company figures rather than tabulated ones. Tan&#x27;s one printable line: the fundamentals of our AI business continue to be strong.</p>
+<p class="field">Who's affected</p><p>Anthropic, which Broadcom expects to be its largest compute customer in 2027. Alphabet, whose TPU and networking supply agreement runs to at least 2031. Nvidia, which is watching custom silicon take the top of the market.</p>
+<p class="field">What it means</p><p>A $10bn single-quarter upgrade to a forecast twelve months out is the strongest statement anyone made this week about AI demand, and it came from the company with the least incentive to hype: Broadcom sells to a handful of named buyers on multi-year contracts, so its guidance is closer to a backlog read than a market view. Set it against the credit squeeze in this week&#x27;s top story and you have the year&#x27;s central contradiction in one week.</p>
+<p class="field">Watch next</p><p>Micron on Wednesday 17 December and Oracle on Monday 14 December, the two tests of whether Broadcom&#x27;s read generalises.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Samsung is said to have raised Q4 DRAM contract prices about 20%, above the top of the forecast band</h2>
+<p class="field">What happened</p><p>ETNews reported on 8 December that Samsung raised Q4 2026 DRAM contract prices roughly 20% quarter on quarter for major customers, with a follow-up account putting the range at 15% to over 20% depending on product, HBM and server DRAM hit hardest, and the increases taking effect 7 December. <a href='https://borncity.com/news/samsung-dram-vertragspreise-steigen-im-vierten-quartal-um-rund-20-prozent/' target='_blank' rel='noopener'>Samsung has not confirmed the contract prices</a> and this remains effectively a single underlying source.</p>
+<p class="field">Context</p><p>The real finding is the comparison. TrendForce forecast Q4 at plus 10 to 15% for conventional DRAM, 15 to 20% for HBM and 15 to 20% for NAND. Samsung&#x27;s actual move is at or above the top of that band. Samsung&#x27;s 2026 quarterly increases run roughly plus 100%, plus 30%, plus 20%, plus 20%.</p>
+<p class="field">Who's affected</p><p>Every server OEM and hyperscaler buying memory into 2027, and every consumer-device maker competing for the same wafers. Team Group&#x27;s chief warns shortages could peak in the first half of 2027.</p>
+<p class="field">What it means</p><p>Memory is the one part of the AI supply chain where scarcity is showing up as price rather than as delay, which makes it the cleanest read on whether demand is real. Contract prices are negotiated quarterly between a handful of counterparties, so a 20% move is not sentiment.</p>
+<p class="field">Watch next</p><p>Micron on 17 December is the primary that settles this. No Samsung or SK Hynix filing, release or IR deck confirms Q4 or Q1 contract pricing.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>ASML warns that US export curbs will hit the whole ecosystem, and the EU has no good answer</h2>
+<p class="field">What happened</p><p>On 9 December <a href='https://theedgemalaysia.com/node/829102' target='_blank' rel='noopener'>ASML warned</a> that US curbs on chipmaking-equipment sales to China will damage the broader semiconductor ecosystem. The measures sit inside the annual defence bill; one, the MATCH Act, would restrict equipment sales to China and require a licence to service machines already installed there. ASML's CFO warned this could help China's domestic chip industry and raise the risk of intellectual-property theft. Shares fell as much as 4% in Amsterdam.</p>
+<p class="field">Context</p><p>China was ASML&#x27;s largest market last year and is expected to supply about a fifth of 2026 revenue; Bernstein puts a worst case at around 16% of current revenue at risk. If enacted, the US gets 150 days to impose controls, with one possible 90-day extension. Dutch officials argue existing controls suffice and that the proposal erodes trust among democratic allies.</p>
+<p class="field">Who's affected</p><p>ASML at Veldhoven and its Dutch and German supply chain; Chinese fabs running installed ASML tools that would need a US licence to service; every EU toolmaker with a Chinese installed base.</p>
+<p class="field">What it means</p><p>The servicing clause is the part that bites. Restricting new sales slows China down; refusing to service installed machines strands capital that is already in Chinese fabs, which is precisely the pressure that funds a domestic replacement programme. Brussels has no retaliation to offer: the anti-coercion instrument has never been used, which is exactly the gap the Commission spent this same week legislating to fill.</p>
+<p class="field">Watch next</p><p>euobserver reports the ASML restrictions stalled after a Republican revolt on the defence bill. Sources disagree on whether the measure passed. Do not assume it did.</p>
+</div>
+</div>
+<div class="section" id="new-technologies">
+<hr class="rule-hair"><p class="topic">New Technologies</p>
+<div class="item">
+<h2><span class="num">1</span>Rivian spent four years and nine figures designing Nvidia out of its own cars</h2>
+<p class="field">What happened</p><p>On Wednesday 9 December Rivian revealed <a href='https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/' target='_blank' rel='noopener'>RAP1</a>, an in-house AI accelerator that took four years and, in RJ Scaringe's words, many, many hundreds of millions of dollars. It will replace the Nvidia chips currently in Rivian vehicles and also go into the data centres where Rivian trains and runs its models. Rivian built a board carrying two RAP1 chips, hoping it opens adjacent markets such as robotics. No specifications and no foundry were disclosed.</p>
+<p class="field">Context</p><p>The same day, Uber unlocked a $250m tranche of a $1.25bn multi-year investment. Rivian targets unsupervised Level 4 in certain cities in 2028 and showed the D2, a robotaxi prototype built with Uber. Its Point to Point driver-assist is $49 a month or $2,500 one-time, against Tesla&#x27;s $99 a month.</p>
+<p class="field">Who's affected</p><p>Nvidia&#x27;s automotive business. Rivian&#x27;s own balance sheet: it lost $2.1bn in the first nine months of the year, plans 67,000 to 70,000 deliveries in 2026 against about 42,000 in 2025, and trades 85% below its $78 IPO price.</p>
+<p class="field">What it means</p><p>A sub-scale carmaker losing $2bn a year chose to spend nine figures over four years displacing a supplier. Scaringe&#x27;s framing was that you don&#x27;t develop silicon lightly, and the arithmetic only works if autonomy is the product and the chip is the margin. This is the hyperscaler custom-silicon trend arriving at the consumer end of the market in the same week Broadcom monetised it at the other.</p>
+<p class="field">Watch next</p><p>Who fabricates it, and whether the two-chip board finds a non-automotive buyer.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Diffie-Hellman gets a retirement date, and a lattice scare gets a second opinion</h2>
+<p class="field">What happened</p><p><a href='https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf' target='_blank' rel='noopener'>NIST Internal Report 8547</a>, final, approved by NIST's editorial review board on 21 October 2026, sets the transition schedule for public-key cryptography. RSA, ECDSA and EdDSA signatures are deprecated after 2030 and disallowed after 2035. So, in Table 4, are finite-field and elliptic-curve Diffie-Hellman key exchange. Note after, not in. Separately, the Cryptography Incident Review Group published its <a href='https://cirg.org/statements/1/' target='_blank' rel='noopener'>initial assessment of Anthropic's findings on lattice cryptography</a> on 30 November, judging the claimed quantum attack asymptotically significant but not practically threatening to ML-KEM and ML-DSA, and recommending the post-quantum transition continue.</p>
+<p class="field">Context</p><p>IR 8546, the companion second public draft, published 2 December with comments open to 4 March 2027; its criticality tables were removed and it is explicitly voluntary and non-regulatory. CIRG lists 21 members serving in a personal capacity, including Dan Boneh, Matthew Green and Nadia Heninger; the statement carries no individual signatories.</p>
+<p class="field">Who's affected</p><p>Every certificate authority, browser vendor, bank and government agency running an inventory. And the cryptographic primitives underneath essentially all of them.</p>
+<p class="field">What it means</p><p>The two documents together say the replacement plan is holding. A lattice result frightening enough to need a 21-person review group got one, and the group said keep going. Meanwhile the thing being replaced now has a date on it, which is what turns a migration from a research topic into a procurement line.</p>
+<p class="field">Watch next</p><p>Comments on IR 8546 close 4 March 2027. This week&#x27;s BIS rule controls exactly the cryogenic and photonic hardware a cryptographically relevant quantum computer would need, so the retirement schedule and the export rule are two halves of one policy.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>AI-assisted attacks took down unemployment portals in a reported 17 states</h2>
+<p class="field">What happened</p><p>In early December attackers hit unemployment systems in <a href='https://fortune.com/2026/12/12/ai-cyberattacks-unemployment-systems-17-states-artex/' target='_blank' rel='noopener'>at least 17 US states</a>, and seven states took their online portals offline, according to an analysis by Ahmed M. Hamza of CU Boulder published 12 December. Some attacks used Artex, an AI platform released publicly in July 2026 to simulate attacks for defensive testing; its developer pulled it from GitHub in October but copies circulate. Greynoise tracked more than 3 million attacks between 11 September and 10 December that may be attributable to AI.</p>
+<p class="field">Context</p><p>Comparable tools named in the piece include HexStrike AI, PentAGI and CyberStrikeAI. Its verbatim framing is that attacks now can take only hours instead of months.</p>
+<p class="field">Who's affected</p><p>Claimants in the affected states, who cannot file while a portal is down. State workforce agencies, which hold exactly the identity data a fraud operation wants.</p>
+<p class="field">What it means</p><p>The uncomfortable part is provenance: a tool built and published for defensive testing became attack infrastructure within five months, and removing it from GitHub did nothing. That is the dual-use problem in its least theoretical form.</p>
+<p class="field">Watch next</p><p>This is a single analysis piece, not agency confirmation. It names none of the 17 states, none of the seven that went offline, no fraud figure and no officials, and does not say which tools were used in these particular attacks. Treat the count and the Artex attribution as unconfirmed until a state agency or CISA says so.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>A SpaceX-inspired heat pump raises $320m to cool data centres with carbon dioxide</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/' target='_blank' rel='noopener'>Karman Industries raised a $320m Series B</a> on 11 December at a $1.6bn post-money valuation, co-led by Interlagos and Riot Ventures with Google, Microsoft and Jane Street participating. Its CO2-based heat processing unit claims to move 10MW of heat per unit, replacing five chillers, using 10% less power in 80% less space.</p>
+<p class="field">Context</p><p>Karman launched in September 2024 with a $4m pre-seed aimed at industrial heat, not data centres. Every performance claim here is company-sourced; the coverage carries no independent measurement and no customer quote.</p>
+<p class="field">Who's affected</p><p>Data-centre operators facing power and water constraints, and the incumbent chiller industry. Google and Microsoft are investors and prospective customers at once.</p>
+<p class="field">What it means</p><p>A 400-fold valuation step in 27 months on a pivot from industrial heat to data-centre cooling is a statement about where the capital is, not about the physics. Still, cooling is the constraint that actually binds: power contracts can be signed faster than heat can be moved.</p>
+<p class="field">Watch next</p><p>A named deployment at a named facility, which is what would turn these claims into evidence.</p>
+</div>
+</div>
+<div class="section" id="climate-change">
+<hr class="rule-hair"><p class="topic">Climate Change</p>
+<div class="item">
+<h2><span class="num">1</span>November 2026 was the first month ever recorded above 2C</h2>
+<p class="field">What happened</p><p>The Copernicus Climate Change Service reported on 9 December that <a href='https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels' target='_blank' rel='noopener'>November ran 2.05C above the 1850-1900 November average</a>, the first calendar month on record above 2C and the fourth consecutive month above 1.5C. Global surface air temperature was 14.53C, 1.16C above the 1991-2020 average, beating the November 2023 record by 0.30C. Daily temperatures reached or exceeded 2C on 15 days, including a record 12 consecutive days from 19 to 30 November, peaking at 2.30C on 28 November. The run continued into early December.</p>
+<p class="field">Context</p><p>Sea surface temperature outside the polar regions hit 20.92C, the highest November value on record, with the Nino 3.4 region 3.30C above average. Arctic sea ice was about 10% below average, joint third lowest in the 49-year record, with the Barents Sea at a record November low; Antarctic ice was about 7% below average. Boreal autumn was the warmest on record globally.</p>
+<p class="field">Who's affected</p><p>Barents and Kara Sea fisheries and shipping most immediately. More broadly, the credibility of the Paris framework three weeks after COP31 in Antalya closed with progress on implementation and stalling on key issues.</p>
+<p class="field">What it means</p><p>Carlo Buontempo of Copernicus was careful, and correctly so: a single month above 2C does not mean the Paris Agreement&#x27;s long-term threshold has been crossed. This is a strong El Nino riding a human-driven trend, not a step change in the trend. His other sentence is the one that matters, that the underlying warming trend will persist and these exceedances will become more frequent.</p>
+<p class="field">Watch next</p><p>2026 is the second warmest year so far on eleven months of data, with a greater than 70% probability of matching 2024 and virtually certain to exceed 1.5C, which would make it only the second calendar year to do so.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>The EU&#x27;s 2035 engine ban rollback fails in Council for a second time</h2>
+<p class="field">What happened</p><p>On Wednesday 9 December member states <a href='https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/' target='_blank' rel='noopener'>again failed to agree a common position</a> on relaxing the 2035 combustion-engine phase-out. The Irish presidency will try again on 16 December. Current law requires new vehicles' average CO2 to fall 100% from 2021 levels by 2035; the Commission's December 2025 proposal cuts that to 90%, a fleet level of 11g per km instead of zero, with the remaining tenth offsettable through green steel, e-fuels and biofuels.</p>
+<p class="field">Context</p><p>The Irish compromise keeps 90% but drops the extra compensation, and would count electric cars from the UK, Norway, Iceland, Liechtenstein and Switzerland, plus some components from Japan and South Korea, under Made in Europe rules. Germany and France agreed a joint position in October backing 90% without compensation; France opposes widening the beneficiary list beyond Europe; Italy and Poland want renewable-fuel-only vehicles to count. A Council position needs 15 of 27 states representing 65% of the population. Parliament&#x27;s ENVI committee voted 48 to 30 with 2 abstentions for a tougher 87.5% line.</p>
+<p class="field">Who's affected</p><p>Volkswagen, Stellantis and Renault, and the supplier base that priced in zero. European battery and charging investors. UK, Norwegian, Swiss, Japanese and Korean exporters, who gain or lose Made in Europe credit depending on where the line falls.</p>
+<p class="field">What it means</p><p>The substitution at issue is the same one the New Zealand court struck down this week: counting offsets instead of cutting at source. Brussels is being asked to accept it and Wellington has just refused it, in the same seven days.</p>
+<p class="field">Watch next</p><p>Parliament&#x27;s plenary vote on its negotiating position on 15 December, then Council&#x27;s next attempt on 16 December. euobserver expects failure and the file passing to Lithuania on 1 January; electrive expects Ireland to try again. That is a real disagreement about whether this lands in 2026 at all.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>New Zealand&#x27;s High Court declares the government&#x27;s emissions plan unlawful</h2>
+<p class="field">What happened</p><p>On 9 December the High Court ruled in <a href='https://www.courtsofnz.govt.nz/assets/cases/2026/MR-2026-NZHC-3838.pdf' target='_blank' rel='noopener'>Lawyers for Climate Action New Zealand Incorporated v The Minister of Climate Change</a>, [2026] NZHC 3838, Boldt J, declaring the second emissions reduction plan unlawful because its policies do not ensure the second emissions budget, covering 2026 to 2030, will be met. The reasoning is the transferable part: the ministry's central projection sat just below the budget, but a reasonable worst case would breach it, so the minister could not have held the high degree of confidence the statute requires. Mathematical certainty is not required; a high level of confidence is.</p>
+<p class="field">Context</p><p>This was not a clean sweep. The court held the ERP2 consultation adequate even though detailed modelling covered only about 5% of the plan. It held that the Act does not require the government to prefer emissions reductions over forestry removals. And it rejected the Paris Agreement argument, holding that the domestic Act, not the treaty, sets the enforceable obligation. Relief is a declaration only.</p>
+<p class="field">Who's affected</p><p>The New Zealand coalition government, which must reconsider and reissue ERP2. New Zealand forestry and the emissions trading scheme. And every climate litigant anywhere now looking for a confidence standard to cite.</p>
+<p class="field">What it means</p><p>The holding is that a plan is unlawful if its worst case breaches the budget, even where its central case does not. That shifts the burden from showing a plan will fail to showing it might, which is a materially easier case to bring. It lands on a government that had shifted emphasis from cutting emissions to planting trees.</p>
+<p class="field">Watch next</p><p>Whether the parties seek further orders, and whether the confidence standard is cited in European or UK litigation. The ruling came a day after official figures projected New Zealand will miss its 2050 net-zero target.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Cross-referenced: France commits 72.8bn euros to six reactors</h2>
+<p class="field">What happened</p><p>EDF's board took the final investment decision on 10 December for the first six EPR2 reactors, at <a href='https://www.edf.fr/sites/groupe/files/epresspack/15019/PR-EDF-EPR2-FID-12.2026.pdf' target='_blank' rel='noopener'>72.8bn euros in 2020 euros</a>, two days after Macron announced eight more. Full detail in the France section below.</p>
+<p class="field">Context</p><p>It is the largest single decarbonisation capital commitment announced anywhere this year, and it carries an EU climate-policy dependency: the Commission&#x27;s state-aid approval is still pending, with a formal decision expected in 2027.</p>
+<p class="field">Who's affected</p><p>French electricity consumers under a 40-year contract for difference, and Livret A savers whose deposits back the state loan.</p>
+<p class="field">What it means</p><p>Set against the engine-ban fight above, it is the week&#x27;s clearest illustration of where European decarbonisation money is actually going: into supply, not into demand-side rules.</p>
+<p class="field">Watch next</p><p>The Commission&#x27;s formal state-aid decision in 2027, and the 2027 Finance Act, which must authorise the state guarantee before the loan takes effect.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2><span class="num">1</span>Nvidia cuts Huang&#x27;s salary to $1, forfeits $189m of his equity, and names the SEC in its filing</h2>
+<p class="field">What happened</p><p>Two Nvidia documents landed this week and the smaller one is the more striking. An <a href='https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm' target='_blank' rel='noopener'>8-K dated 7 December</a> cuts Jensen Huang's annual base salary to $1, bars him from any cash incentive plan through fiscal 2028 and from new equity awards in the FY2028 annual process, and records that he forfeited roughly $189m in unvested equity. It states that he resigned on 11 November 2026 due to his violations of the company's code of conduct and conflict of interest policy. The <a href='https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/' target='_blank' rel='noopener'>late 10-Q, filed 9 December</a>, discloses a grand jury subpoena served in December 2025 by the US Attorney's Office for the Northern District of California seeking information on Megaspeed, and says, verbatim, that potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.</p>
+<p class="field">Context</p><p>The same 8-K awards CFO Colette Kress $15m in retention RSUs, a $250,000 interim-CEO cash stipend and $20m in further RSUs, and general counsel Tim Teter $15m in retention RSUs, all effective 8 December and vesting quarterly over two years. Nvidia is also reviewing deliveries of export-controlled products in Taiwan and says it will self-report any violations. Shareholder litigation is under way in the Northern District of California, the Superior Court for the County of Santa Clara, the Delaware Court of Chancery and the District of Delaware, with Kress named in a state class action over the June 2026 bond offering.</p>
+<p class="field">Who's affected</p><p>Huang, materially. Nvidia&#x27;s board, which reinstated him on 22 November and has now documented why he left. Every Nvidia shareholder, and the customers whose shipments sit inside an export-control review.</p>
+<p class="field">What it means</p><p>A $1 salary with no bonus for two fiscal years is not symbolic; combined with the forfeiture it is roughly $189m of actual consequence, and the 8-K says plainly that he resigned for code-of-conduct violations. That is a company documenting a sanction while keeping the executive. The export-control exposure is the open question, because the filing concedes materiality without quantifying it.</p>
+<p class="field">Watch next</p><p>We could not read the Commitments and Contingencies note itself: the main document is 1.67MB and our tools truncate at 120,000 characters, and the XBRL rendering elides the narrative. So note carefully what the filing does not say. It does not contain the phrase Department of Justice, and it does not contain attorneys general. The DOJ is present only through the US Attorney&#x27;s subpoena. Anyone writing that the 10-Q discloses a DOJ investigation or state attorney general inquiries is putting words in the document. The SEC is named, as government entities including the SEC.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>The Fed raised again and the market sold off, which appears to be the point</h2>
+<p class="field">What happened</p><p>The FOMC <a href='https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm' target='_blank' rel='noopener'>raised the target range a quarter point to 4 to 4.25%</a> on Wednesday 9 December, 12-0, no dissents, with the new range effective 10 December and interest on reserve balances at 4.15%. Equities slid into the decision and partly rebounded on Friday. Bank of America's Aditya Bhave expects two more hikes, in January and March. Citi's Andrew Hollenhorst has a base case of a final hike in January followed by quarter-point cuts in June, September and November 2027.</p>
+<p class="field">Context</p><p>Citi notes two-year yields are roughly level with five-year yields, a classic over-tightening signal. Its 2018 analogue is instructive: the Fed pivoted to cuts only after the S&amp;P 500 fell 20% from its high, which from here would need another 10% or so. Bhave puts nominal consumer spending at a 6.4% annual pace. Chair Kevin Warsh is described as not terribly focused on the equity market.</p>
+<p class="field">Who's affected</p><p>Anyone refinancing in 2027, and the AI credit complex in this week&#x27;s top story, for which the risk-free rate is the whole argument.</p>
+<p class="field">What it means</p><p>Bhave&#x27;s line is the honest framing: the equity market has been the biggest driver of growth in household wealth in recent years, so the wobble in the equity market is a feature, not a bug. A Fed that hikes into a selloff while nominal consumption runs above 6% is telling you it thinks the wealth effect is the transmission channel. Hollenhorst&#x27;s counter is that markets, though not yet Fed officials, are increasingly recognising that interest rates are unsustainably high.</p>
+<p class="field">Watch next</p><p>The 2027 calendar opens 26 to 27 January. Note that the 9 December statement records a 12-0 vote without naming individual members, unlike the customary roll, so no named votes should be attributed to it.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Verizon spends $8bn in one morning on fibre and spectrum</h2>
+<p class="field">What happened</p><p>On 7 December Verizon agreed to buy <a href='https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum' target='_blank' rel='noopener'>Fidium for about $6.5bn</a> from Searchlight and British Columbia Investment Management Corporation, at roughly 9.5 times estimated 2027 EBITDA on a synergy and tax adjusted basis. Simultaneously it agreed to buy 255 mid-band Lower C-Band licences in 98 markets from Array Digital Infrastructure for $1.5bn, about $0.92 per MHz per POP, covering nearly 32 million people.</p>
+<p class="field">Context</p><p>Fidium adds about 2 million fibre passings across 13 states, with Maine, New Hampshire, Vermont, Texas and California named, taking total footprint expansion to about 2.5 million passings and Verizon&#x27;s fibre availability to 39 states. Evercore and Debevoise advised Verizon; BofA Securities and Lazard advised Fidium, with Wachtell as counsel. Fidium is expected to close in early 2028.</p>
+<p class="field">Who's affected</p><p>Searchlight and BCI, realising a five-year fibre build. Fidium&#x27;s customers in 13 states. Verizon&#x27;s balance sheet, committing $8bn of cash in a tightening credit market.</p>
+<p class="field">What it means</p><p>Note the qualifier on the multiple: 9.5 times is synergy and tax adjusted, which is not the same as 9.5 times EBITDA, and a bare version of that number overstates the price discipline. The more interesting signal is that strategic buyers are still paying for converged fibre and spectrum while financial buyers cannot get leverage. That is how assets rotate from sponsors to incumbents.</p>
+<p class="field">Watch next</p><p>Regulatory review, and how Verizon funds it. The release discloses no financing.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Spotify cuts 5% of staff, with another 250 jobs in play for 2027</h2>
+<p class="field">What happened</p><p><a href='https://fortune.com/2026/12/10/spotify-is-laying-off-5-of-its-staff-and-another-250-jobs-could-go-in-2027-as-its-co-ceos-confront-the-industrys-biggest-shift-since-piracy/' target='_blank' rel='noopener'>Spotify is laying off 5% of its staff</a>, announced 10 December, with a further 250 roles potentially going in 2027, as its co-CEOs confront what the company frames as the music industry's biggest structural shift since piracy.</p>
+<p class="field">Context</p><p>That shift is generative audio: the cost of producing a track that will satisfy a passive listener has collapsed, which attacks the economics of a catalogue business from underneath rather than from a competitor.</p>
+<p class="field">Who's affected</p><p>Spotify staff, the labels whose royalty negotiations assume scarce supply, and working musicians competing with zero-marginal-cost catalogue.</p>
+<p class="field">What it means</p><p>This is the AI labour story arriving somewhere specific. Most of the week&#x27;s displacement coverage was surveys and projections; this is a headcount number at a named company that attributes the decision to AI-driven supply, not to AI-driven efficiency. That distinction matters: Spotify is not cutting because software made its staff productive, but because its product&#x27;s inputs got cheap.</p>
+<p class="field">Watch next</p><p>Whether the 2027 tranche is confirmed, and whether any label renegotiates on supply grounds.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>Oracle on Monday and Micron on Wednesday are the week ahead&#x27;s two verdicts</h2>
+<p class="field">What happened</p><p>Oracle reports fiscal Q2 2027 on Monday 14 December and Micron reports on Wednesday 17 December. Micron's bar is its own guidance from 30 September: <a href='https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/' target='_blank' rel='noopener'>revenue of $61.5bn plus or minus $1.5bn</a>, non-GAAP gross margin about 86.25%, non-GAAP diluted EPS of $38.15 plus or minus $1.00, up from a record $54.23bn and $33.42 in FQ4.</p>
+<p class="field">Context</p><p>Sanjay Mehrotra&#x27;s line going in was that Micron delivered record fiscal 2026 results and expects an even stronger fiscal 2027. Secondary coverage puts Oracle&#x27;s stock down 50 to 60% in 2026 with remaining performance obligations around $664bn, but both of those figures come only from aggregators and we have not stood either up.</p>
+<p class="field">Who's affected</p><p>Every AI capex forecast for 2027. Micron settles the memory pricing question; Oracle settles whether the AI-credit question has reached an operating company&#x27;s numbers.</p>
+<p class="field">What it means</p><p>These are the two disclosures that could reconcile the week&#x27;s contradiction. Broadcom says demand is accelerating; the credit market says funding is not. Micron&#x27;s gross margin tells you whether scarcity is still being priced, and Oracle&#x27;s capex line and debt commentary tell you whether a leveraged AI buildout can still be financed.</p>
+<p class="field">Watch next</p><p>A widely circulated line about a $35bn Micron buyback appears only on blocklisted aggregators and is not in Micron&#x27;s own release. Treat it as false until a board authorisation says otherwise.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2><span class="num">1</span>Giga Energy raises $465m to sell the one thing AI cannot synthesise: powered land</h2>
+<p class="field">What happened</p><p>On 9 December <a href='https://www.gigaenergy.com/news/giga-energy-raises-465m' target='_blank' rel='noopener'>Giga Energy announced $465m</a> in new financing, with the equity round led by CIV alongside Spark, Lowercarbon Capital, Westly Group, Magnetar, Prologis Ventures, Upper90, Uncorrelated Ventures and Battery Global Advisors. No round letter and no valuation were disclosed. The Houston company claims 14 utility-approved powered-land sites, more than 8GW of power and cooling infrastructure already delivered, turnkey AI data centres in as fast as nine months, and a ramp to 1.2GW by end-2027, 2.5GW by end-2028 and 7.4GW by end-2030.</p>
+<p class="field">Context</p><p>CIV co-founder Abhijoy Mitra called Giga one of the most capital efficient businesses in the data center category, which is a pointed thing to say in the week Nscale paused an 8GW campus for want of financing.</p>
+<p class="field">Who's affected</p><p>Hyperscalers and neoclouds queueing for interconnection, where the binding constraint is a utility approval rather than a GPU allocation.</p>
+<p class="field">What it means</p><p>The round is a bet that the scarce asset in AI infrastructure has moved from chips to sites with signed power. Every figure above is company-sourced and the growth curve is a plan rather than a track record, but the thesis is the right one: you can buy accelerators on a lead time and you cannot buy a substation.</p>
+<p class="field">Watch next</p><p>Whether any of the 14 sites converts to a named tenant with a signed lease.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Rogo hits $3.75bn eight months after its last round, selling AI to the banks</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/' target='_blank' rel='noopener'>Rogo raised a $400m Series E at $3.75bn</a> on 10 December, co-led by Bessemer and General Catalyst with Sapphire, Pershing Square and Hedosophia joining existing backers Sequoia, Khosla, Thrive, Kleiner Perkins and J.P. Morgan Growth Equity Partners. Rogo says it has passed $100m of annual recurring revenue, up nearly sixfold since January, across more than 500 firms including Rothschild, Jefferies, Lazard, Moelis and Nomura.</p>
+<p class="field">Context</p><p>Its prior round is described as a $160m Series C in April at a reported $2bn, so the company skipped a D. Backer Keith Rabois posted that 29 of the world&#x27;s top 30 banks are customers and that this is real ARR.</p>
+<p class="field">Who's affected</p><p>Junior investment bankers, whose first two years consist largely of the work Rogo automates. And the incumbent data terminals, which sell the inputs Rogo sits on top of.</p>
+<p class="field">What it means</p><p>Sixfold ARR growth in eleven months at an institution-by-institution sales cycle is the most convincing enterprise-AI revenue curve disclosed this week, and it is in the one industry with both the margin to pay and the headcount to displace. A near-doubling of valuation in eight months on that growth is, unusually for this cohort, arithmetically defensible.</p>
+<p class="field">Watch next</p><p>Whether the $100m ARR figure is ever audited, and whether banks renew at the same seat counts once pilots end.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Exa raises $500m for agent search at a reported $7bn, triple its spring valuation</h2>
+<p class="field">What happened</p><p>Exa, which builds search infrastructure for AI agents, <a href='https://finance.yahoo.com/news/exa-raises-500m-series-d-101755100.html' target='_blank' rel='noopener'>raised a $500m Series D</a> around 10 December, reportedly at a $7bn valuation led by Menlo with TCV, Tiger Global, Evantic and Sapphire. That would be roughly three times its valuation seven months earlier.</p>
+<p class="field">Context</p><p>Agents are the current bottleneck in the AI product stack: a model that can act needs retrieval that is machine-shaped rather than human-shaped, and conventional search APIs were built for people reading ten blue links.</p>
+<p class="field">Who's affected</p><p>Google and Bing&#x27;s API businesses, and every agent framework currently paying for scraped retrieval.</p>
+<p class="field">What it means</p><p>If the number holds, a tripling in seven months on infrastructure rather than application revenue says investors now believe agents are the deployment layer that works. That belief is doing a lot of load-bearing work across this week&#x27;s private rounds.</p>
+<p class="field">Watch next</p><p>This one is not stood up. The $7bn valuation and the investor list trace to a social post and aggregators, and the company release we tried to reach returned a 404. Treat the valuation as unconfirmed.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>A CO2 heat pump, a dense funding tail, and what the ledger looked like</h2>
+<p class="field">What happened</p><p>Beyond the headline rounds, the week's tail was unusually dense: Karman Industries at $320m and a $1.6bn post-money for data-centre cooling, Runlayer $90m Series B, Conduct $100m Series B, ZaiNar $190m Series A2, Slip Robotics $60m Series C, Priothera 83.6m euros Series B, Rematiq $23m Series A, Zoomlogi $28m, Ascertain $24m and Sunflower $4.2m, per <a href='https://www.finsmes.com/' target='_blank' rel='noopener'>finsmes</a>.</p>
+<p class="field">Context</p><p>For scale, the prior week&#x27;s roundup carried Baseten at $3bn and a $30bn valuation and Cognition at over $3bn and $78bn. No comparable roundup had published for 7 to 13 December as of Sunday, so this week&#x27;s top ten does not yet formally exist.</p>
+<p class="field">Who's affected</p><p>Later-stage investors, who are writing larger cheques into infrastructure while the public credit market for the same assets closes.</p>
+<p class="field">What it means</p><p>The composition is the signal. Money is flowing to picks and shovels, cooling, power, retrieval, robotics logistics, and away from the application layer, which is where the two shutdowns below sit. That is what a market does when it has stopped believing a thin wrapper is a business.</p>
+<p class="field">Watch next</p><p>The eight digest-only rounds we have carried unprinted for days remain unprinted. Friday&#x27;s rounds belong to Friday and should not be re-dated.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>Two AI app builders shut down inside a fortnight</h2>
+<p class="field">What happened</p><p><a href='https://fortune.com/2026/12/12/anything-rocket-ai-app-builders-shut-down/' target='_blank' rel='noopener'>Anything and Rocket.new both shut down</a> within two weeks. Anything, a vibe-coding app builder once valued at around $100m, is reported to have burned $19.5m. Rocket.new, based in India, is closing by the end of December after a funding round fell through.</p>
+<p class="field">Context</p><p>Both sold the same proposition: describe an app in plain language and get working software. That is also roughly what the frontier labs now give away inside a chat subscription.</p>
+<p class="field">Who's affected</p><p>Their customers, mid-build. And the rest of the vibe-coding cohort, whose fundraising just got harder.</p>
+<p class="field">What it means</p><p>This is the clearest instance this year of platform risk at the application layer. When your product is a thin interpretation layer over someone else&#x27;s model, the model vendor&#x27;s next release is your competitive event, and GPT-6.3 Astra shipped the same week. The valuation and burn figures trace to one outlet and should be read as approximate.</p>
+<p class="field">Watch next</p><p>Whether any larger vibe-coding company raises at a flat or down round, which is the next data point.</p>
+</div>
+</div>
+<div class="section" id="vc---pe">
+<hr class="rule-hair"><p class="topic">VC &amp; PE</p>
+<div class="item">
+<h2><span class="num">1</span>Searchlight and BCI exit Fidium to Verizon at about $6.5bn</h2>
+<p class="field">What happened</p><p>Verizon agreed on 7 December to acquire Fidium from Searchlight and British Columbia Investment Management Corporation for <a href='https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum' target='_blank' rel='noopener'>approximately $6.5bn</a>, at roughly 9.5 times estimated 2027 EBITDA on a synergy and tax adjusted basis, with closing expected in early 2028. The sellers' joint statement, from Searchlight partners Tim Austin and Andrew Frey and BCI's Jon Salon, said it had been a privilege to partner with the Fidium team over the past five years.</p>
+<p class="field">Context</p><p>This is the realisation leg of a five-year fibre build-out, and it closes in the same week Searchlight is funding the equity for a separate US take-private. The release does not name Consolidated Communications, Fidium&#x27;s former corporate parent.</p>
+<p class="field">Who's affected</p><p>Searchlight and BCI&#x27;s LPs, who get a large distribution in a year when distributions have been scarce. And every infrastructure sponsor holding fibre at a mark it has not tested.</p>
+<p class="field">What it means</p><p>A nine-and-a-half-times exit to a strategic buyer in a closed credit market is the week&#x27;s best evidence that the bid for real infrastructure assets is intact, as long as the buyer does not need leverage. It also sets a reference point other fibre holders will now be measured against, whether they like it or not.</p>
+<p class="field">Watch next</p><p>The 2028 close is unusually distant, which is itself a regulatory judgement.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Priority Technology goes private at $8.05 a share, with Searchlight writing the equity</h2>
+<p class="field">What happened</p><p>Priority Technology Holdings filed its <a href='https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/ea0309852-04.htm' target='_blank' rel='noopener'>definitive proxy on 10 December</a>, mailed on or about 11 December, for a management-led going-private at $8.05 a share in cash, an enterprise value of about $1.6bn. The buyer vehicles are controlled by chairman and CEO Thomas Priore; equity financing comes from Searchlight Capital IV and two parallel vehicles, which also guarantee under a limited guaranty. A Schedule 13E-3 was filed alongside.</p>
+<p class="field">Context</p><p>The merger agreement is dated 18 September 2026 and the preliminary proxy went in on 30 October. The special meeting is set for 13 January 2027 at 11am Eastern, virtual. On the 82,576,861 shares visible in the filing, $8.05 implies roughly $665m of equity before excluded shares and awards, which is our arithmetic rather than a filing figure.</p>
+<p class="field">Who's affected</p><p>Priority&#x27;s minority shareholders, who are being bought out by their own chief executive, which is why the 13E-3 and its fairness disclosures exist at all.</p>
+<p class="field">What it means</p><p>Management buyouts with a sponsor behind them are the most reliable sign of a valuation gap between public and private marks. The structure here puts Priore on both sides, and the special committee process is the only protection minorities have.</p>
+<p class="field">Watch next</p><p>The 13 January vote. We could not read the Financing section in full; the proxy exceeds our fetch limit.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Blue Owl shelves a data-centre portfolio sale rather than accept the bid</h2>
+<p class="field">What happened</p><p>Blue Owl shelved the sale of Stack Infrastructure's Asia-Pacific portfolio over valuation disagreements with buyers, per <a href='https://www.datacenterfrontier.com/press-releases/news/55424605/dcf-signal-capital-meets-reality-december-711-2026' target='_blank' rel='noopener'>Data Center Frontier's week in review</a>. The same roundup carries Edged US securing about $1.7bn of new financing commitments on 8 December, including a $950m letter-of-credit facility; Koc Holding agreeing to acquire 75% of Germany's Guntner Group at about a 1.685bn euro valuation; and Primary Digital Infrastructure selling a Lambda-leased Missouri campus to Numerios.AI at an undisclosed price.</p>
+<p class="field">Context</p><p>Bloomberg Intelligence cut its 2027 to 2030 neocloud capex forecast from $1.27 trillion to about $755bn on Monday 7 December, roughly 40%, per the same roundup.</p>
+<p class="field">Who's affected</p><p>Every sponsor carrying APAC data-centre assets at a mark set in a different rate environment, and the LPs reading those marks.</p>
+<p class="field">What it means</p><p>A pulled sale is the most honest price discovery there is, because it tells you the bid is below the carrying value and the seller would rather not find out by how much. The 40% capex downgrade is the number that would explain it.</p>
+<p class="field">Watch next</p><p>Both the Blue Owl item and the BI forecast reach us through a single relay of a Bloomberg note; neither underlying document is in hand. Treat them as unconfirmed.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Manhattan Venture Partners goes out for $1bn, and almost nobody closed a fund this week</h2>
+<p class="field">What happened</p><p>Manhattan Venture Partners launched <a href='https://finance.yahoo.com/small-business/articles/manhattan-venture-partners-launches-star-150000628.html' target='_blank' rel='noopener'>All-Star Fund VI</a> on 9 December, targeting $1bn across primary and secondary late-stage technology, branded Land and Expand: enter at Series B or later in primaries, then expand through secondary purchases. Nothing has closed. The release says the firm is raising and has indications of interest from prior All-Star LPs. Fund V closed in 2025.</p>
+<p class="field">Context</p><p>Managing partner Jared Carmel said Fund VI runs the same strategy as Fund V, just at a greater scale. Databricks, Stripe and Airbnb appear in the release only as examples of companies that stayed private past RSU windows, not as holdings.</p>
+<p class="field">Who's affected</p><p>Employees of late-stage private companies with vested, illiquid equity, who are the supply side of this strategy.</p>
+<p class="field">What it means</p><p>The secondaries pitch only works while the IPO window stays shut, and this week it stayed shut: no pricings, no filings, Nscale postponed and OpenAI reportedly pushed to the first half of 2027. A fund launched to arbitrage that is reading the market correctly.</p>
+<p class="field">Watch next</p><p>We found no verified institutional fund close dated 6 to 13 December. Several candidates circulate on sites we do not trust and we are not printing them.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>The IPO window stayed shut, and the benchmark is still Anthropic</h2>
+<p class="field">What happened</p><p>No IPO priced and no new filing of consequence landed between 6 and 13 December. The in-window IPO news was all negative: Nscale postponed its listing, and OpenAI&#x27;s is reported to have slipped to the first half of 2027.</p>
+<p class="field">Context</p><p>The comparator remains Anthropic&#x27;s 18 November IPO, priced at $83 and raising over $81bn, the largest offering on record, ahead of SpaceX. It now trades as ANT and fell about 2% on Thursday on the Nscale news.</p>
+<p class="field">Who's affected</p><p>Every sponsor with a 2026-vintage exit plan, and the bankers who staffed up for a reopening.</p>
+<p class="field">What it means</p><p>An empty calendar in the second week of December is not unusual on its own. What makes it a data point is that it coincides with a closed debt market and a rate rise. When neither equity nor credit is available, sponsors hold, which is how a vintage goes long.</p>
+<p class="field">Watch next</p><p>Oracle on 14 December. If a company of that size and leverage reports comfortably, the January window has a chance.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2><span class="num">1</span>The government is funded, the bill is signed, and it still has no public law number</h2>
+<p class="field">What happened</p><p>The Senate cleared the continuing resolution in three recorded votes on Friday 11 December, all carried on H.R. 1520: <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00303.htm' target='_blank' rel='noopener'>cloture 85-14</a> at 11.43am, a budget-discipline waiver 70-25 at 7.59pm, and the motion to concur 82-14 at 8.41pm. The chamber adjourned at 10.43pm. The President <a href='https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/' target='_blank' rel='noopener'>signed it on Saturday 12 December</a>, the White House statement reading, verbatim, that on Saturday, December 12, 2026, the President signed into law. His comment, four words, was that there'll be no shutdown.</p>
+<p class="field">Context</p><p>H.R. 1520&#x27;s long title is an Act to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants. The continuing resolution rode the Charlotte Woodward vehicle, now Division G. Division A continues funding, B gives the Legislative Branch a full year, C does the same for MilCon-VA, and D through I carry extenders. H.CON.RES. 128 corrected the enrollment, clearing the House on 10 December at 5.41pm without objection and the Senate on 11 December by unanimous consent.</p>
+<p class="field">Who's affected</p><p>The whole federal government, and in particular the Legislative Branch and MilCon-VA, which now have a full year of certainty while everyone else has a date.</p>
+<p class="field">What it means</p><p>The vehicle is the story. Anyone searching the bill number without reading the divisions gets organ transplants, which is a reasonable summary of how this Congress now passes appropriations. Two full-year divisions inside a continuing resolution is also a quiet admission that the regular order produced two of twelve bills.</p>
+<p class="field">Watch next</p><p>No public law number has been assigned. govinfo&#x27;s bulk data still tops out at PLAW-119publ153, last modified 10 December; 154 is next. Congress.gov&#x27;s bill status is frozen at 12 December with the action reading presented to president and no laws element, and its silence means nothing. No signing time or location has ever been established; a widely shared photograph is an arrival at Newark Liberty, not a signing.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Ukraine aid dies 45-50, and every single Democrat voted against cloture</h2>
+<p class="field">What happened</p><p>On Wednesday 9 December at 5.48pm, cloture on the motion to proceed to H.R. 2913, a bill to authorize support for Ukraine, was <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm' target='_blank' rel='noopener'>rejected 45-50</a> against a three-fifths threshold. The split is the story and it is not the usual one. Republicans voted 45 yea, 6 nay, 2 not voting. Democrats voted 0 yea, 42 nay, 3 not voting. Both Independents voted nay.</p>
+<p class="field">Context</p><p>The six Republican nays were Kennedy, Lee, Paul, Schmitt, Rick Scott and Thune. Thune&#x27;s is the majority leader&#x27;s procedural switch that preserves the right to reconsider, so he should not be reported as an opponent of the bill. Justice and McConnell did not vote; Coons, Murphy and Van Hollen did not vote for the Democrats. It landed five days before a G20 to which Zelenskyy was not invited, and in the same week the President pressed him to go to Moscow.</p>
+<p class="field">Who's affected</p><p>Ukraine&#x27;s 2027 financing, which is simultaneously stuck in Brussels, where the EU&#x27;s own 45bn euro loan slipped to January.</p>
+<p class="field">What it means</p><p>A unanimous Democratic vote against cloture on a Ukraine support bill is almost certainly an objection to the vehicle or its contents rather than to Ukraine, but the roll call alone does not say which, and we have no floor statement that explains it. We are not going to supply a motive the record does not contain. What the vote does establish is that Ukraine funding now has no majority path in either Washington or Brussels.</p>
+<p class="field">Watch next</p><p>Whether the bill returns in January under a different vehicle, and what Democrats say about why they voted this way.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Saudi nuclear disapproval fails by one vote, with an absence deciding it</h2>
+<p class="field">What happened</p><p>On Tuesday 8 December at 5.43pm the motion to proceed to S.J.Res. 221, disapproving the civilian nuclear cooperation agreement with Saudi Arabia under section 123 of the Atomic Energy Act, was <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm' target='_blank' rel='noopener'>rejected 49-50</a>. Senator Chris Murphy did not vote. Had he been present it would have tied at 50-50, putting the decision on the Vice President.</p>
+<p class="field">Context</p><p>All 50 nays were Republican. The three Republican yeas were Collins, Kennedy and Paul; both Independents voted yea; no Democrat voted nay. Section 123 agreements become effective unless Congress affirmatively disapproves, so the burden was always on the objectors.</p>
+<p class="field">Who's affected</p><p>Saudi Arabia&#x27;s civil nuclear programme, the Department of Energy and the State Department&#x27;s 123 process, and the enrichment and reprocessing question that has stalled US-Saudi nuclear talks for a decade.</p>
+<p class="field">What it means</p><p>A one-vote margin on a nonproliferation question decided by a single absence is the kind of outcome that produces procedural reform proposals and no procedural reform. Three Republicans crossing on a Gulf security vote is the more durable signal: the party is not unanimous on where the proliferation line sits.</p>
+<p class="field">Watch next</p><p>Whether the agreement&#x27;s implementing arrangements disclose enrichment terms, which is where the substantive fight actually is.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Venezuela oversight blocked 46-50, with the White House objecting on paper</h2>
+<p class="field">What happened</p><p>On Thursday 10 December at 4.59pm, a motion to discharge S.Res. 932 from the Foreign Relations Committee was <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm' target='_blank' rel='noopener'>rejected 46-50</a>. The resolution sought information on Venezuela's human rights practices under section 502B(c) of the Foreign Assistance Act. Rand Paul was the only Republican yea; John Fetterman the only Democrat nay. The administration had put its objection in writing the same day, in a <a href='https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.Res_.-932.pdf' target='_blank' rel='noopener'>Statement of Administration Policy</a> arguing the State Department already reports annually on human rights worldwide, that a standalone report would divert limited resources, and concluding that S. Res. 932 is misguided and could harm critical U.S. strategic priorities in the region.</p>
+<p class="field">Context</p><p>This is the residue of the January strikes and Maduro&#x27;s capture, and of the war powers fights the Senate ran at the start of the year. The SAP says the administration strongly opposes the resolution; it does not threaten a veto, and should not be read as doing so.</p>
+<p class="field">Who's affected</p><p>Congressional oversight of an ongoing regional military posture, and the State Department&#x27;s reporting workload, which the administration cites as the reason to decline.</p>
+<p class="field">What it means</p><p>A 502B(c) request is a low-cost oversight instrument, which is what makes a formal written objection to it notable. The administration chose to spend a Statement of Administration Policy on blocking a report. The SOUTHCOM figure of at least 251 killed that circulates in this debate is a WOLA tally, not a SOUTHCOM number.</p>
+<p class="field">Watch next</p><p>Whether Foreign Relations takes the resolution up on its own, which would not need a discharge.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>AOC passes on 2028, a visa order targets animus towards Americans, and a cyber memorandum lands</h2>
+<p class="field">What happened</p><p>On Tuesday 8 December Alexandria Ocasio-Cortez <a href='https://aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news' target='_blank' rel='noopener'>announced she will run for the Senate in 2028</a>, saying she does not take a single measure of support for granted and will formally launch next year, foreclosing a presidential bid. Separately, an executive order titled <a href='https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/' target='_blank' rel='noopener'>Protecting Americans from Foreign Extremism</a> directs consular officers to weigh an applicant's hostility to Americans as a group, nationality, or historical people, and for immigrant visas, animus towards the citizens, culture, Government, institutions, or founding principles of the United States. And <a href='https://www.whitehouse.gov/briefings-statements/2026/12/national-security-presidential-memorandum-nspm-19/' target='_blank' rel='noopener'>NSPM-19</a>, on 11 December, directs agencies to inventory internet-facing IT and operational technology, remediate, and retire end-of-life systems.</p>
+<p class="field">Context</p><p>Representative Pat Ryan and New York Mayor Zohran Mamdani, both reported to have eyed Schumer&#x27;s seat, posted support. The executive order names no countries, states no effective date and runs to six sections; it also directs USCIS to adjust guidance under INA sections 103(a)(3) and 245(a). NSPM-19 grants limited enforcement relief for good-faith vulnerability disclosure while preserving mandatory reporting obligations.</p>
+<p class="field">Who's affected</p><p>The 2028 Democratic field, now missing its most-discussed potential entrant. Consular officers worldwide and immigrant-visa applicants, who face a subjective standard with no published criteria. Federal CIOs, who have a new inventory deadline.</p>
+<p class="field">What it means</p><p>The visa order&#x27;s drafting is the point: animus towards founding principles is not a factual finding a consular officer can make on evidence, which makes it a discretion-widening instrument rather than a screening rule. On AOC, the choice of a 2028 Senate run over a presidential one is a bet that the party changes from the chamber rather than the ticket.</p>
+<p class="field">Watch next</p><p>The order carries a date discrepancy, published 10 December with a signature block reading 9 December; we print both rather than choosing. Its page metadata also describes an unrelated adoption message, a content-management error and a reason to read the body rather than any summary of it.</p>
+</div>
+</div>
+<div class="section" id="eu">
+<hr class="rule-hair"><p class="topic">EU</p>
+<div class="item">
+<h2><span class="num">1</span>Brussels builds a trade kill-switch, aimed at Beijing and usable on Washington</h2>
+<p class="field">What happened</p><p>On 9 December the Commission adopted <a href='https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2720_en.pdf' target='_blank' rel='noopener'>DiversifyEU</a>, its biggest overhaul of the trade-defence and economic-security toolbox since the anti-coercion instrument. Three parts: a Diversification Instrument to identify and close high-risk dependencies; trade-defence reform letting anti-dumping and anti-subsidy duties bite up to two months earlier, with import registration from the start of an investigation; and ReadyEU, a rapid-response tool amending Regulation 654/2014 that adds foreign direct investment restrictions to the countermeasure menu and creates a solidarity mechanism for member states under pressure.</p>
+<p class="field">Context</p><p>The design detail matters more than the branding. Countermeasures can be adopted without a committee opinion unless a qualified majority objects, and immediately applicable acts are allowed where delay is impossible. EU-incorporated companies are caught where more than half the equity is held by third-country persons. Triggers widen to third-country interference with EU policy choices and to necessity, citing the International Law Commission&#x27;s state responsibility articles. No impact assessment was carried out, citing urgency. Resourcing is five extra full-time posts in DG Trade.</p>
+<p class="field">Who's affected</p><p>Chinese exporters of hybrids, steel and chemicals; EU importers and retailers, whom EuroCommerce warns will pay; Germany&#x27;s China-exposed industry, with a bilateral deficit the Centre for European Reform&#x27;s Sander Tordoir puts above 100bn euros a year; and any EU subsidiary majority-owned from a targeted country.</p>
+<p class="field">What it means</p><p>Maros Sefcovic&#x27;s framing was that openness must never become a vulnerability and dependency must never become a weapon, and the numbers behind it are real: an EU-China deficit of more than 1bn euros a day, and single-supplier dependency on over 900 products, almost half from China and 86 from the United States. But read the mechanism rather than the speech. A tool that can impose investment restrictions without a committee opinion, on a necessity trigger, is written for whoever applies pressure next, and this landed six days before a G20 and three weeks after Washington declared the EU actionable under Section 301 at 15% net of most-favoured-nation rates.</p>
+<p class="field">Watch next</p><p>Entry into force is expected in 2027. The 86-product US dependency figure is the one to track.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>The December summit is cancelled, and Ukraine&#x27;s 45bn euros goes with it</h2>
+<p class="field">What happened</p><p>On 10 December European Council President Antonio Costa <a href='https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/' target='_blank' rel='noopener'>scrapped the 17 to 18 December summit</a>. Leaders' talks on the next multiannual financial framework move to the second half of January, date to be fixed; presentation of the updated MFF proposal is also postponed; and the discussion of Ukraine's 2027 financing, a 45bn euro loan, has no new date at all. A one-day leaders' meeting survives on 16 December, including a dinner with Narendra Modi and Council decisions on ECB appointments.</p>
+<p class="field">Context</p><p>Costa decided after speaking with Alberto Nunez Feijoo, whose party won the Spanish election, and consulting other leaders. Acting Spanish prime minister Pedro Sanchez said that in current institutional circumstances he could not commit to reaching a budget agreement. EU funding is supposed to reach recipients without interruption from 1 January 2028.</p>
+<p class="field">Who's affected</p><p>Ukraine&#x27;s 2027 budget, most directly. Spain, whose caretaker status is now blocking the Union&#x27;s central file. The Irish presidency, which loses its closing summit, and Lithuania, which inherits the MFF from 1 January.</p>
+<p class="field">What it means</p><p>A Spanish election has stopped the European budget, which is a reminder of how little slack the MFF process has. For Ukraine the arithmetic is bleak in stereo: the Senate killed its aid bill 45-50 on 9 December and the Council dropped its loan from the agenda on the 10th. Two capitals, two days, no money.</p>
+<p class="field">Watch next</p><p>The January meeting date, which has not been set, and whether the Ukraine loan returns to an agenda at all before the Lithuanian presidency.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Enlargement stalls as member states block the last two clusters for Ukraine and Moldova</h2>
+<p class="field">What happened</p><p>On 11 December two diplomats told the Kyiv Independent that the Enlargement Working Party <a href='https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/' target='_blank' rel='noopener'>failed to clear the last two of six negotiating clusters</a> for Ukraine and Moldova, cancelling a ceremony planned for 15 December. Cluster 4, which includes trucking, was blocked by Hungary, Czechia, France, Croatia and Bulgaria. Cluster 5, agriculture, by Poland, Hungary, Czechia, France, Bulgaria and Slovakia.</p>
+<p class="field">Context</p><p>Four diplomats said Hungary is seeking guarantees that it will not contribute to the 45bn euro Ukraine loan and will have a limited role under the next MFF. Moldova has completed its rule-of-law interim benchmarks but still needs member-state sign-off and is informally tied to Ukraine&#x27;s timetable. On Montenegro, states agreed to close two chapters with eight remaining.</p>
+<p class="field">Who's affected</p><p>Ukraine, Moldova and Montenegro. And Polish and French farmers and hauliers, whose protection is the stated reason for the blocks.</p>
+<p class="field">What it means</p><p>The blocking coalitions are not ideological, they are sectoral: trucking and farming, the two industries where Ukrainian accession would be felt immediately in domestic prices. That is a more durable obstacle than Hungarian vetoes, because it does not change when a government changes. A senior EU official&#x27;s reaction, quoted in full, was that it&#x27;s outrageous, right?</p>
+<p class="field">Watch next</p><p>Ireland tabled a fresh discussion for 15 December; failing consensus by year-end the file passes to Lithuania. This rests on a single outlet citing anonymous diplomats, with no Council confirmation, so treat the per-country breakdown as unconfirmed.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>The ECB did not meet, but Parliament signed off on Lagarde&#x27;s successor</h2>
+<p class="field">What happened</p><p>There was no rate decision and no monetary policy statement this week: the Governing Council's December meeting is 16 to 17 December, with the press conference on the 17th, so there was nothing to set against the Fed's 9 December hike. What did happen was on 7 December, when Parliament's ECON committee held the confirmation hearing for <a href='https://euobserver.com/254146/next-ecb-chief-backs-joint-debt-for-eu-projects-tells-debt-laden-member-states-to-fix-their-own-finances/' target='_blank' rel='noopener'>Pablo Hernandez de Cos</a>, nominated on 26 November to succeed Christine Lagarde, and endorsed him.</p>
+<p class="field">Context</p><p>He told MEPs that joint EU borrowing for common projects is the optimal option, that common EU debt and national debt are two completely different questions, and that national debts and deficits have to be faced according to the rules that are established by the treaty, by national parliaments and national governments. The 16 December leaders&#x27; meeting is where the Council formally takes the ECB appointment decisions.</p>
+<p class="field">Who's affected</p><p>Euro-area borrowers, and specifically the highly indebted members, France, Italy and Belgium, two of which spent this week in budget crisis.</p>
+<p class="field">What it means</p><p>The incoming president drew a line in his first public hearing: Brussels can borrow jointly for European projects, and national finance ministries are on their own. Saying that in the week France forced a budget through under Article 49.3 and Belgium&#x27;s government fell over a 10bn euro consolidation is not an accident of scheduling.</p>
+<p class="field">Watch next</p><p>The 17 December rate decision, and the Executive Board appointments on the 16th. France&#x27;s nominee Laurence Boone and Germany&#x27;s Markus Brunnermeier are reported as candidates but we have not stood the names up.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>ASML tells Washington the whole ecosystem pays, and Brussels has nothing to answer with</h2>
+<p class="field">What happened</p><p>ASML&#x27;s warning on 9 December that US equipment curbs will hit the broader semiconductor ecosystem, and the MATCH Act&#x27;s licensing requirement for servicing machines already installed in China, is covered in full in the Semiconductors section above. The EU dimension is the part that belongs here: Dutch officials argue existing controls suffice and that the proposal erodes trust among democratic allies, the Dutch prime minister planned to raise it with the President at the G20, and the trade minister is lobbying in Washington.</p>
+<p class="field">Context</p><p>Europe&#x27;s most valuable company derives about a fifth of expected 2026 revenue from China, with Bernstein putting a worst case near 16% of current revenue at risk.</p>
+<p class="field">Who's affected</p><p>ASML and its Dutch and German supply chain, and every EU toolmaker with a Chinese installed base to service.</p>
+<p class="field">What it means</p><p>This is the clearest illustration of why the Commission spent the same week legislating ReadyEU. The anti-coercion instrument has never been used, and the measure hurting Europe&#x27;s largest technology company is coming from its principal ally, against which none of the new machinery is politically usable. Brussels is building a weapon it cannot point at the party currently applying the pressure.</p>
+<p class="field">Watch next</p><p>Whether the measure survived the defence bill. euobserver reports it stalled after a Republican revolt; sources disagree, and we do not assume it passed.</p>
+</div>
+</div>
+<div class="section" id="france">
+<hr class="rule-hair"><p class="topic">France</p>
+<div class="item">
+<h2><span class="num">1</span>Lecornu beats two censure motions and forces the budget through on 49.3</h2>
+<p class="field">What happened</p><p>On 9 December at 9.30pm, minutes after the Senate adopted the 2027 finance bill, a <a href='https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee' target='_blank' rel='noopener'>commission mixte paritaire of seven deputies and seven senators broke up after about an hour</a> with no compromise text. On Friday 11 December from 9am the Assembly rejected two left-wing censure motions over the government's use of Article 49.3 on the social security financing bill: the LFI, Green and Communist motion drew 125 votes and the Socialist motion 172, against 288 required. The Rassemblement National had confirmed on Wednesday evening it would back neither. Lecornu then used 49.3 again, on the revenue part, writing that <a href='https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite' target='_blank' rel='noopener'>the prospect of a financial crisis is, at this hour, averted</a>.</p>
+<p class="field">Context</p><p>A censure motion needs a majority of all members, so abstentions do not count and only votes for are recorded. The Assembly had already rejected the budget at the revenue stage in early November. Socialist senator Thierry Cozic said that going in, we knew it wouldn&#x27;t last, and charged that the government had put itself in the hands of the RN. The Republican Jean-Francois Husson said the situation has the air of the Fourth Republic. The target is a deficit of 5% of GDP in 2027.</p>
+<p class="field">Who's affected</p><p>Every ministry waiting on final adoption, currently calendared for Friday 18 December. French bondholders. And the Socialists, who voted censure this time having struck a non-censure deal last February.</p>
+<p class="field">What it means</p><p>This is the second consecutive December of budget brinkmanship and the mechanism has not changed: a government with no majority survives because the largest opposition party prefers it to an election. The 2026 budget passed only on 2 February after a third 49.3; the 2026 deficit target drifted from 4.7% to 5.4% along the way. A 5% target set by the same process deserves the same discount.</p>
+<p class="field">Watch next</p><p>Final adoption on 18 December. S&amp;P is reported to have cut France&#x27;s outlook to negative on 27 or 28 November over budget strain and political gridlock, which we have not independently verified.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>The price of RN abstention: a retiree tax allowance cut from 4,439 to 1,000 euros</h2>
+<p class="field">What happened</p><p>The government dropped the de-indexation of most pensions, a climbdown the RN claims as its win, and filled the hole by taking up a Senate measure <a href='https://www.touteleurope.eu/economie-et-social/budget-2027-de-la-securite-sociale-un-49-3-declenche-sur-la-partie-recettes-apres-le-rejet-de-deux-motions-de-censure-des-partis-de-gauche-qui-retentent-le-coup/' target='_blank' rel='noopener'>lowering the 10% tax allowance for retirees from 4,439 euros to 1,000 euros</a>. Ministers justified the additional savings on downgraded growth forecasts. RN deputy Jean-Philippe Tanguy said the party had obtained satisfaction.</p>
+<p class="field">Context</p><p>The awkward part is that the RN&#x27;s stated objection to the state budget was precisely the capping of the retirees&#x27; allowance. It blocked de-indexation, then abstained while a different tax rise on the same people went through. The government&#x27;s defence is that the cut can be reversed by the next president and will not push new retirees into income tax.</p>
+<p class="field">Who's affected</p><p>Every French income-taxpaying retiree. This is a direct and immediate tax increase on pension income, substituted for what would have been a real-terms pension cut through de-indexation.</p>
+<p class="field">What it means</p><p>The two measures are not equivalent and the swap is not neutral. De-indexation would have reduced pensions for everyone including the poorest; cutting the allowance raises tax on retirees who already pay it. Whether that is better depends entirely on where you sit in the distribution, which is a real policy argument the week&#x27;s politics did not have.</p>
+<p class="field">Watch next</p><p>Whether the Socialists make the allowance a condition of anything in January, and whether the reversibility argument survives contact with the 2027 campaign.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Eight more reactors announced, and EDF commits 72.8bn euros to the first six</h2>
+<p class="field">What happened</p><p>At the sixth nuclear policy council on 8 December Macron announced eight additional EPR2 reactors, two each at Blayais, Chinon, Creys-Mepieu and Nogent-sur-Seine, and asked EDF to study six more by 2030. Two days later EDF's board took the <a href='https://www.edf.fr/sites/groupe/files/epresspack/15019/PR-EDF-EPR2-FID-12.2026.pdf' target='_blank' rel='noopener'>final investment decision on Phase 1</a>: the first six reactors at Penly, Gravelines and Bugey, at 72.8bn euros in 2020 euros. Financing is a state-guaranteed, subsidised loan covering 60% of estimated project cost through the Caisse des Depots, at 0% during construction and a fixed 3% a year in operation, plus a 40-year contract for difference per reactor at about 100 euros per megawatt-hour in 2024 euros, plus a state risk-sharing mechanism.</p>
+<p class="field">Context</p><p>Penly enters service in 2038, with later reactors following 12 to 18 months apart; the Phase 2 investment decision is targeted for 2030, and the eight additional reactors are at the study stage, not committed. Macron&#x27;s framing was that this is the choice of sovereignty, of independence, and that France had decided to launch the largest energy project of the century. Bernard Fontana, EDF&#x27;s chairman and chief executive, called the decision a decisive step in the implementation of France&#x27;s energy policy.</p>
+<p class="field">Who's affected</p><p>EDF. Livret A savers, whose deposits back the loan through the Fonds d&#x27;Epargne. French electricity consumers, under a 40-year contract for difference. And the communes of Blayais, Chinon, Creys-Mepieu and Nogent-sur-Seine.</p>
+<p class="field">What it means</p><p>The conditionality is where this gets interesting. The Commission&#x27;s approval covers three support measures, the loan, the contract for difference and the risk-sharing mechanism, and is not yet a formal state-aid decision: Macron said France had obtained a very important decision from the Commission in recent days, but what exists is an agreement in principle, a letter of comfort, with the formal decision due in 2027. The loan itself only takes effect once the 2027 Finance Act authorises the state guarantee, which is the same budget being forced through on 49.3 one section above.</p>
+<p class="field">Watch next</p><p>The formal state-aid decision in 2027 and the Finance Act on 18 December. Flamanville&#x27;s cost record is the cited reason for scepticism and the fair comparison.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Inflation revised down to 2.8%, with energy still up 18.6%</h2>
+<p class="field">What happened</p><p>INSEE published its definitive November consumer price index on 11 December: prices up <a href='https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-11-france-linflation-annuelle-revisee-a-la-baisse-pour-novembre.html' target='_blank' rel='noopener'>2.8% year on year</a> after 3.4% in October, a tenth of a point below the provisional estimate of 27 November. Core inflation was 1.5%, down from 1.7%, and the harmonised index 3.1%, down from 3.7%. By category: energy up 18.6% and slowing, services up 2.3%, tobacco up 3.2%, food up 1.3%, manufactured goods down 0.2%.</p>
+<p class="field">Context</p><p>Energy at plus 18.6% with headline at 2.8% is the arithmetic behind both the budget fight and the nuclear decision. The benchmark gas price rose 5.8% by 1 December and average bills could rise about 12% over the year, while France spent over 13bn euros supporting low-carbon energy in 2025 against 51bn euros of net fossil-fuel imports.</p>
+<p class="field">Who's affected</p><p>French households facing a double-digit energy bill increase, and the government, whose 5% deficit path assumes nominal growth that a falling headline rate makes harder to deliver.</p>
+<p class="field">What it means</p><p>A headline rate falling while its largest component rises 18.6% means the disinflation is arithmetic, not relief: energy is simply a small enough share of the basket to be outvoted. Retirees facing the allowance cut two items above are doing so against 2.8% inflation and a 12% energy bill rise, which is the distributional story the budget debate mostly avoided.</p>
+<p class="field">Watch next</p><p>We could not reach INSEE&#x27;s own release; insee.fr returned a client error. These figures come second-hand from a single outlet carrying INSEE copy, and no month-on-month figure was available.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>Paris is quietly blocking Ukraine&#x27;s accession, on trucking and farming</h2>
+<p class="field">What happened</p><p>France was named on 11 December among the states blocking both Cluster 4, trucking, and Cluster 5, agriculture, for Ukraine and Moldova at the Enlargement Working Party, alongside Hungary, Czechia, Bulgaria and Croatia on the first and Poland, Hungary, Czechia, Bulgaria and Slovakia on the second. The stated driver across the blocking group is fear of Ukrainian competition in farming and road haulage. See the EU section for the full account.</p>
+<p class="field">Context</p><p>France&#x27;s 2026 end-of-management budget already carried 223m euros for farmers, fishers and road hauliers for drought and Middle East war impacts. This is a government with no parliamentary margin and no appetite for a farmers&#x27; revolt.</p>
+<p class="field">Who's affected</p><p>French farmers and hauliers, the intended beneficiaries. Ukraine and Moldova, which bear the cost.</p>
+<p class="field">What it means</p><p>The juxtaposition is the point. France spent this week invoking sovereignty over nuclear power, passing a budget on 49.3 funded partly by a tax rise on retirees, and blocking Ukrainian accession clusters to protect two sectors. All three are the same calculation by a government that cannot afford another front.</p>
+<p class="field">Watch next</p><p>This is single-sourced and anonymously sourced, with no French government confirmation or denial inside the window. Do not treat France&#x27;s role as settled.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2><span class="num">1</span>Netanyahu is out: Eisenkot wins the Knesset 58-50 as the Joint List abstains</h2>
+<p class="field">What happened</p><p>On 10 December the Knesset gave Gadi Eisenkot a confidence vote, <a href='https://jewishinsider.com/2026/12/gadi-eisenkot-yashar-israeli-government-knesset-confirmation-vote/' target='_blank' rel='noopener'>58 for, 50 against, 11 abstaining and one absent</a> of 120, ending Benjamin Netanyahu's premiership. The 11 abstentions are the Joint List, which is what makes 58 enough; the single absentee was Likud's Nir Barkat. Eisenkot takes the premiership along with interior and religious services; Avigdor Lieberman has defence and is acting prime minister; Yair Lapid has foreign affairs; Yair Golan takes the ministry Itamar Ben-Gvir ran, restored to its former name of public security.</p>
+<p class="field">Context</p><p>The arithmetic comes from the 27 October election: Netanyahu&#x27;s bloc 53, Eisenkot&#x27;s opposition bloc 48 including Yashar&#x27;s 21, and 19 seats across Arab-led parties, with Ra&#x27;am&#x27;s eight voting in favour and the Joint List&#x27;s 11 abstaining. Four coalition lawmakers voted against, as did Naftali Bennett. Eisenkot said a committee would investigate the 7 October attacks during the first week, called the two-state principle a mistake, and said he saw no imminent need to restart strikes on Iran while promising to stop it gaining nuclear capability. Netanyahu&#x27;s speech, of which one word is reliably quoted, called the government based on lies.</p>
+<p class="field">Who's affected</p><p>Israel&#x27;s judicial overhaul, now facing a government that campaigned against it; the 7 October inquiry; and Iran policy, where the new prime minister&#x27;s stated position is deterrence without immediate strikes.</p>
+<p class="field">What it means</p><p>A government that depends on 11 abstentions from parties it will not sit with is stable only while those parties prefer it to the alternative, and Eisenkot has promised them nothing. His first week has to deliver the 7 October committee, because that is the one thing the whole coalition agrees on and the only thing Netanyahu cannot survive being blamed for.</p>
+<p class="field">Watch next</p><p>The committee&#x27;s terms of reference. We have lifted our standing note that the abstention split was contested: two independent outlets now reconcile to 58 plus 50 plus 11 plus 1.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Belgium&#x27;s government falls as the king accepts De Wever&#x27;s resignation</h2>
+<p class="field">What happened</p><p>On Saturday 12 December <a href='https://www.aljazeera.com/amp/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king' target='_blank' rel='noopener'>King Philippe accepted the resignation of Bart De Wever's government</a> after budget talks broke down, and instructed the outgoing government to carry out day-to-day business. The Royal Palace said De Wever met the king in Brussels to formally submit his government's resignation.</p>
+<p class="field">Context</p><p>This is the second resignation, not the first. De Wever offered one on 2 November; the king refused it on 6 November, told him to restart budget talks and set a 31 December deadline. The dispute is over 10bn euros of savings by 2029 for the 2027 budget, against a deficit above 5% of GDP, among Europe&#x27;s highest, and debt above 110%, behind only France, Italy and Greece. Proposals on the table included healthcare cuts and a VAT increase, opposed by Vooruit, which wants higher taxes on the rich. The five-party coalition is N-VA, Vooruit, CD&amp;V, Les Engages and MR.</p>
+<p class="field">Who's affected</p><p>Belgian public finances, now in caretaker hands with no 2027 budget. The eurozone&#x27;s deficit arithmetic. And Brussels as a host city, with the EU&#x27;s own budget process already stalled.</p>
+<p class="field">What it means</p><p>Two of the eurozone&#x27;s three most indebted members spent the same week in budget crisis, one forcing a budget through without a majority and the other failing to. The incoming ECB president chose that week to tell indebted members to fix their own finances. Note also that the king&#x27;s refusal in November bought six weeks and changed nothing, which is the strongest argument that the coalition&#x27;s arithmetic, not its effort, is the problem.</p>
+<p class="field">Watch next</p><p>Whether a caretaker government or an election follows. We could not source the Palace statement to a government page: monarchie.be&#x27;s press index errored and news.belgium.be&#x27;s feed stops at 8 December, so the acceptance rests on two independent outlets quoting the Palace.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Iran bars any ship that calls at an Israeli port from Hormuz for 24 months</h2>
+<p class="field">What happened</p><p>Iran's Persian Gulf Strait Authority announced on Friday that vessels calling at Israeli ports on or after <a href='https://www.timesofisrael.com/liveblog_entry/iran-threatens-ships-that-dock-in-israel-will-be-banned-from-hormuz-for-two-years/' target='_blank' rel='noopener'>1 January 2027 will not be allowed to pass through the Strait of Hormuz for 24 months</a>. Ships linked to Israel by origin, destination, ownership or charter were already barred; the extension reaches any nation's vessels on the basis of a port call, and applies even where a ship has no continuing Israeli owner or charterer on later voyages.</p>
+<p class="field">Context</p><p>Hormuz crossings fell 18.3% to 107 in the week to 29 November from 131, then rose 10.3% to 118 in the week to 6 December, still 20.8% below the revised prior-week total of 149, per MarineTraffic. The strait once carried about a fifth of global oil and gas supply. Tehran set the authority up this year to manage strait traffic. Washington has imposed a naval blockade on Iranian ports.</p>
+<p class="field">Who's affected</p><p>Every shipowner and charterer with both Gulf and Israeli business, who now has to choose. Insurers, who have to price a 24-month exclusion. And Gulf exporters whose cargoes move on the same hulls.</p>
+<p class="field">What it means</p><p>The escalation is not the prohibition, which already existed for Israel-linked ships. It is the reach: a port call anywhere in Israel now attaches a two-year Hormuz disability to the hull, which makes the measure effectively a secondary sanction administered by a maritime authority. That is a tool Iran can apply without firing anything, and it transfers the enforcement cost onto third-country owners.</p>
+<p class="field">Watch next</p><p>No individual Iranian official is named and no title given; this is institutional. The term is a flat 24 months, not up to 24 months. The claim that the US blockade has effectively cut off Iran&#x27;s oil exports to China remains single-sourced and thin.</p>
+</div>
+<div class="item">
+<h2><span class="num">4</span>Trump presses Zelenskyy to go to Moscow, and two buses are hit</h2>
+<p class="field">What happened</p><p>The President spoke with Volodymyr Zelenskyy on Friday 11 December and <a href='https://www.westhawaiitoday.com/2026/12/13/nation-world-news/trump-urges-zelenskyy-to-go-to-moscow-for-peace-talks/' target='_blank' rel='noopener'>confirmed the call on Saturday</a>, urging him to travel to Moscow for direct talks with Putin. His account was that it was a very good tone, I think a very good tone, and that you gotta get the deal done, you gotta get it signed and you gotta get it finished. The Financial Times reported the call as contentious, with Trump accusing Zelenskyy of obstructing peace efforts. Both accounts stand; the disagreement is the fact.</p>
+<p class="field">Context</p><p>Zelenskyy, in a Sky News interview broadcast Saturday, said he was upset not to be invited to the G20 opening on Monday: they say the economy is the priority. No, it&#x27;s people. People are the priority. Steve Witkoff has spent nearly two years negotiating with little progress, and Putin vowed this week to continue the war and expand Russian control of Ukrainian territory. Russian attacks on two buses in southeastern Ukraine killed 27 people.</p>
+<p class="field">Who's affected</p><p>Ukraine, whose funding failed in Washington on Wednesday and slipped in Brussels on Thursday, and whose president is now being asked to negotiate in the adversary&#x27;s capital without either.</p>
+<p class="field">What it means</p><p>The sequencing is what matters. A president pressed to travel to Moscow in the same week his two financing sources both failed is being asked to negotiate from the weakest position he has held, and the venue itself is a concession before anything is discussed. Neither account of the call describes a single peace-plan point, territorial term or security guarantee, so anyone citing specifics is citing something else.</p>
+<p class="field">Watch next</p><p>The bus-strike date and location are not reliably established; the source dates it to Friday 12 December, which is internally inconsistent, and names no location.</p>
+</div>
+<div class="item">
+<h2><span class="num">5</span>A G20 at Doral with no institutions invited, no Putin, no Zelenskyy and no South Africa</h2>
+<p class="field">What happened</p><p>The President hosts the G20 leaders' summit at Trump National Doral Miami on <a href='https://www.thenationalnews.com/news/us/2026/12/03/imf-world-bank-un-and-others-not-invited-to-g20-summit/' target='_blank' rel='noopener'>14 to 15 December</a>, with leaders also received at Mar-a-Lago, 70 miles away. The United States invited no heads of international organisations at all. An unnamed White House official: only the leaders of sovereign nations have been invited to the G20, not international organisation heads. IMF managing director Kristalina Georgieva will not attend; the World Bank says it received no invitation; UN spokesman Stephane Dujarric said the UN has not been invited and asked what do you have to say when you're not invited to a party.</p>
+<p class="field">Context</p><p>Last year&#x27;s South African summit included Guterres, the Financial Stability Board, development banks, the WHO and the WTO. Treasury Secretary Scott Bessent&#x27;s framing in September 2025 was that the G20 had become basically the G100. Fifteen non-G20 countries are invited including Vietnam and Kazakhstan; Poland is invited; South Africa, a G20 member, is excluded. Putin is skipping, with Lavrov leading Russia&#x27;s delegation. Xi Jinping is due to meet Trump on the sidelines, their fourth meeting this year, with the trade truce expiring 10 January and Trump saying we&#x27;ll extend it.</p>
+<p class="field">Who's affected</p><p>The multilateral institutions written out of the format, and the 2027 British presidency under Andy Burnham, which will push global AI standards into a forum that has just declared it rejects any attempt to construct a globalist scheme to control super intelligence.</p>
+<p class="field">What it means</p><p>Excluding the IMF, World Bank, WTO and UN from the G20 is not a logistical choice; it converts the summit from a coordination forum into a bilateral market with a group photograph. The institutions were the thing that made G20 communiques bind anyone. Kurt Tong of The Asia Group is probably right that it appears unlikely this will be a historic moment on either Ukraine or Iran, and that no big AI governance deliverables should be expected.</p>
+<p class="field">Watch next</p><p>The Trump-Xi bilateral and the 10 January truce expiry. The National gives the 14 to 15 December dates; the AFP curtain-raiser gives none.</p>
+</div>
+</div>
+<div class="section" id="profile">
+<hr class="rule-hair"><p class="topic">Profile</p>
+<div class="item"><h2>Profile: Whitfield Diffie and Martin Hellman, who gave the world a secret it could shout</h2></div>
+<div class="longform">
+<p class="drop">In a table inside a NIST report published in October, two rows read Finite Field DH and MQV and Elliptic Curve DH and MQV, and against each is a schedule: deprecated after 2030, disallowed after 2035. DH is Diffie-Hellman. Fifty years after two men worked out how strangers could agree a secret in public, <a href='https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf' target='_blank' rel='noopener'>the United States government has set a date</a> for switching it off. The export rule filed on Friday controls the cryogenic plant and ultrastable lasers a machine capable of breaking it would need. Few inventors live to read the retirement notice for their own idea.</p>
+<p>The collaboration began because one of them would not stop driving. In 1973 Whitfield Diffie took a leave of absence and, in his own words, started out driving around the US, looking for anybody who was willing to talk about this subject, digging rare manuscripts out of libraries along the way. Cryptography was then a government subject: no open literature, nobody to talk to. At IBM&#x27;s Watson lab, Alan Konheim told him to look up my old friend Marty Hellman. Diffie phoned from Oakland in the autumn of 1974 and was given half an hour - four-thirty to five, as he remembers it. Hellman, interviewed separately years later, remembers the meeting ending at eleven or half past eleven that night.</p>
+<p>They had arrived by opposite routes. Diffie was born in Washington on 5 June 1944, the day before D-Day, took a mathematics degree at MIT in 1965, went to MITRE, then to John McCarthy&#x27;s artificial intelligence lab at Stanford, then back to Stanford as Hellman&#x27;s doctoral student. He never finished. Asked later whether he had simply abandoned the PhD, he said he didn&#x27;t know and didn&#x27;t remember exactly - the man whose name is in every browser handshake has no doctorate, the one he holds from ETH Zurich being honorary. Hellman came the conventional way: born in New York on 2 October 1945 and raised in the Bronx, a Bachelor of Engineering at NYU in 1966, a master&#x27;s and doctorate at Stanford, a year at IBM Watson, MIT from 1969, and back to Stanford as an associate professor in July 1971. Senior colleagues warned him off cryptography. The NSA had a vast budget and a thirty-year head start, and no academic was going to out-think it.</p>
+<p>The paper that answered them is <a href='https://ee.stanford.edu/~hellman/publications/24.pdf' target='_blank' rel='noopener'>New Directions in Cryptography</a>, in IEEE Transactions on Information Theory, volume IT-22, number 6, November 1976, pages 644 to 654. It opens: We stand today on the brink of a revolution in cryptography. For three thousand years secure communication had required that both parties already share a secret, which meant the secret had to be delivered - by courier, by diplomatic bag, by hand. Diffie and Hellman showed that two people who had never met could exchange messages in full public view and end up holding the same number, which an eavesdropper who had seen every message could not compute. They also described digital signatures, which is how you know this page came from where it says it did.</p>
+<p>Ralph Merkle got there independently and got less of the credit. His work on puzzles, cited in New Directions itself as independent, was a term project at Berkeley, where, as Hellman put it, there were no people working in cryptography. Hellman has spent decades trying to fix the attribution, writing in 2002 that the system should be called the Diffie-Hellman-Merkle key exchange if names are to be associated with it. In his Turing Award interview he said Ralph really deserves equal credit, and called the campaign kind of a losing battle.</p>
+<p>Then the government noticed. On 7 July 1977 a letter reached the IEEE from one J. A. Meyer, warning that these modern weapons technologies, uncontrollably disseminated, could have more than academic effect. Meyer did not mention that he worked at the NSA; Diffie worked it out and Science published it. With a symposium at Cornell three months away, Stanford&#x27;s counsel John Schwartz gave Hellman&#x27;s students the most honest indemnification in academic history: if you are prosecuted, Stanford will defend you, but if you&#x27;re found guilty, we can&#x27;t pay your fine and we can&#x27;t go to jail for you. The students, Merkle and Steve Pohlig, said they would present anyway - we need to give the papers, the hell with this - and gave way after a week of worried parents. So on 10 October 1977 Hellman read both papers aloud while their actual authors stood beside him in silence, having told the room that on the advice of Stanford&#x27;s counsel he would be giving the paper for the student. Nobody was prosecuted. The following year the NSA&#x27;s new director, Admiral Bobby Inman, met Hellman against his senior staff&#x27;s advice, said I don&#x27;t see the harm in talking, and then: it&#x27;s nice to see you don&#x27;t have horns. They became friends.</p>
+<p>There is one more claimant, and his story is the saddest. At GCHQ, James Ellis had conceived what he called non-secret encryption around 1969 and written it up in January 1970; Clifford Cocks produced what would later be called RSA in November 1973, and Malcolm Williamson the key-exchange equivalent in January 1974. All of it was classified. GCHQ declassified the work in December 1997, roughly a month after Ellis died on 25 November 1997, aged 73. He never saw the credit. The idea, he wrote, actually occurred to me in bed one night.</p>
+<p>Hellman stopped working on cryptography and started working on nuclear war. He has spent much of two decades arguing that the risk of deterrence failing has never been properly quantified, and campaigned for a National Academies study - which in 2020 Congress directed the Secretary of Defense to commission. In 2016 he and his wife Dorothie published A New Map for Relationships, which runs the argument from marriage to geopolitics and back. He is eighty-one, professor emeritus at Stanford, and on 11 December signed a public statement by cryptography researchers as a Turing Award laureate. With his own algorithm scheduled for retirement in 2035, he is still in the argument about what replaces it.</p>
+</div></div>
+<div class="section" id="calendar">
+<hr class="rule-hair"><p class="topic">On the calendar</p><ul class="cal">
+<li><span class="when">Mon 14 Dec</span>G20 leaders&#x27; summit opens at Trump National Doral, Miami, through the 15th; Trump-Xi bilateral expected on the sidelines. No heads of international organisations invited.</li>
+<li><span class="when">Mon 14 Dec</span>Oracle reports fiscal Q2 2027 - the most leveraged large operator in the AI trade, and the week&#x27;s first verdict on whether the credit squeeze has reached operating numbers.</li>
+<li><span class="when">Tue 15 Dec</span>BIS interim final rule on quantum and semiconductor controls scheduled to publish in the Federal Register, effective on publication. Document 2026-25447, RIN 0694-AK17.</li>
+<li><span class="when">Tue 15 Dec</span>Brazil&#x27;s Supreme Federal Court virtual session on the Lei da Dosimetria (lei 15.402/26) closes, with six of ten votes cast for upholding it and no divergence recorded.</li>
+<li><span class="when">Tue 15 Dec</span>European Parliament plenary votes on its negotiating position on the 2035 combustion-engine phase-out. Ireland also tabled a fresh enlargement discussion for this date.</li>
+<li><span class="when">Wed 16 Dec</span>EU leaders meet for one day - ECB appointment decisions, dinner with Narendra Modi - and the Council tries again on the engine-ban position. The 17-18 December summit is cancelled.</li>
+<li><span class="when">16-17 Dec</span>ECB Governing Council monetary policy meeting, press conference on the 17th. The first euro-area decision since the Fed&#x27;s 9 December hike.</li>
+<li><span class="when">Wed 17 Dec</span>Micron reports, against guidance of $61.5bn revenue plus or minus $1.5bn and non-GAAP gross margin around 86.25%. The primary that settles DRAM and HBM contract pricing.</li>
+<li><span class="when">Fri 18 Dec</span>France&#x27;s 2027 finance bill and social security financing bill calendared for final adoption - including the state guarantee EDF&#x27;s 60% construction loan depends on.</li>
+<li><span class="when">Fri 1 Jan</span>Iran&#x27;s Persian Gulf Strait Authority ban takes effect: any vessel calling at an Israeli port on or after this date is barred from the Strait of Hormuz for 24 months. Lithuania takes the EU presidency.</li>
+<li><span class="when">Sun 10 Jan</span>The US-China trade truce expires. Trump has said we&#x27;ll extend it.</li>
+<li><span class="when">Wed 13 Jan</span>Priority Technology shareholders vote on the $8.05-a-share management buyout, 11am Eastern, virtual.</li>
+<li><span class="when">Thu 14 Jan</span>The BIS rule&#x27;s 30-day savings clause expires - shipments already en route to a port of export must complete by about this date.</li>
+<li><span class="when">Late Jan</span>EU leaders&#x27; rescheduled MFF talks, second half of January, date unfixed. Ukraine&#x27;s 45bn euro 2027 loan has no new date at all.</li>
+<li><span class="when">26-27 Jan</span>FOMC, the first meeting of 2027. BofA expects a hike here and another in March; Citi expects this to be the last.</li>
+<li><span class="when">Sat 13 Feb</span>Comments close on the BIS quantum and semiconductor rule, roughly 60 days after publication. Docket BIS-2026-0265.</li>
+</ul></div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://public-inspection.federalregister.gov/2026-25447.pdf" target="_blank" rel="noopener">BIS - Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (public inspection)</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve - FOMC statement, 9 December 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm" target="_blank" rel="noopener">Nvidia - Form 8-K, 7 December 2026 (Huang compensation)</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/" target="_blank" rel="noopener">Nvidia - Form 10-Q filing index, 9 December 2026</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/exhibit991-pricingpressrel.htm" target="_blank" rel="noopener">CoreWeave - pricing of $3.0bn offering (SEC Ex-99.1)</a></li>
+<li><a href="https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026" target="_blank" rel="noopener">Broadcom - Q4 and FY2026 results</a></li>
+<li><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/" target="_blank" rel="noopener">Micron - record FQ4 and FY2026 results, with FQ1 2027 guidance</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1653558/000121390026128438/ea0309852-04.htm" target="_blank" rel="noopener">Priority Technology Holdings - definitive proxy, 10 December 2026</a></li>
+<li><a href="https://www.verizon.com/about/news/verizon-acquires-fidium-array-digital-infrastructure-spectrum" target="_blank" rel="noopener">Verizon - acquisition of Fidium and Array Digital Infrastructure spectrum</a></li>
+<li><a href="https://www.gigaenergy.com/news/giga-energy-raises-465m" target="_blank" rel="noopener">Giga Energy - $465m financing</a></li>
+<li><a href="https://www.datacenterfrontier.com/press-releases/news/55424605/dcf-signal-capital-meets-reality-december-711-2026" target="_blank" rel="noopener">Data Center Frontier - DCF Signal, 7-11 December 2026</a></li>
+<li><a href="https://wchsnetwork.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/" target="_blank" rel="noopener">WCHS - Nscale&#x27;s construction pause, from Mason County to Wall Street</a></li>
+<li><a href="https://fortune.com/2026/12/12/ai-debt-boom-hyperscaler-bond-stock-offerings-fed-rate-hikes-credit-bust-contagion-circular-financing/" target="_blank" rel="noopener">Fortune - the AI debt boom meets the rate cycle</a></li>
+<li><a href="https://fortune.com/2026/12/12/fed-rate-hikes-stock-market-selloff-ai-consumer-spending-inflation-target-cuts/" target="_blank" rel="noopener">Fortune - Fed hikes, the selloff and the 2027 rate path</a></li>
+<li><a href="https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/" target="_blank" rel="noopener">Fortune - OpenAI launches GPT-6.3 Astra</a></li>
+<li><a href="https://fortune.com/2026/12/12/anthropic-daniela-amodei-nvidia-chips-china-jensen-huang/" target="_blank" rel="noopener">Fortune - Daniela Amodei on Nvidia, chips and China</a></li>
+<li><a href="https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/" target="_blank" rel="noopener">Fortune - Rivian&#x27;s RAP1 and the road to Level 4</a></li>
+<li><a href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/" target="_blank" rel="noopener">TechCrunch - Rogo hits $3.75bn</a></li>
+<li><a href="https://news.cgtn.com/news/2026-12-10/China-opposes-US-bills-targeting-chip-AI-and-computing-sectors-1SLDdH6GTNm/share_amp.html" target="_blank" rel="noopener">CGTN - China opposes US bills targeting chip, AI and computing sectors</a></li>
+<li><a href="https://theedgemalaysia.com/node/829102" target="_blank" rel="noopener">The Edge Malaysia - ASML warns of knock-on effects from US curbs</a></li>
+<li><a href="https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf" target="_blank" rel="noopener">NIST IR 8547 - Transition to Post-Quantum Cryptography Standards</a></li>
+<li><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Cryptography Incident Review Group - initial assessment of Anthropic&#x27;s lattice findings</a></li>
+<li><a href="https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels" target="_blank" rel="noopener">Copernicus - November 2026, first month on record above 2C</a></li>
+<li><a href="https://www.electrive.com/2026/12/10/eu-states-postpone-decision-on-relaxing-combustion-engine-phase-out/" target="_blank" rel="noopener">Electrive - EU states postpone the combustion-engine decision again</a></li>
+<li><a href="https://www.courtsofnz.govt.nz/assets/cases/2026/MR-2026-NZHC-3838.pdf" target="_blank" rel="noopener">Courts of New Zealand - media release, [2026] NZHC 3838</a></li>
+<li><a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/" target="_blank" rel="noopener">White House - H.R. 1520 signed into law</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00300.htm" target="_blank" rel="noopener">US Senate - roll call vote 300, cloture on H.R. 2913 (Ukraine)</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00298.htm" target="_blank" rel="noopener">US Senate - roll call vote 298, S.J.Res. 221 (Saudi 123 agreement)</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00302.htm" target="_blank" rel="noopener">US Senate - roll call vote 302, S.Res. 932 (Venezuela)</a></li>
+<li><a href="https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-S.Res_.-932.pdf" target="_blank" rel="noopener">White House - Statement of Administration Policy on S.Res. 932</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-americans-from-foreign-extremism/" target="_blank" rel="noopener">White House - Protecting Americans from Foreign Extremism</a></li>
+<li><a href="https://www.whitehouse.gov/briefings-statements/2026/12/national-security-presidential-memorandum-nspm-19/" target="_blank" rel="noopener">White House - NSPM-19 on cybersecurity in the era of super intelligence</a></li>
+<li><a href="https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2720_en.pdf" target="_blank" rel="noopener">European Commission - DiversifyEU package (IP/26/2720)</a></li>
+<li><a href="https://www.eurointegration.com.ua/eng/news/2026/12/10/7251838/" target="_blank" rel="noopener">European Pravda - Costa cancels the December summit</a></li>
+<li><a href="https://kyivindependent.com/eu-membership-path-for-ukraine-moldova-montenegro-delayed-by-flurry-of-bilateral-complaints/" target="_blank" rel="noopener">Kyiv Independent - enlargement delayed by bilateral complaints</a></li>
+<li><a href="https://euobserver.com/254146/next-ecb-chief-backs-joint-debt-for-eu-projects-tells-debt-laden-member-states-to-fix-their-own-finances/" target="_blank" rel="noopener">euobserver - next ECB chief backs joint debt for EU projects</a></li>
+<li><a href="https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee" target="_blank" rel="noopener">Public Senat - no CMP agreement, a new 49.3 in prospect</a></li>
+<li><a href="https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite" target="_blank" rel="noopener">LCP - Lecornu on the budget after the censure motions fail</a></li>
+<li><a href="https://www.edf.fr/sites/groupe/files/epresspack/15019/PR-EDF-EPR2-FID-12.2026.pdf" target="_blank" rel="noopener">EDF - final investment decision, Phase 1 of the EPR2 programme</a></li>
+<li><a href="https://jewishinsider.com/2026/12/gadi-eisenkot-yashar-israeli-government-knesset-confirmation-vote/" target="_blank" rel="noopener">Jewish Insider - Knesset approves the Eisenkot government</a></li>
+<li><a href="https://www.aljazeera.com/amp/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king" target="_blank" rel="noopener">Al Jazeera - Belgian government collapses as the king accepts the resignation</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog_entry/iran-threatens-ships-that-dock-in-israel-will-be-banned-from-hormuz-for-two-years/" target="_blank" rel="noopener">Times of Israel - Iran threatens a two-year Hormuz ban on ships docking in Israel</a></li>
+<li><a href="https://www.westhawaiitoday.com/2026/12/13/nation-world-news/trump-urges-zelenskyy-to-go-to-moscow-for-peace-talks/" target="_blank" rel="noopener">West Hawaii Today - Trump urges Zelenskyy to go to Moscow</a></li>
+<li><a href="https://www.thenationalnews.com/news/us/2026/12/03/imf-world-bank-un-and-others-not-invited-to-g20-summit/" target="_blank" rel="noopener">The National - IMF, World Bank and UN not invited to the G20</a></li>
+<li><a href="https://ee.stanford.edu/~hellman/publications/24.pdf" target="_blank" rel="noopener">Diffie and Hellman - New Directions in Cryptography (1976)</a></li>
+<li><a href="https://amturing.acm.org/award_winners/diffie_8371646.cfm" target="_blank" rel="noopener">ACM - 2015 A.M. Turing Award, Whitfield Diffie</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span></span>
+</div></div></body></html>
