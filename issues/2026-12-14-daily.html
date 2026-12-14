@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Monday, December 14, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Monday, December 14, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Israel&#x27;s new cabinet unanimously ordered a state commission of inquiry into 7 October, 1,164 days on and with its own prime minister&#x27;s tenure inside the terms of reference.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>OpenAI posts twelve AI-written maths manuscripts, including a claimed proof of the extended Riemann hypothesis</h2>
+<p class="field">What happened</p><p>OpenAI added twelve machine-generated mathematics manuscripts to its public <a href='https://github.com/openai/math'>openai/math repository</a> on 12 December. The set includes a roughly 150-page claimed proof of the extended Riemann hypothesis (the statement that for every number field, the nontrivial zeros of its Dedekind zeta function lie on the critical line), an explicit integer-triple bound for the abc conjecture, eight transcendence papers, and effective results for mixed Shimura varieties. <a href='https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/'>Unite.ai, working from the commit and the raw PDFs</a>, confirms the count and the contents. OpenAI says most of the results came from an unreleased internal model, each averaging about three hours of thinking compute. One outlet, <a href='https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/'>implicator.ai</a>, reports that an outside mathematician Lean-checked the proofs and that the Riemann and several abc versions passed. We could not corroborate that from any second source, including the mathematician's own channels, and print it as unconfirmed.</p>
+<p class="field">What it means</p><p>The interesting number is not twelve, it is three hours. If a result of this class can be produced for the compute cost of an afternoon, the bottleneck in mathematics moves from producing proofs to checking them, and there is no comparable machine for checking. A Lean file compiles the statement as written in Lean, which is not the same as the theorem a human would recognise. Several of these manuscripts also rest on other machine-generated manuscripts, some of them hundreds of pages long, so the verification debt compounds.</p>
+<p class="field">Watch next</p><p>Whether any named mathematician puts their own name to a verification, and whether the Clay Mathematics Institute responds.</p>
+</div>
+<div class="item">
+<h2>Azure Storage fails across nearly every region, takes a dozen services down with it, and recovers overnight</h2>
+<p class="field">What happened</p><p>Microsoft hit an Azure Storage failure starting around 17:30 UTC on 13 December, affecting a subset of storage infrastructure across multiple regions. By late evening <a href='https://tollbit.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267'>twelve downstream services were reported inaccessible</a>, among them Cosmos DB, SQL Database, Key Vault, Service Bus, Virtual Machines and Web Apps. Microsoft pointed at its host agent RDAgent, which it said was unexpectedly terminating or failing to start, reported indications of memory corruption, and suspected a recent software or configuration change. It halted deployments and validated a recovery procedure that did not require reboots. Microsoft said there was no sign of a cyber event. By 06:57 UTC on 14 December its <a href='https://azure.status.microsoft/en-us/status'>own status page</a> showed no active events and Storage healthy. The claim that every region except China was affected rests on one outlet.</p>
+<p class="field">What it means</p><p>Memory corruption in a host agent is the sort of fault that cannot be contained by region, which is why a service sold on geographic redundancy went down everywhere at once. Customers who paid for multi-region failover got nothing for it. That is the second time this year Microsoft has taken out its own control plane rather than a datacentre, and control-plane faults are precisely what an availability-zone architecture does not insure against.</p>
+<p class="field">Watch next</p><p>Microsoft&#x27;s post-incident review, usually published within two weeks, and whether it names the configuration change.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Beijing takes an ASML supplier off its export-control list, days after threatening countermeasures over the US chip bills</h2>
+<p class="field">What happened</p><p>China's commerce ministry removed the German firm Sindlhauser Materials, an ASML supplier, from its dual-use export control list with immediate effect, <a href='https://www.ajupress.com/view/20261214154110429'>according to a 14 December report</a>. The ministry said the company had taken steps to address the impact of the restrictions and had met its commitments; Chinese exporters may now apply to supply it with controlled goods. Sindlhauser and thirteen other EU companies were listed in July in retaliation for EU sanctions on Chinese firms. The move follows Xi Jinping meeting Chancellor Friedrich Merz on the margins of the G20 in Miami and calling for China and the EU to settle trade disputes through dialogue and consultation. It sits awkwardly beside Beijing's warning on 12 December of <a href='https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls'>countermeasures if the five US chip and AI bills are enacted</a>. We found only one carrier for the delisting.</p>
+<p class="field">What it means</p><p>Read the two together and the strategy is legible: punish Washington, court Brussels. Export-control listings are the cheapest reversible lever China has, and spending one on a German company the week it wants European help against American rules is not generosity, it is pricing. The cost to Beijing is close to zero; the signal to Berlin, in the middle of an argument about whether Europe follows US controls, is not.</p>
+<p class="field">Watch next</p><p>Whether any of the other thirteen listed EU companies come off, and whether Beijing says anything at all about the US quantum rule due to publish tomorrow.</p>
+</div>
+<div class="item">
+<h2>Korean reports put Samsung into Rebellions at a 5 trillion won valuation, and disagree about almost everything else</h2>
+<p class="field">What happened</p><p>Two Korean outlets report that Samsung Electronics is preparing an equity investment in the fabless AI-accelerator designer Rebellions at a valuation of about 5 trillion won. <a href='https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions'>Seoul Economic Daily, on 14 December</a>, puts it at 265.5 billion won, or about 200 million dollars, through the Samsung Catalyst Fund and describes it as that fund's first investment in a domestic company. <a href='https://www.koreajoongangdaily.com/korea/samsung-electronics-reportedly-weighing-investment-in-fabless-firm-rebellions/13020367'>Yonhap, a day earlier</a>, puts it near 300 billion won, about 226 million dollars, and routes it through a US subsidiary. Both cite unnamed market sources. <a href='https://rebellions.ai/newsroom/'>Rebellions' newsroom</a> carries nothing since September; Samsung has not commented. Neither company has confirmed anything on the record, and the reports disagree on amount, vehicle and date. Treat it as unconfirmed.</p>
+<p class="field">What it means</p><p>If the 5 trillion won figure is right, it is a 47 percent markup on the 3.4 trillion won Rebellions was worth in March, in nine months and without a product cycle in between. The logic is less about the chip than the fab: Samsung needs domestic foundry and memory demand it controls, and owning a slice of the designer is the cheapest way to guarantee some. That two outlets cannot agree on the amount or the entity suggests nothing is signed.</p>
+<p class="field">Watch next</p><p>A filing or a newsroom post from either side, which is the only thing that turns this into news.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>BP leaves the UK North Sea after six decades, selling to Serica Energy for up to 3.6 billion dollars</h2>
+<p class="field">What happened</p><p>BP agreed to sell its UK North Sea oil and gas business to Serica Energy for <a href='https://live.euronext.com/en/financial-news/bp-sells-uk-oil-and-gas-fields-serica-36-billion'>up to 3.6 billion dollars</a>: about 2.45 billion upfront and up to 1.15 billion in contingent payments tied to future production. Four producing assets transfer, the ETAP hub in the Central North Sea plus Glen Lyon, Clair and Clair Ridge west of Shetland. The business was roughly 5 percent of BP's output last year, about 117,000 barrels of oil equivalent a day out of 2.3 million. Serica expects its own production to reach 65,000 boepd by the end of 2026 and will fund the cash with debt and an equity raise of about 441 million dollars. Chief executive Chris Cox called it immediately and materially accretive. BP's Meg O'Neill, chief executive since April, told <a href='https://www.worldoil.com/news/2026/12/13/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/'>World Oil</a> that within BP's global portfolio today, the business does not compete for capital.</p>
+<p class="field">What it means</p><p>That last phrase is the whole deal. The North Sea is a mature, high-cost, high-tax basin, and BP under O&#x27;Neill is concentrating capital where a barrel is cheaper to lift. The same assets that cannot clear BP&#x27;s hurdle rate are transformative for a company a fraction of its size, which is why basins like this end their lives in the hands of specialists. For the UK it means the majors are now essentially gone from its own waters.</p>
+<p class="field">Watch next</p><p>Serica&#x27;s equity raise and the completion timetable, neither of which the announcement specified.</p>
+</div>
+<div class="item">
+<h2>Washington says Vietnam will zero its tariffs on all US industrial goods, with the deal to be signed at the G20</h2>
+<p class="field">What happened</p><p>Trade Representative Jamieson Greer said Vietnam will cut tariffs on all US industrial goods to zero and bring almost all agricultural tariffs to zero under a comprehensive agreement due for signature at the Doral G20, <a href='https://technode.global/2026/12/14/us-vietnam-to-sign-trade-deal-zero-tariffs-on-us-industrial-goods-ustr/'>according to a post he published over the weekend</a>. He called it a great new market for the United States. The text has not been published and Hanoi has not confirmed the terms, so this is one government's description of an unsigned deal. Over January to November, Vietnam's trade with China ran to 330.6 billion dollars against 200.4 billion with the US, and its imports from China grew faster, up 43.1 percent, than its exports to America, up 29 percent.</p>
+<p class="field">What it means</p><p>Zeroing Vietnamese industrial tariffs is worth less than it sounds, because they were already low and American industrial exports to Vietnam are small. The real question the deal does not touch is transshipment: Vietnam buys more from China than it sells to the US, and the gap is widening. A tariff schedule does nothing about where the inputs come from, and the rules of origin are the part of the text nobody has seen.</p>
+<p class="field">Watch next</p><p>Publication of the agreed text, and whether it contains rules-of-origin or transshipment provisions.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">Nothing. This is a documented negative, not a shrug: TechCrunch&#x27;s output across 13 and 14 December carries no funding, acquisition or launch news at all, and two separate funding searches returned only the aggregator tier. The last genuine rounds all predate this window. A Monday-morning brief that invents a startups section on a day like this is padding.</p>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Judge orders East Potomac golf operations restored, rejecting the argument that a court cannot tell the Park Service how to run a course</h2>
+<p class="field">What happened</p><p>US District Judge Ana Reyes ruled on 12 December that the government must keep the East Potomac Park golf course and surrounding parkland open indefinitely and restore golf operations, a setback to a redevelopment championed by President Trump. <a href='https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/'>Time, reporting the order on 13 December</a>, quotes her rejecting the administration's position that a court cannot direct how the National Park Service operates a facility: the Court prescribes the end, not the means, and how the Government keeps the Course open is for NPS, not the Court. She also disputed the government's account that tree removal at the site was unrelated to the project. Two hard dates follow: the parties must identify the course operator in a joint report by 23 December, and golf operations must be running again by 15 January 2027. The quotes are Time's rendering of the opinion; the docket itself remains unreachable to us.</p>
+<p class="field">What it means</p><p>The end-not-the-means line is the part that travels. It is a standard answer to the standard objection that specific relief against an agency is judicial management, and it leaves the government with the obligation and the discretion at once, which is the hardest version to appeal. The 15 January deadline is the real constraint: an operator has to be found and a course reopened in a month, over a holiday, and nobody has said who that operator is.</p>
+<p class="field">Watch next</p><p>The joint report on 23 December, and whether the government appeals before it.</p>
+</div>
+<div class="item">
+<h2>The Section 301 tariff schedule enters its comment window, and Norway&#x27;s omission turns out to be deliberate</h2>
+<p class="field">What happened</p><p>The tariff calendar for January comes out of USTR's <a href='https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural'>25 November determinations</a> in the structural excess capacity investigations. USTR ruled in 14 of 16 cases and proposed additional rates from 15 percent for the EU, Japan, Korea, Switzerland and Taiwan, through 18 percent for Bangladesh, Cambodia, Indonesia, Malaysia and Thailand, to 20 percent for China and Singapore, 25 percent for India and 35 percent for Vietnam. Written comments are due 5 January 2027 and hearings are set for 25 January. The two economies left without a determination are Norway and Mexico. Norway has been asking since April for USTR to refrain from affirmative findings, <a href='https://www.regjeringen.no/en/topics/business-and-industry/trade-policy/ud_innsikt/handel/id3162742/'>strongly rejecting the allegations</a> in the initiation notice. We have carried the Norway question as open for four runs; the answer is that it is still open on purpose.</p>
+<p class="field">What it means</p><p>Note the arithmetic problem sitting next to the Vietnam story above. The same administration proposing a 35 percent additional rate on Vietnam is signing a market-access agreement with it today. Both can be true and the second does not cancel the first, but a reader is entitled to ask which instrument is the policy. The comment window is where that gets argued, and 5 January is a short holiday fuse.</p>
+<p class="field">Watch next</p><p>Comments due 5 January, hearings 25 January, and whether Norway or Mexico is determined before either.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Iran says five tankers hit mines in Hormuz. CENTCOM says it is false.</h2>
+<p class="field">What happened</p><p>The IRGC navy said five commercial vessels struck naval mines on Sunday in the Strait of Hormuz, a count that rose from three during the day. CENTCOM <a href='https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz'>denied it flatly</a>: no ship has ever hit a mine in the recognised lanes, US forces cleared them earlier this year, they remain clear, and the claim is false. Neither account is verified and each is a party describing its own operations; no shipowner, flag state or insurer has corroborated either. It also claimed a strike on a US drone centre in Kuwait, <a href='https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836'>unendorsed by either government</a>.</p>
+<p class="field">What it means</p><p>Watch the insurance market, not the statements: war-risk premiums are set by the only party with money at stake and no stake in the narrative, and settle this faster than either government will. Multiple carriers are not corroboration; every outlet is relaying the same two statements.</p>
+<p class="field">Watch next</p><p>War-risk premiums, and any owner confirmation of damage to a named vessel.</p>
+</div>
+<div class="item">
+<h2>Israel&#x27;s cabinet unanimously orders a state inquiry into 7 October, 1,164 days on</h2>
+<p class="field">What happened</p><p>At its first regular meeting, the coalition sworn in last week unanimously approved a state commission of inquiry into the 7 October 2023 attack and the years before it, <a href='https://www.ynetnews.com/article/hk500jnalmg'>Ynet reports</a>, with <a href='https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry'>the Times of Israel</a> agreeing. The remit runs from the end of Operation Protective Edge in August 2014 to 26 January 2026. Supreme Court President Isaac Amit appoints its chair and five members, and it can name individuals and institutions. No deadline is set. It comes 1,164 days after the attack; the previous government declined to appoint one.</p>
+<p class="field">What it means</p><p>The 2014 start date is what matters: it puts Gadi Eisenkot&#x27;s own tenure as chief of staff inside the terms of reference, and he is the prime minister who approved it. A state commission is the strongest instrument Israeli law offers, and the court appoints it.</p>
+<p class="field">Watch next</p><p>Amit&#x27;s appointment of the chair, and whether a reporting deadline is set.</p>
+</div>
+<div class="item">
+<h2>France&#x27;s Greens ratify backing Melenchon for 2027, at the cost of two senior figures</h2>
+<p class="field">What happened</p><p>Members of Les Ecologistes ratified the party's 30 November accord with La France insoumise, ending their own presidential candidacy and committing them to campaign for Jean-Luc Melenchon. <a href='https://lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise'>The party's own statement</a> puts it at 67 percent of votes cast on a record 75 percent turnout, with no ballot count published. The accord reserves the Greens 95 constituencies in any snap legislative election and a place in an LFI government. Jeremie Iordanoff and Yannick Jadot both <a href='https://www.publicsenat.fr/actualites/politique/apres-la-main-tendue-de-tondelier-a-melenchon-yannick-jadot-annonce-quitter-les-ecologistes'>quit on 19 November</a>, when Marine Tondelier first opened the door; Jadot called it a trahison.</p>
+<p class="field">What it means</p><p>Hold on to the 67 percent: a third of a record turnout said no. Tondelier has traded an independent candidacy for 95 seats and a hypothetical cabinet, a good trade if Melenchon wins and worthless if not. France is a weekly beat, so the full version keeps for Sunday.</p>
+<p class="field">Watch next</p><p>Whether more elected Greens leave, and how the 95 seats are allocated.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://github.com/openai/math" target="_blank" rel="noopener">openai/math repository (GitHub)</a></li>
+<li><a href="https://www.unite.ai/openai-adds-12-manuscripts-claiming-riemann-and-abc-proofs/" target="_blank" rel="noopener">Unite.ai - OpenAI adds 12 manuscripts claiming Riemann and abc proofs</a></li>
+<li><a href="https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/" target="_blank" rel="noopener">implicator.ai - OpenAI releases twelve manuscripts (single-outlet on the Lean check)</a></li>
+<li><a href="https://azure.status.microsoft/en-us/status" target="_blank" rel="noopener">Microsoft Azure - service status (primary)</a></li>
+<li><a href="https://tollbit.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267" target="_blank" rel="noopener">The Register - Azure Storage and a dozen downstream services</a></li>
+<li><a href="https://www.ajupress.com/view/20261214154110429" target="_blank" rel="noopener">AJU Press - China removes Sindlhauser Materials from dual-use control list</a></li>
+<li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls" target="_blank" rel="noopener">The Star - China threatens countermeasures over US tech controls</a></li>
+<li><a href="https://public-inspection.federalregister.gov/2026-25447.pdf" target="_blank" rel="noopener">BIS interim final rule, document 2026-25447 (public inspection PDF, primary)</a></li>
+<li><a href="https://en.sedaily.com/finance/2026/12/14/samsung-to-invest-2655-billion-won-in-rebellions" target="_blank" rel="noopener">Seoul Economic Daily - Samsung to invest 265.5bn won in Rebellions</a></li>
+<li><a href="https://www.koreajoongangdaily.com/korea/samsung-electronics-reportedly-weighing-investment-in-fabless-firm-rebellions/13020367" target="_blank" rel="noopener">Korea JoongAng Daily - Samsung reportedly weighing Rebellions investment</a></li>
+<li><a href="https://rebellions.ai/newsroom/" target="_blank" rel="noopener">Rebellions - newsroom (primary, no December posting)</a></li>
+<li><a href="https://live.euronext.com/en/financial-news/bp-sells-uk-oil-and-gas-fields-serica-36-billion" target="_blank" rel="noopener">Euronext - BP sells UK oil and gas fields to Serica for 3.6bn</a></li>
+<li><a href="https://www.worldoil.com/news/2026/12/13/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/" target="_blank" rel="noopener">World Oil - BP to sell North Sea business to Serica Energy</a></li>
+<li><a href="https://www.bp.com/about-us/our-organization/global-leadership-team/meg-oneill" target="_blank" rel="noopener">bp - global leadership, Meg O&#x27;Neill (primary)</a></li>
+<li><a href="https://technode.global/2026/12/14/us-vietnam-to-sign-trade-deal-zero-tariffs-on-us-industrial-goods-ustr/" target="_blank" rel="noopener">TNGlobal - US and Vietnam to sign trade deal, zero tariffs on US industrial goods</a></li>
+<li><a href="https://time.com/article/2026/12/13/judge-blocks-trump-s-plans-for-d-c-golf-course-orders-operations-restored/" target="_blank" rel="noopener">Time - Judge orders East Potomac golf operations restored</a></li>
+<li><a href="https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural" target="_blank" rel="noopener">USTR - determinations in 14 Section 301 structural excess capacity investigations (primary)</a></li>
+<li><a href="https://www.regjeringen.no/en/topics/business-and-industry/trade-policy/ud_innsikt/handel/id3162742/" target="_blank" rel="noopener">Government of Norway - trade policy, Section 301 (primary)</a></li>
+<li><a href="https://english.alarabiya.net/News/middle-east/2026/12/14/us-denies-any-ships-hit-after-iran-claims-mines-hit-five-tankers-in-strait-of-hormuz" target="_blank" rel="noopener">Al Arabiya - US denies any ships hit after Iran claims mines hit five tankers</a></li>
+<li><a href="https://www.aa.com.tr/en/world/morning-briefing-dec-14-2026/4157836" target="_blank" rel="noopener">Anadolu - morning briefing, 14 December 2026</a></li>
+<li><a href="https://www.ynetnews.com/article/hk500jnalmg" target="_blank" rel="noopener">Ynet - cabinet approves October 7 state commission of inquiry</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog_entry/in-landmark-move-eisenkot-cabinet-unanimously-approves-establishment-of-oct-7-state-inquiry" target="_blank" rel="noopener">Times of Israel - Eisenkot cabinet unanimously approves Oct 7 state inquiry</a></li>
+<li><a href="https://lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-de-coalition-avec-la-france-insoumise" target="_blank" rel="noopener">Les Ecologistes - members approve the coalition agreement with LFI (primary)</a></li>
+<li><a href="https://www.publicsenat.fr/actualites/politique/apres-la-main-tendue-de-tondelier-a-melenchon-yannick-jadot-annonce-quitter-les-ecologistes" target="_blank" rel="noopener">Public Senat - Jadot announces he is leaving Les Ecologistes</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">Senate - roll call vote menu, 119th Congress 2nd session (primary, no votes 12-14 Dec)</a></li>
+<li><a href="https://www.govinfo.gov/bulkdata/PLAW/119/public?r=2" target="_blank" rel="noopener">GovInfo - PLAW 119 bulkdata (primary, public law number still unassigned)</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-14-daily.pdf">PDF</a></span>
+</div></div></body></html>
