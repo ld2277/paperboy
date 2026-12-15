@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-15",
+  "kind": "daily",
+  "dateline": "Tuesday, December 15, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-15-daily.html",
+  "pdf": "pdf/2026-12-15-daily.pdf",
+  "standfirst": "Washington's quantum export rule took effect this morning, and Oracle's shrinking AI backlog showed what the last one already cost."
+ },
+ {
   "date": "2026-12-14",
   "kind": "daily",
   "dateline": "Monday, December 14, 2026",
