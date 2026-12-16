@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Wednesday, December 16, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Wednesday, December 16, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The Dow gave up its entire year on Tuesday and Nvidia closed roughly halved from its October peak, while Washington and Beijing spent the day sending opposite signals about who may buy American chips.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Allstate says the outage was an AI-driven attack, and files it as a non-event</h2>
+<p class="field">What happened</p><p>Allstate <a href='https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611'>filed an 8-K on 15 December</a> saying that beginning 18 November it identified periods of suspicious activity in its technology environment, which the company now believes were artificial intelligence-driven cyberattacks. Applications went offline and access to some systems was suspended, disrupting customer service, agent support and new business sales for weeks. The filing sits under Item 8.01, Other Events, not Item 1.05, the SEC heading for material cybersecurity incidents, and says Allstate does not believe the incident is reasonably likely to have a material impact on its financial condition or results.</p>
+<p class="field">What it means</p><p>The item number is the disclosure. Filing under 8.01, a month after the fact, is a company saying the thing was not material while its own investigation is still open. No attacker is named and no independent forensics back the AI attribution: it is Allstate&#x27;s hedged belief, not a finding.</p>
+<p class="field">Watch next</p><p>Whether February&#x27;s 10-K upgrades the incident, and whether the SEC asks why Item 1.05 was not used.</p>
+</div>
+<div class="item">
+<h2>Australia&#x27;s breach wave gets blamed on AI, and the evidence does not follow</h2>
+<p class="field">What happened</p><p>A seventh day of Australia's breach wave <a href='https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869510'>brought in Origin Energy</a>, investigating an attack on its 1Bill subsidiary. Woolworths has lost about A$180m in sales, roughly A$140m of it in Australian Food. Data on 5 million Australia Post customers and 335,000 current and former staff has been offered for sale online, and Monash IVF holds an interim New South Wales Supreme Court injunction against further publication of leaked patient records. Anthony Albanese used the G20 to lobby the heads of OpenAI, Anthropic and Google.</p>
+<p class="field">What it means</p><p>The AI framing is the coverage's, not the record's. Sam Altman said there is no evidence linking OpenAI models to the Australian incidents, and Australia's signals chief attributes the wave to hundreds of ordinary criminal actors. One academic <a href='https://www.sbs.com.au/news/article/australia-global-cyber-attacks-security-vulnerabilities/q3rbvgsrf'>told SBS</a> that executives are using AI as cover for decades of under-investment.</p>
+<p class="field">Watch next</p><p>Formal attribution from the Australian Signals Directorate, still to come, and Woolworths&#x27; next trading update.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Nvidia is said to have stopped selling China the chips it is allowed to sell</h2>
+<p class="field">What happened</p><p>Reuters reported on 15 December, citing two people familiar with the matter, that Nvidia has <a href='https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/'>halted shipments to China</a> of four AI chips that comply with current US export rules, among them the L20, RTX Pro 5000 and RTX Pro 6000D. It also cancelled December shipments of the RTX Pro 5500, partly because its compute would breach export limits. ByteDance, Alibaba and Tencent ordered more than three million RTX Pro 5500 cards in October, worth over $35bn at list price. Nvidia did not respond to requests for comment.</p>
+<p class="field">What it means</p><p>If accurate, Nvidia is declining legal revenue, which points at something other than the rules: Washington's posture, Beijing's procurement guidance, or its own exposure. Note what is not established. The Justice Department's chip-smuggling case concerns Megaspeed and a charged executive, and the Attorney General <a href='https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas'>has said there is no evidence</a> of a crime by Nvidia or Jensen Huang.</p>
+<p class="field">Watch next</p><p>A second independent carrier, or an Nvidia filing. One wire is still one source.</p>
+</div>
+<div class="item">
+<h2>Beijing says Trump offered more chips. Washington has said nothing at all.</h2>
+<p class="field">What happened</p><p>China's foreign ministry <a href='https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html'>readout of the dinner</a> Trump hosted for Xi Jinping at Doral on the evening of 15 December says Trump indicated the United States is willing to export more chips to China, and that both sides agreed to cooperate in the chip field. The same readout has Trump saying US policy on Taiwan has not changed and that Washington does not support the views and actions of the leader of the Taiwan region. The White House has published no readout and has neither confirmed nor denied the chip passage.</p>
+<p class="field">What it means</p><p>This is one party's account of a closed dinner, and the Chinese text carries no quotation marks at all: every line, Trump's included, is indirect speech. Korean equities <a href='https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports'>traded off it anyway</a> on Wednesday. Read the chip line as a negotiating position placed on the record, not as policy.</p>
+<p class="field">Watch next</p><p>A US readout, or movement at Commerce on licences. Micron reports first-quarter results on 17 December.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>The Dow has given back all of 2026</h2>
+<p class="field">What happened</p><p>Tuesday's close wiped out the Dow's year. It <a href='https://mymotherlode.com/news/national/11393003/how-major-us-stock-indexes-fared-tuesday-12-15-2026.html'>finished at 47,713.51</a>, down 786.04 or 1.6%, against a 31 December 2025 close of 48,063.29, leaving it <a href='https://www.slickcharts.com/dowjones/returns'>0.73% below where it started</a>. The S&P 500 closed at 6,893.46, down 1.3%, and the Nasdaq composite at 23,106.43, down 0.9%. Nvidia fell 3.59% to $119.18, about 51% below its October intraday peak of $243.37. AMD rose 1.78% and Broadcom 0.53%, so this was less a semiconductor selloff than an Nvidia one.</p>
+<p class="field">What it means</p><p>Credit moved with it: US high-yield spreads widened four basis points to 382, a new cycle high, while the two-year yield fell below 4.68% and the ten-year to just under 4.84%. Falling yields with widening spreads is the shape of a growth scare, not a rate story. There is no Fed meeting this week.</p>
+<p class="field">Watch next</p><p>Micron&#x27;s results on 17 December, the first large chip print since the drawdown began.</p>
+</div>
+<div class="item">
+<h2>Asia bounced on the chip remark; the dollar kept climbing</h2>
+<p class="field">What happened</p><p>Korea reversed on Wednesday. The Kospi opened down 2.53% at 4,883.31, dipped below 4,900, then turned positive late morning and <a href='https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports'>stood at 5,042.71</a>, up 0.65% intraday by half past one in Seoul. Samsung Electronics recovered to 173,400 won, up 0.99%, and SK hynix to 1,180,000 won, up 2.16%. The Nikkei pared most of its early losses while the Hang Seng stayed under pressure near an eight-month low. The <a href='https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026'>dollar touched a fresh twenty-month high</a> and gold slipped 0.5% to $3,680.</p>
+<p class="field">What it means</p><p>A market pricing off one government&#x27;s account of a private dinner is a market short of information. The dollar is the more durable signal: a twenty-month high alongside a near-15% fall in gold this year suggests money leaving the inflation hedge for cash rather than rotating into risk.</p>
+<p class="field">Watch next</p><p>Whether the US open follows Asia. Options implied a 1.15% move in the S&amp;P on the day.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Halter&#x27;s cattle collars are now worth $5.3bn</h2>
+<p class="field">What happened</p><p>Halter, a New Zealand company making solar-powered collars that fence cattle with sound and vibration instead of wire, <a href='https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/'>raised a $255m Series F</a> at a $5.3bn post-money valuation on 15 December. Blackbird led, with Iconiq and DST Global new and Skip Capital, Bond, Founders Fund and Icehouse Ventures alongside. The valuation path is the story: $1bn at the Series D in June last year, $2bn at the Series E in March, $5.3bn now. Halter says it has sold 2.5 million collars, up from one million in January, more than 700,000 in the United States.</p>
+<p class="field">What it means</p><p>A 165% mark-up in nine months on a physical product with a subscription attached says the AI-adjacent trade has started hunting for places to stand that are not inference. Halter discloses no revenue; the roughly $180m annual figure in circulation is a reporter&#x27;s arithmetic, not a company number.</p>
+<p class="field">Watch next</p><p>US herd economics into 2027, and whether a rival emerges at anything like this price.</p>
+</div>
+<div class="item">
+<h2>Goodfire raises $200m to read models&#x27; minds</h2>
+<p class="field">What happened</p><p>Goodfire, an interpretability lab and one of the external auditors OpenAI uses for safety testing, <a href='https://www.goodfire.com/blog/our-series-c'>announced a $200m Series C</a> led by NEA on 15 December. Battery Ventures, Sound Ventures and Zanbato are new; Lightspeed, Menlo Ventures, B Capital, Salesforce Ventures and South Park Commons return. Chief executive Eric Ho wrote that, assuming the research keeps going well, solving interpretability will let the company monitor for undesired behaviour. The company's own post names no valuation; the widely reported $2.1bn traces to Semafor and is not disclosed.</p>
+<p class="field">What it means</p><p>Ten months after a $150m Series B at $1.25bn, the market is paying up for the ability to inspect a model rather than build one. That is a wager that regulation and enterprise procurement will eventually require it, which is a wager on rules that do not yet exist.</p>
+<p class="field">Watch next</p><p>Whether any frontier lab commits to third-party interpretability audits as a condition of release.</p>
+</div>
+<div class="item">
+<h2>Capital concentrates while headcount comes down</h2>
+<p class="field">What happened</p><p>Vanta cut 16% of staff on 15 December, its chief executive citing sluggishness at scale rather than demand. The same day Sequoia <a href='https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/'>raised a large vehicle dedicated solely to Stripe</a>, which shows no sign of going public, and three former Sequoia investors <a href='https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/'>closed a $335m fund</a> to make about twenty bets on Indian founders. Freebuff raised $15m on the proposition that advertising can pay for free AI tools.</p>
+<p class="field">What it means</p><p>The day&#x27;s pattern is capital concentrating into fewer, larger, later positions while operating companies trim. A Stripe-only fund is an admission that the exit is not coming soon and that late-stage secondaries have become the product. A 16% cut at a company nobody calls distressed is now unremarkable.</p>
+<p class="field">Watch next</p><p>Whether other 2021-vintage software companies follow Vanta, and any pricing on a Stripe tender.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The defence bill loses a second procedural vote in a week</h2>
+<p class="field">What happened</p><p>The rule for the $1.15 trillion defence authorisation, H. Res. 1699, <a href='https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak'>failed on the House floor 212-216</a> on 15 December, with Thomas Massie, Tim Burchett, Warren Davidson and Victoria Spartz joining every Democrat. Leadership <a href='https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html'>held the vote open for roughly fifty minutes</a>; Brecheen, Luna, Roy and Boebert flipped after talking to Speaker Johnson, Burchett did not. The companion FISA rule, H. Res. 1700, was pulled before debate once the Freedom Caucus said it would oppose it. An earlier FISA rule failed 197-224 on 10 December.</p>
+<p class="field">What it means</p><p>Authorisations lapse on 31 December and the 119th Congress ends on 3 January, leaving under a fortnight to pass a bill that has been enacted every year for sixty-five. Johnson has told members they may be recalled during the break on 72 hours&#x27; notice. Some are openly discussing January, when Democrats hold both chambers.</p>
+<p class="field">Watch next</p><p>A third rule, or the farm bill as a vehicle: the Senate <a href='https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm'>cleared cloture on H.R. 11270, 83-6</a>.</p>
+</div>
+<div class="item">
+<h2>The D.C. Circuit throws out the union challenges without reaching the merits</h2>
+<p class="field">What happened</p><p>A 2-1 D.C. Circuit panel <a href='https://media.cadc.uscourts.gov/opinions/docs/2026/12/25-5157-2208419.pdf'>vacated three preliminary injunctions</a> against Executive Order 14251, which excludes large parts of the federal workforce from labour-management relations programmes, and sent the cases back with instructions to dismiss. Judge Neomi Rao, joined by Senior Judge Douglas Ginsburg, held that district courts have no jurisdiction and that the unions must first petition the Federal Labor Relations Authority. The panel expressly declined to say whether the order is lawful. Judge Brad Garcia dissented, calling the administrative routes dead ends.</p>
+<p class="field">What it means</p><p>A jurisdictional ruling with the force of a merits one: an order <a href='https://www.govexec.com/workforce/2026/12/dc-circuit-unions-trump-eo-challenges-flra/417811/'>reaching roughly two-thirds of the federal workforce</a> now operates while the challenge restarts at an agency the President staffs. It also splits with the Ninth Circuit, which went the other way this year, which is how cases reach the Supreme Court.</p>
+<p class="field">Watch next</p><p>A rehearing petition from NTEU, already promised, then a petition for certiorari.</p>
+</div>
+<div class="item">
+<h2>Twenty-four attorneys general sue to stop sports prediction markets</h2>
+<p class="field">What happened</p><p>A bipartisan group of 24 state attorneys general <a href='https://www.wispolitics.com/2026/dept-of-justice-attorney-general-kaul-files-lawsuit-to-uphold-states-gambling-laws/'>announced on 15 December</a> that it has sued the Commodity Futures Trading Commission and its chairman Michael Selig over the rule clearing sports event contracts to trade on CFTC-regulated exchanges. The <a href='https://www.wisdoj.gov/PressReleases/complaint-cftc.pdf'>complaint, filed in the Southern District of Ohio</a> on 14 December, argues the agency has no authority under the Commodity Exchange Act, never weighed the effect on state gambling law, and acted without a quorum. The rule published on 9 December and takes effect on 8 February.</p>
+<p class="field">What it means</p><p>This is a preemption fight dressed as an administrative one. If a financial regulator can license sports betting nationwide by calling it a derivative, state gambling regimes become advisory. Of the three arguments the quorum point is the weakest and the failure to weigh state law the strongest.</p>
+<p class="field">Watch next</p><p>Whether the court enjoins the rule before it takes effect on 8 February.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Brazil&#x27;s Supreme Court upholds the sentencing law, 8-2</h2>
+<p class="field">What happened</p><p>The Supreme Federal Court finished its virtual session on the night of Tuesday 15 December and <a href='https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/'>upheld the Lei da Dosimetria by eight votes to two</a>, opening the way to recalculate sentences for those convicted over the 8 January 2023 attack on Brasilia. Moraes was rapporteur; Dino and Mendonca followed with reservations; Fux and Fachin partially diverged rather than voting against. Fachin would have kept the old progression thresholds for crimes involving violence against the democratic order; Fux <a href='https://revistaforum.com.br/politica/dosimetria-fux-anistia-bolsonaro'>argued the law cannot bar amnesty</a> or pardon for political crimes.</p>
+<p class="field">What it means</p><p>The ruling reaches more than 450 people, some 455 counting Bolsonaro himself, whose 27-year sentence is now reducible but not automatically: the reduction excludes leaders and financiers, and Moraes recalculates case by case. Projections of the new figures are circulating without sources and should be ignored until the acordao is published.</p>
+<p class="field">Watch next</p><p>Publication of the acordao, which fixes the official result, and then the first recalculations.</p>
+</div>
+<div class="item">
+<h2>Russia and Ukraine begin the war&#x27;s largest prisoner exchange</h2>
+<p class="field">What happened</p><p>The first stage of a 1,000-prisoner exchange, 500 from each side, was <a href='https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war'>carried out in Belarus</a>, in the Homel region, on Tuesday and Wednesday. It is the largest since February 2022. The United States and the United Arab Emirates mediated, following November talks in Abu Dhabi and a Trump-Putin call last week; Trump has said the arrangement will eventually return 3,404 prisoners in all. Separately, Russia's defence ministry said on Monday its forces would observe three 48-hour ceasefires over Christmas and New Year.</p>
+<p class="field">What it means</p><p>Both the location and the counts come from the parties themselves and from Belarusian state media, so treat the numbers as claims. Prisoner exchanges are the one thing these two governments reliably complete, which makes them a poor proxy for progress on anything else. The ceasefires are unilateral announcements with no verification attached.</p>
+<p class="field">Watch next</p><p>Final numbers, due Wednesday, and whether the announced ceasefires hold on the ground.</p>
+</div>
+<div class="item">
+<h2>Spain jails a former interior minister for twelve years</h2>
+<p class="field">What happened</p><p>The Audiencia Nacional <a href='https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case'>sentenced Jorge Fernandez Diaz</a>, interior minister under Mariano Rajoy from 2011 to 2016, to twelve years and three months on Tuesday over Operation Kitchen, the covert 2013 effort to seize evidence from the People's Party's former treasurer Luis Barcenas. His deputy Francisco Martinez received the same term; three police commissioners and the Barcenas family driver got shorter sentences. The court found a phone-copying operation run from a Madrid cafe in October 2013 and concealed from investigators to stop the Gurtel corruption case reaching party figures.</p>
+<p class="field">What it means</p><p>The timing is the point. The People&#x27;s Party returns to power within weeks after winning last month&#x27;s snap election, and a court has just found that the last PP interior ministry turned the state&#x27;s machinery on a witness. Only one outlet we could reach has carried this; the sentence is appealable and not final.</p>
+<p class="field">Watch next</p><p>The Supreme Court appeal, and whether the incoming government is asked about the case before taking office.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.allstateinvestors.com/static-files/adece2eb-83a9-46ea-a7ce-9584d8b49611" target="_blank" rel="noopener">Allstate Corporation - Form 8-K, 15 December 2026</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener">TechCrunch - Allstate admits outage was AI-driven cyberattacks</a></li>
+<li><a href="https://www.sbs.com.au/news/article/australia-global-cyber-attacks-security-vulnerabilities/q3rbvgsrf" target="_blank" rel="noopener">SBS News - Australia, global cyber attacks and security vulnerabilities</a></li>
+<li><a href="https://www.taipeitimes.com/News/world/archives/2026/12/15/2003869510" target="_blank" rel="noopener">Taipei Times - Australian breach wave (Bloomberg)</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank" rel="noopener">TechCrunch - Nvidia reportedly pauses AI chip shipments to China</a></li>
+<li><a href="https://thenextweb.com/news/huang-house-intelligence-briefing-nvidia-board-subpoenas" target="_blank" rel="noopener">The Next Web - Huang, House Intelligence briefing and Nvidia board</a></li>
+<li><a href="https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html" target="_blank" rel="noopener">Chinese Ministry of Foreign Affairs - readout of the Doral dinner</a></li>
+<li><a href="https://abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932" target="_blank" rel="noopener">ABC News Australia - Trump willing to export more chips to China</a></li>
+<li><a href="https://en.sedaily.com/market/2026/12/16/kospi-reclaims-5040-after-trump-signals-wider-chip-exports" target="_blank" rel="noopener">Seoul Economic Daily - Kospi reclaims 5,040</a></li>
+<li><a href="https://mymotherlode.com/news/national/11393003/how-major-us-stock-indexes-fared-tuesday-12-15-2026.html" target="_blank" rel="noopener">Associated Press - How major US stock indexes fared, Tuesday 15 December</a></li>
+<li><a href="https://www.slickcharts.com/dowjones/returns" target="_blank" rel="noopener">Slickcharts - Dow Jones annual returns</a></li>
+<li><a href="https://www.home.saxo/content/articles/macro/market-quick-take---asian-tech-stocks-try-to-lift-the-mood---16-december-2026-16122026" target="_blank" rel="noopener">Saxo - Market Quick Take, 16 December 2026</a></li>
+<li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/" target="_blank" rel="noopener">The Motley Fool - stock market today, 15 December</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/" target="_blank" rel="noopener">TechCrunch - Halter valued at $5.3bn</a></li>
+<li><a href="https://www.goodfire.com/blog/our-series-c" target="_blank" rel="noopener">Goodfire - our Series C</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" target="_blank" rel="noopener">TechCrunch - Goodfire raises $200m</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/" target="_blank" rel="noopener">TechCrunch - Sequoia raises a Stripe-only fund</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/" target="_blank" rel="noopener">TechCrunch - three former Sequoia investors raise $335m</a></li>
+<li><a href="https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/" target="_blank" rel="noopener">TechCrunch - Freebuff raises $15m</a></li>
+<li><a href="https://rollcall.com/2026/12/15/ndaa-stumbles-again-in-house-jeopardizing-65-year-streak" target="_blank" rel="noopener">Roll Call - NDAA stumbles again in the House</a></li>
+<li><a href="https://www.stripes.com/theaters/us/2026-12-15/house-procedural-vote-defense-bill-fails-23770812.html" target="_blank" rel="noopener">Stars and Stripes - House procedural vote on defence bill fails</a></li>
+<li><a href="https://rules.house.gov/bill/119/hr-11245" target="_blank" rel="noopener">House Rules Committee - H.R. 11245 and amendment disposition</a></li>
+<li><a href="https://docs.house.gov/floor/" target="_blank" rel="noopener">House floor schedule - docs.house.gov</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate - roll call votes, 119th Congress second session</a></li>
+<li><a href="https://media.cadc.uscourts.gov/opinions/docs/2026/12/25-5157-2208419.pdf" target="_blank" rel="noopener">US Court of Appeals for the D.C. Circuit - NTEU v. Trump, No. 25-5157</a></li>
+<li><a href="https://www.govexec.com/workforce/2026/12/dc-circuit-unions-trump-eo-challenges-flra/417811/" target="_blank" rel="noopener">Government Executive - D.C. Circuit on the union challenges</a></li>
+<li><a href="https://www.fedsmith.com/2026/12/15/federal-union-contracts-court-decisions/" target="_blank" rel="noopener">FedSmith - federal union contracts and court decisions</a></li>
+<li><a href="https://www.wisdoj.gov/PressReleases/complaint-cftc.pdf" target="_blank" rel="noopener">Complaint - Ohio, New York et al. v. CFTC</a></li>
+<li><a href="https://www.wispolitics.com/2026/dept-of-justice-attorney-general-kaul-files-lawsuit-to-uphold-states-gambling-laws/" target="_blank" rel="noopener">WisPolitics - Attorney General Kaul files suit over gambling laws</a></li>
+<li><a href="https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/" target="_blank" rel="noopener">Gazeta do Povo - STF upholds the Lei da Dosimetria</a></li>
+<li><a href="https://revistaforum.com.br/politica/dosimetria-fux-anistia-bolsonaro" target="_blank" rel="noopener">Revista Forum - Fux on amnesty and the dosimetria ruling</a></li>
+<li><a href="https://www.correiobraziliense.com.br/mundo/2026/12/7555133-stf-mantem-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro-confira-resultado-do-julgamento.html" target="_blank" rel="noopener">Correio Braziliense - STF keeps the sentencing law</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war" target="_blank" rel="noopener">Al Jazeera - Russia and Ukraine conduct largest prisoner swap of war</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case" target="_blank" rel="noopener">Al Jazeera - former Spanish interior minister sentenced</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-16-daily.pdf">PDF</a></span>
+</div></div></body></html>
