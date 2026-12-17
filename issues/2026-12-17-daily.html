@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Thursday, December 17, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Thursday, December 17, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Four state attorneys general sued the frontier labs on Wednesday, asking a federal court to stop new high-risk model releases until someone independent certifies them safe.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Four state attorneys general sue the frontier labs, and four former safety researchers swear statements against them</h2>
+<p class="field">What happened</p><p>Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire <a href='https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent'>sued on Wednesday</a> in federal court in Rhode Island, naming entities tied to Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX alongside Alibaba, DeepSeek, Moonshot AI and Z.ai. They plead common law - abnormally dangerous activities, public nuisance, negligence - plus COPPA, the federal children's privacy statute, and seek no money: they want frontier training and releases halted until independently verified safe, company-funded court monitors, and at least a tenth of compute given to safety research. <a href='https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/'>Sworn statements</a> from four former OpenAI and Anthropic safety researchers were filed the same day.</p>
+<p class="field">What it means</p><p>New Mexico&#x27;s Raul Torrez said they are using established legal principles rather than waiting for Congress - a bet that tort law already reaches a model release. Two of the four declarants were fired by OpenAI in October, so their accounts are not disinterested.</p>
+<p class="field">Watch next</p><p>The expedited injunction motion, which names only OpenAI, Anthropic, Google, SpaceX and Meta.</p>
+</div>
+<div class="item">
+<h2>Google pays 1 billion dollars over children&#x27;s privacy, and will let schools turn AI off in Search</h2>
+<p class="field">What happened</p><p>Google <a href='https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/'>agreed to pay 1 billion dollars</a> to settle Federal Trade Commission claims that it rolled out Gemini to users under 13 without parental consent, in breach of COPPA. Under the deal, K-12 administrators will be able to pick a version of Google Search stripped of AI Overviews, AI Mode and Lens, leaving only the web, images, videos, news and books tabs, and parents get similar controls over children's access. The rollout is vague: in the months ahead. In November Google had said that AI and Search were too deeply integrated to separate.</p>
+<p class="field">What it means</p><p>The reversal is the story. A company that said the architecture made an AI-free Search impossible produced one within a month of a settlement, which suggests the obstacle was commercial rather than technical. COPPA is also the only statute pleaded in the four-state suit above.</p>
+<p class="field">Watch next</p><p>The settlement was due to be filed with the court on Wednesday; the docket is the thing to read.</p>
+</div>
+<div class="item">
+<h2>Google ships Titanium, a frontier model built only for cybersecurity</h2>
+<p class="field">What happened</p><p>Titanium <a href='https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/'>went to a small group of partner organisations</a> on Wednesday, aimed at seven jobs: finding vulnerabilities, exploiting them, penetration testing, patching bugs, reverse-engineering malware, running security operations and red-teaming AI. Google says that after it handed the model to five outside researchers and research groups, they turned up more than 100 zero-day vulnerabilities in critical internet systems in 48 hours, and that Titanium beats OpenAI's GPT Astra and Anthropic's Claude Fable on three security benchmarks. No scores were published, so none of that is checkable. Google also added a Fairwind Beacon tier for selected governments, red teams and infrastructure operators.</p>
+<p class="field">What it means</p><p>Every number here is the vendor&#x27;s own. The more interesting part is the gating: a model pitched as a defensive tool is being withheld from general release, which is an admission that the same capability works in both directions.</p>
+<p class="field">Watch next</p><p>Whether any of the five researchers publishes independently, and whether the zero-days get CVE numbers.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Apple commits about 8.5 billion dollars to American-made Micron memory, hours before Micron reports</h2>
+<p class="field">What happened</p><p>The <a href='https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx'>joint release</a>, datelined Boise and Cupertino on Wednesday, puts approximately 8.5 billion dollars of Apple purchase commitments behind memory from Micron's Manassas, Virginia plant - purchases, not an equity investment. Micron adds more than 1 billion dollars to expand Manassas, taking its Virginia total above 3.5 billion dollars and supporting more than 3,100 jobs. The parts are LPDDR5X on Micron's 1-alpha process, which the companies call the first US production of LPDDR5X. Production begins in 2028 and runs beyond 2030. Micron closed up 7.9% and reports fiscal first-quarter results after Thursday's close.</p>
+<p class="field">What it means</p><p>Nothing ships for two years, so this is industrial policy with a purchase order attached rather than supply relief. Sanjay Mehrotra called it a defining moment for American technology; Apple chief executive John Ternus said memory for consumer products remains constrained, which is the more useful sentence.</p>
+<p class="field">Watch next</p><p>Micron&#x27;s call at 2:30 p.m. Mountain time on Thursday, the first big memory print since the drawdown began.</p>
+</div>
+<div class="item">
+<h2>Commerce, not Samsung, announces another 96 billion dollars of Samsung chip investment</h2>
+<p class="field">What happened</p><p>The US Commerce Department <a href='https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor'>said on Wednesday</a> that Samsung will add an incremental 96 billion dollars of American semiconductor investment, lifting its total US commitment to 133 billion dollars. Of the new money, 75 billion dollars funds three greenfield logic fabs in Texas at 2 nanometres and below, including base dies for high-bandwidth memory; Samsung had previously committed over 37 billion dollars. It will eventually run five advanced US facilities. Note who is talking: Samsung's own newsrooms carried nothing, the quotes in circulation are Commerce Secretary Howard Lutnick's, and two different Jun Young-hyun quotes appear in Korean coverage with no Samsung release behind either.</p>
+<p class="field">What it means</p><p>A government announcing a foreign company&#x27;s capital plan while the company stays silent is now a pattern rather than an oddity. The number to hold is the 75 billion; the 133 billion is a cumulative US total including Austin, not just Taylor.</p>
+<p class="field">Watch next</p><p>Whether Samsung publishes its own version, and the expiring semiconductor investment tax credit.</p>
+</div>
+<div class="item">
+<h2>New York&#x27;s attorney general has subpoenaed Nvidia</h2>
+<p class="field">What happened</p><p>The Wall Street Journal reported it first, and the Associated Press and ABC News <a href='https://www.ksat.com/business/2026/12/16/the-new-york-attorney-general-is-investigating-nvidia-a-source-tells-ap/'>each confirmed through their own sources</a>, that Letitia James's office opened a civil investigation into Nvidia and issued a subpoena in November. The AP's account has it seeking what the board knew about chief executive Jensen Huang and any communications with the Trump administration; ABC's has the board's knowledge of Huang's relationship with an alleged Chinese intelligence asset and of the Megaspeed diversion case. Those scopes differ, which is a sign of separate sourcing rather than one scoop recycled. The attorney general's office declined to discuss it, and Nvidia has not commented.</p>
+<p class="field">What it means</p><p>Nvidia&#x27;s own delayed quarterly filing already conceded that multiple state authorities are investigating, without naming New York, so a state probe was on the record before this one surfaced. Civil, not criminal.</p>
+<p class="field">Watch next</p><p>Any on-record confirmation from the attorney general, and whether Nvidia names New York in its next filing.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Wall Street&#x27;s best day in weeks, and the Dow still cannot get back to even for 2026</h2>
+<p class="field">What happened</p><p>Wednesday's rally was chip-shaped: AMD up 9.2%, Micron 7.9%, Nvidia 3.4%, Broadcom 3.1%. <a href='https://mymotherlode.com/news/national/11395523/how-major-us-stock-indexes-fared-wednesday-12-16-2026.html'>The S and P 500 closed up 1.2% at 6,974.08</a>, the Nasdaq Composite up 1.5% at 23,448.50, the Dow up 0.4% at 47,916.42 and the Russell 2000 up 0.8% at 2,606.77. Still, the Dow sits 146.87 points below its 31 December 2025 close of 48,063.29, or minus 0.3% on the year. The S and P is up 1.9% for 2026 and the Nasdaq up 0.9%, so the claim going round that the Nasdaq is also negative for the year is wrong.</p>
+<p class="field">What it means</p><p>One index down for the year while the other two are up is a story about the Dow&#x27;s construction, not about the market. It is price-weighted and thin on the semiconductors that did all the work.</p>
+<p class="field">Watch next</p><p>Micron after Thursday&#x27;s close, the one print big enough to settle the memory question.</p>
+</div>
+<div class="item">
+<h2>November retail sales were flat, and the core was not</h2>
+<p class="field">What happened</p><p>Census put <a href='https://www.census.gov/retail/marts/www/marts_current.pdf'>advance November sales at 748.7 billion dollars</a>, unchanged on the month, with a confidence interval of plus or minus 0.4 points that straddles zero - so the headline change is not statistically significant. Year on year, sales rose 6.2%. Strip out motor vehicles, parts and petrol stations and the core came in near 546.4 billion dollars, up about 0.7% on the month and 6.3% on the year: underlying demand rose while a fall in fuel receipts held the top line down. October was revised up, from 0.2% to 0.3%.</p>
+<p class="field">What it means</p><p>Flat is the wrong word twice over - once because the headline is statistically indistinguishable from any small move, and once because the part of spending that tracks household demand went up. Reporting the zero as a fact is the common error this week.</p>
+<p class="field">Watch next</p><p>December&#x27;s figures in mid-January, and whether cheap fuel keeps flattering the core.</p>
+</div>
+<div class="item">
+<h2>Asia extends the rally into Thursday, but China does not join</h2>
+<p class="field">What happened</p><p>Taiwan's Taiex <a href='https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom'>rose 3.8% on Thursday</a> after gaining as much as 4.1%, the Nikkei 225 added 2.7% to 59,622.85 and the Kospi closed 1.4% higher at 5,109.56. SoftBank gained 9.9%, Kioxia 11.3% and SK hynix about 3.4%. China sat it out: the Hang Seng slipped 0.2% to 21,916.82 and Shanghai 0.1% to 3,617.75, with India's Sensex down 0.4%. Oil rose about 2%, Brent to 88.02 dollars and US crude to 79.91. The dollar eased to 162.12 yen and the euro firmed to 1.0679 dollars.</p>
+<p class="field">What it means</p><p>The split is the point. A tech-led bounce that skips Hong Kong and Shanghai is a trade about AI hardware earnings, not about Asian growth. Tim Waterer of KCM Trade called it relief and bargain hunting, and said it is premature to call a lasting recovery.</p>
+<p class="field">Watch next</p><p>Whether Micron&#x27;s print on Thursday evening validates the memory names that led the move.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Ramp is raising 3 billion dollars at a 78 billion dollar valuation, its third round of 2026</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/'>Coatue Management is leading</a>, with Thrive Capital, Founders Fund and TPG alongside. The mark nearly doubles from 44 billion dollars in June and 60 billion dollars about two months ago. Ramp expects 2.5 billion dollars of annualised revenue by the end of 2026 while cash-flow positive, handles more than 350 billion dollars of annualised payment volume, up 170% year on year, and serves 100,000 businesses including Visa, Uber, Shopify, Robinhood and Notion. The round is described as being raised, not as closed.</p>
+<p class="field">What it means</p><p>Three rounds in one year at rising marks, from a company that says it is cash-flow positive, is a signal about investor appetite rather than about Ramp&#x27;s need for cash. Co-founder Eric Glyman pitches the AI tools as putting money to work rather than reporting on it.</p>
+<p class="field">Watch next</p><p>Whether the round closes at 78 billion dollars, and at what final size.</p>
+</div>
+<div class="item">
+<h2>Cyera raises 1 billion dollars at 20 billion, selling agent safety</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/'>Cyberstarts led</a>, with Goldman Sachs, Accel, Sequoia and Blackstone participating. The valuation is up from 12 billion dollars in June, a rise of roughly two thirds in six months. The pitch is narrow and of the moment: deciding whether an autonomous agent should be allowed to act on a given piece of data. No round letter and no revenue figure were disclosed. A secondary account circulating a 9 billion dollar prior valuation and a Series H label is unverified and should be left alone.</p>
+<p class="field">What it means</p><p>Data security repriced as agent governance is the clearest case yet of enterprise software reframing itself around AI deployment rather than AI capability. The buyers are the same chief information security officers; only the budget line is new.</p>
+<p class="field">Watch next</p><p>Whether any of these agent-permissioning products start publishing customer counts rather than valuations.</p>
+</div>
+<div class="item">
+<h2>Ribbit Capital files to raise up to 1.5 billion dollars across three new funds</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/'>Securities filings surfaced on Wednesday</a> show the fintech specialist raising for three vehicles - Ribbit Capital A, Ribbit Capital B and Ribbit Leap AB - each filed as a 500 million dollar offering. None had reported any capital raised at the time of filing, and the filings state no strategy and do not say whether the three sit inside one structure. Ribbit disclosed about 562 million dollars from 266 investors in May, and Crunchbase puts the firm at 7.1 billion dollars across 43 funds. Founder Micky Malka did not respond to a request for comment.</p>
+<p class="field">What it means</p><p>A filing is an intention, not a fund. What it does show is a specialist fintech manager betting there is money available in a year when generalist firms have been crowding into AI.</p>
+<p class="field">Watch next</p><p>The first amended filing reporting capital actually raised.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The House knocked the defence bill down a third time, 205 to 216</h2>
+<p class="field">What happened</p><p>After rule votes failed 197-224 on 10 December and 212-216 on 15 December, Republican leaders did not try a third rule and did not move the bill to another vehicle. They brought the fiscal 2027 National Defense Authorization Act to the floor under suspension of the rules - no amendments, two thirds required - and <a href='http://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house'>lost 205 to 216</a>. Fifteen Republicans voted against it; four Democrats voted for it. Speaker Mike Johnson says members are on 72 hours' notice to return before 3 January. No slimmed-down replacement has been filed, and the floor schedule shows no new rule.</p>
+<p class="field">What it means</p><p>Suspension is the harder path, not the easier one, so reaching for it looks less like a plan than like running out of them. Senator Jack Reed has suggested the Senate move its own version; John Thune says passage needs significant changes and White House agreement.</p>
+<p class="field">Watch next</p><p>Whether a slimmed-down bill appears before the next Congress inherits the problem on 3 January.</p>
+</div>
+<div class="item">
+<h2>The Supreme Court wipes out the Alabama map injunctions as moot, and Jackson dissents alone</h2>
+<p class="field">What happened</p><p>In Wes Allen v. Marcus Caster, decided Wednesday and consolidated with the Milligan and Singleton appeals, the Court <a href='https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf'>granted certiorari before judgment</a>, vacated the judgments below and sent them to the Eleventh Circuit with instructions to dismiss as moot. The order is unsigned and carries no vote count. Justice Ketanji Brown Jackson dissented alone, arguing that an expired preliminary injunction is not what Munsingwear vacatur was made for, that Alabama supported vacatur with a single sentence in a reply-brief footnote, and that the district court had expressly made its order time-limited.</p>
+<p class="field">What it means</p><p>Vacatur erases the lower courts&#x27; reasoning without ruling on it, so the Voting Rights Act questions in the Alabama map litigation return to the starting line with nothing on the books.</p>
+<p class="field">Watch next</p><p>Whether Alabama&#x27;s next map draws a fresh challenge, and on what record.</p>
+</div>
+<div class="item">
+<h2>The Senate kept confirming judges while the House stalled</h2>
+<p class="field">What happened</p><p><a href='https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm'>Three roll calls on Wednesday</a> carried the Senate past 308. Vote 309 invoked cloture on Philip Axt for the District of North Dakota, 49-47; vote 310 confirmed him, 51-47; vote 311 invoked cloture on Samuel D. Adkinsson for the Eastern District of Tennessee, 51-47, teeing up a confirmation vote. The record as retrieved late on Wednesday cannot speak to anything after that hour, or to Thursday at all. Separately, Senator Patty Murray says talks to pair limits on Iran war spending with a supplemental are over.</p>
+<p class="field">What it means</p><p>Judicial confirmations are the one thing moving on a near-party-line basis while the chamber&#x27;s bipartisan business stalls. Margins of 51-47 and 49-47 are stable, and the floor time is being spent deliberately.</p>
+<p class="field">Watch next</p><p>Adkinsson&#x27;s confirmation vote, and roll call 312.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Israeli artillery killed four Nepalese UN peacekeepers in the Golan</h2>
+<p class="field">What happened</p><p>A shell <a href='https://news.un.org/en/story/2026/12/1169017'>struck a UN Disengagement Observer Force position</a> in the demilitarised zone along the Israel-Syria border on Wednesday. Antonio Guterres announced two deaths at a morning briefing; two more peacekeepers died on the way to hospital. About a dozen others were wounded, with counts between 10 and 15 across accounts. All four dead were Nepalese. Everything about cause comes from the Israeli military, which says the shell was fired during its operations in the zone and struck the facility unintentionally, expressed regret, and said it would investigate. The UN relays that characterisation. It has not endorsed it.</p>
+<p class="field">What it means</p><p>The only investigation on the record is the Israeli military investigating itself, and the UN has not publicly asked for an independent one. Prime Minister Gadi Eisenkot&#x27;s office demanded a thorough inquiry. Nepal, India and Syria condemned the strike.</p>
+<p class="field">Watch next</p><p>The Security Council session on peacekeeping operations on Thursday afternoon.</p>
+</div>
+<div class="item">
+<h2>Argentina suspends its 2027 presidential primaries</h2>
+<p class="field">What happened</p><p>The Chamber of Deputies passed Javier Milei's electoral reform <a href='https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects'>139 to 113 on Wednesday</a>, suspending presidential primaries for a year ahead of the October 2027 general election; the Senate had already approved it 43-29 in late November. Milei's office argues the primaries cost hundreds of millions of dollars and that choosing candidates should be an internal party matter rather than a function of the state. Critics say removing them denies smaller movements any public test of candidates and strategy. Karina Milei, the president's sister and secretary-general of the presidency, called it a major legislative day.</p>
+<p class="field">What it means</p><p>Argentina&#x27;s open primaries have worked as a national poll with real turnout, which is useful to insurgents and inconvenient to incumbents. Milei arrived as the former and is legislating as the latter.</p>
+<p class="field">Watch next</p><p>Whether the suspension is extended beyond one year.</p>
+</div>
+<div class="item">
+<h2>France&#x27;s highest court refuses to send Le Pen&#x27;s constitutional challenges upstairs</h2>
+<p class="field">What happened</p><p>The Court of Cassation <a href='https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge'>declined on Wednesday</a> to refer Marine Le Pen's priority constitutional questions to the Constitutional Council. Her defence had argued that European Union funds do not count as public funds - the premise of her March 2025 conviction for using EU money to pay party staff, which carried four years, two of them suspended and two in home detention, a 100,000 euro fine and an immediate five-year bar from office. A July appeal ruling found her guilty of graft, ordered an ankle monitor, and backdated and shortened the ban, clearing her path to run.</p>
+<p class="field">What it means</p><p>The constitutional route is now closed, so everything rests on the cassation hearing in March. A ruling is expected about a month after it, which lands only weeks before the first round.</p>
+<p class="field">Watch next</p><p>The hearing on 4 March 2027; the first round is 18 April and the runoff 2 May.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent" target="_blank" rel="noopener">Rhode Island Attorney General - bipartisan coalition sues AI companies</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">TechCrunch - former AI researchers allege OpenAI and Anthropic bent safety standards</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">TechCrunch - state AGs say they do not need new laws to rein in frontier AI</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" target="_blank" rel="noopener">TechCrunch - Google will let schools switch off AI in Search after 1bn FTC settlement</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener">TechCrunch - Google launches Titanium, its first dedicated frontier cyber model</a></li>
+<li><a href="https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx" target="_blank" rel="noopener">Micron and Apple - expand partnership with American-made memory (press release)</a></li>
+<li><a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/" target="_blank" rel="noopener">Apple Newsroom - Micron and Apple expand partnership with American-made memory</a></li>
+<li><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026" target="_blank" rel="noopener">Micron - fiscal first quarter results to be reported 17 December 2026</a></li>
+<li><a href="https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor" target="_blank" rel="noopener">US Department of Commerce - additional 96 billion dollar Samsung semiconductor investment</a></li>
+<li><a href="https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil" target="_blank" rel="noopener">Korea Times - Samsung to add 3 more fabs in Texas</a></li>
+<li><a href="https://www.ksat.com/business/2026/12/16/the-new-york-attorney-general-is-investigating-nvidia-a-source-tells-ap/" target="_blank" rel="noopener">Associated Press - the New York attorney general is investigating Nvidia</a></li>
+<li><a href="https://abcnews.com/US/new-york-attorney-general-investigating-nvidias-jensen-huang/story?id=138972119" target="_blank" rel="noopener">ABC News - New York attorney general investigating Nvidia and Jensen Huang</a></li>
+<li><a href="https://www.brecorder.com/news/40452957/nvidia-flags-probes-lawsuits-possible-export-penalties-in-delayed-filing" target="_blank" rel="noopener">Reuters via Business Recorder - Nvidia flags probes and possible export penalties in delayed filing</a></li>
+<li><a href="https://mymotherlode.com/news/national/11395523/how-major-us-stock-indexes-fared-wednesday-12-16-2026.html" target="_blank" rel="noopener">Associated Press - how major US stock indexes fared Wednesday 16 December 2026</a></li>
+<li><a href="https://www.slickcharts.com/dowjones/returns" target="_blank" rel="noopener">Slickcharts - Dow Jones Industrial Average returns by year</a></li>
+<li><a href="https://www.news4jax.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/" target="_blank" rel="noopener">Associated Press - Asian shares advance after Wall Street rallies to its best day in weeks</a></li>
+<li><a href="https://www.census.gov/retail/marts/www/marts_current.pdf" target="_blank" rel="noopener">US Census Bureau - advance monthly retail and food services sales, November 2026 (CB26-203)</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/17/asian-stock-markets-climb-amid-renewed-faith-in-ai-boom" target="_blank" rel="noopener">Al Jazeera - Asian stock markets climb amid renewed faith in AI boom</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" target="_blank" rel="noopener">TechCrunch - Ramp valuation nearly doubles in six months with 3bn raise</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank" rel="noopener">TechCrunch - Cyera raises 1bn at a 20bn valuation</a></li>
+<li><a href="https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/" target="_blank" rel="noopener">TechCrunch - Ribbit Capital eyes 1.5bn across three new funds</a></li>
+<li><a href="http://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house" target="_blank" rel="noopener">Roll Call - NDAA is knocked down again in the House</a></li>
+<li><a href="http://www.stripes.com/theaters/us/2026-12-17/ndaa-iran-war-epstein-congress-house-23782938.html" target="_blank" rel="noopener">Stars and Stripes - House sinks defense bill for the third time</a></li>
+<li><a href="https://docs.house.gov/floor/" target="_blank" rel="noopener">US House - floor schedule, week of 14 December</a></li>
+<li><a href="https://www.supremecourt.gov/opinions/26pdf/26-116_10n2.pdf" target="_blank" rel="noopener">Supreme Court of the United States - Wes Allen v. Marcus Caster, slip opinion</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate - roll call votes, 119th Congress, 2nd session</a></li>
+<li><a href="https://news.un.org/en/story/2026/12/1169017" target="_blank" rel="noopener">UN News - peacekeepers killed after Israeli strike on UN position in the Golan</a></li>
+<li><a href="https://transcripts.un.org/en/briefing/sg/2026-12-16" target="_blank" rel="noopener">UN - Secretary-General press briefing transcript, 16 December 2026</a></li>
+<li><a href="https://www.abc.net.au/news/2026-12-17/israel-hits-un-building-in-syria/107509646" target="_blank" rel="noopener">ABC Australia - Israel hits UN building in Syria</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/17/argentina-suspends-2027-primaries-boosting-mileis-reelection-prospects" target="_blank" rel="noopener">Al Jazeera - Argentina suspends 2027 primaries</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge" target="_blank" rel="noopener">Al Jazeera - France top court rejects Marine Le Pen graft case challenge</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-17-daily.pdf">PDF</a></span>
+</div></div></body></html>

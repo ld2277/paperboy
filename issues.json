@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-17",
+  "kind": "daily",
+  "dateline": "Thursday, December 17, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-17-daily.html",
+  "pdf": "pdf/2026-12-17-daily.pdf",
+  "standfirst": "Four state attorneys general sued the frontier labs on Wednesday, asking a federal court to stop new high-risk model releases until someone independent certifies them safe."
+ },
+ {
   "date": "2026-12-16",
   "kind": "daily",
   "dateline": "Wednesday, December 16, 2026",
