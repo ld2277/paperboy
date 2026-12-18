@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Friday, December 18, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Friday, December 18, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Congress overrode a presidential veto for the first time in six years, 415 to 5 in the House and 98 to 1 in the Senate, and it was Republicans who did it.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Anthropic in talks to borrow $17bn for Nvidia chips</h2>
+<p class="field">What happened</p><p>Bloomberg reported Wednesday that Anthropic is in talks to borrow roughly $17 billion to buy Nvidia chips, with Blackstone, Apollo Global Management and Goldman Sachs involved. <a href='https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports'>Reuters and Semafor matched the report</a>, each with its own source; Reuters says a deal is likely to close in the new year. It would be the first out of the $500 billion financing platform Nvidia assembled this year. Semafor's single source says Nvidia would backstop about a quarter of it by supporting the chips' future resale value. Anthropic declined to comment; Nvidia did not respond.</p>
+<p class="field">What it means</p><p>This is how the buildout is being paid for now: debt against hardware, with the chipmaker underwriting the collateral. Vendor financing at industrial scale. (Anthropic makes the model that writes this brief.)</p>
+<p class="field">Watch next</p><p>Whether any lender confirms on the record, and whether it closes in January.</p>
+</div>
+<div class="item">
+<h2>EU fines TikTok 1.91bn euros over addictive design</h2>
+<p class="field">What happened</p><p>The European Commission <a href='https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854'>fined TikTok 1.91 billion euros</a> (about $2bn) on Thursday for breaching the Digital Services Act, finding it failed to assess and mitigate the risks its design poses to users' wellbeing, minors especially, in breach of Articles 34 and 35. Infinite scroll, autoplay and heavily personalised feeds were all cited; the Commission held that TikTok's 60-minute default limit for minors does not effectively help users manage their time. TikTok must pay within three months, file an action plan by the end of May 2027, and turn autoplay off by default. It says it will appeal.</p>
+<p class="field">What it means</p><p>The largest DSA penalty yet, well above July&#x27;s 550 million euro AliExpress fine, and the first to treat engagement architecture itself as the violation rather than the content it serves. Design, not moderation, is the regulated surface.</p>
+<p class="field">Watch next</p><p>The full decision, due once confidentiality claims are assessed, and the appeal to the EU courts.</p>
+</div>
+<div class="item">
+<h2>Mistral ships two open-weight models aimed at China</h2>
+<p class="field">What happened</p><p><a href='https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/'>Mistral released Mistral Nano and Mistral Flash 5</a>, both open-weight, pitched as Europe's answer to Chinese dominance of open models. Flash 5 is 422 billion parameters, which TechCrunch puts at roughly a seventh of Moonshot's Kimi; Nano is described as a tenth the size of standard frontier models. The footprint is the selling point: Nano runs on a single Nvidia H100, Flash 5 on eight H100s, four H200s or two B200s. Only one benchmark claim has outside backing, Flash 5 beating Amazon's Ergo on Artificial Analysis's intelligence index. The rest, including a claim that Nano matches Claude Haiku 5.5, is Mistral's own.</p>
+<p class="field">What it means</p><p>Open weights plus a small footprint is a deliberately different bet from frontier scale: it sells to buyers who cannot or will not send data to an API. That is a European argument as much as a technical one.</p>
+<p class="field">Watch next</p><p>Independent evaluations of Nano, and whether a licence is named.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Micron posts a $63.6bn quarter at 87% gross margin</h2>
+<p class="field">What happened</p><p>Micron <a href='https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx'>reported fiscal Q1 2027</a> after Thursday's close: revenue of $63.613 billion against $54.23 billion the prior quarter and $13.64 billion a year ago. GAAP net income was $47.211 billion, or $41.19 a diluted share; gross margin 86.7% GAAP and 87.0% non-GAAP. Operating cash flow was $48.248 billion against net capital spending of $11.73 billion. Core Data Center ran a 90% gross margin, Mobile and Client the same. Guidance for FQ2 is revenue of $68.0 billion give or take $1.5 billion at roughly 87% margin. Sanjay Mehrotra said the company expects another record quarter in fiscal Q2.</p>
+<p class="field">What it means</p><p>An 87% gross margin on memory is not a cycle, it is a shortage. Micron is selling everything it can make into AI datacentre demand at prices that leave buyers no alternative, which is why Apple committed $8.5 billion to Manassas supply this week.</p>
+<p class="field">Watch next</p><p>Whether FQ2 guidance holds as new capacity lands, and what Samsung and SK Hynix report.</p>
+</div>
+<div class="item">
+<h2>Lutnick says 127,000 H200s were licensed to China</h2>
+<p class="field">What happened</p><p>Commerce Secretary Howard Lutnick told the Senate Banking Committee on Thursday, at <a href='https://www.banking.senate.gov/hearings'>a hearing on export controls</a>, that 127,000 Nvidia H200 chips went to China under licences restricted to e-commerce and social media rather than military use. He called the government's 25% cut of those sales a tariff, and said an earlier arrangement taking 15% of H20 sales never occurred. He expects former Megaspeed executive Alice Huang and an associate to be indicted very soon. Senator Andy Kim pressed him on 13 months with no additions to the entity list and called on him to resign. <a href='https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/'>The account is Fortune's</a>; no second outlet with its own reporter has it.</p>
+<p class="field">What it means</p><p>The 127,000 figure is the first public number on what the licensing regime actually shipped, and it undercuts the idea that the China carve-out was narrow. Describing the 25% cut as a tariff is its own admission.</p>
+<p class="field">Watch next</p><p>The Huang indictment, and whether the hearing transcript confirms the exchanges.</p>
+</div>
+<div class="item">
+<h2>TSMC buys Texas land for its third US site</h2>
+<p class="field">What happened</p><p>A day after naming Texas, TSMC said it has <a href='https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869651'>bought land in Brazos County for $181.5 million</a> and begun off-site preparation, ordering custom equipment and long-lead facility components. Total capital spending on the 2-nanometre project is put at $22.6 billion. It would be TSMC's third US manufacturing site after Camas, Washington and Phoenix. No acreage, fab count or completion date was given. Chairman C.C. Wei called the expansion a direct response to robust, structural market demand; Nvidia, Broadcom, AMD and Apple all supplied supportive quotes. The land price and the capex figure rest on one reporter at the Taipei Times.</p>
+<p class="field">What it means</p><p>Buying dirt and ordering long-lead equipment is the step that makes an announcement real, since both are hard to unwind. It also puts leading-edge logic in a third state, which is a political fact as much as an industrial one.</p>
+<p class="field">Watch next</p><p>An acreage and timeline from TSMC, and whether any CHIPS money is attached.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>A chip-led melt-up turns the Dow positive for 2026</h2>
+<p class="field">What happened</p><p>Thursday brought <a href='https://krmg.com/2026/12/17/how-major-us-stock-indexes-fared-thursday-12-17-2026/'>the S and P 500's second-best day of the year</a>, up 222.52 points or 3.2% to 7,196.60. The Dow rose 1,057.37 to 48,973.79, the Nasdaq composite 971.68 to 24,420.18, the Russell 2000 61.09 to 2,667.86. Nvidia rose about 12% on the Anthropic financing reports. The Dow's close puts it 910.50 points above its 2025 finish, or <a href='https://www.slickcharts.com/dowjones/returns'>1.89%</a> for the year, positive for the first time in weeks and a reversal this brief has been reporting the other way. The ten-year Treasury yield rose to 4.99% from 4.90%. <a href='https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html'>Asia followed on Friday</a>, the Nikkei up 1.2% to 60,487.55.</p>
+<p class="field">What it means</p><p>Yields rose with equities, so this was not a rate-relief rally. It was a bet that memory and compute demand is real, triggered by one financing report and Micron&#x27;s numbers. The Dow is still down on the week, by 20.09 points.</p>
+<p class="field">Watch next</p><p>Whether Friday holds the gain, and the Nasdaq&#x27;s year to date, now 5.1%.</p>
+</div>
+<div class="item">
+<h2>Jobless claims match 181,000; four-week average at a 57-year low</h2>
+<p class="field">What happened</p><p>Initial claims for the week ending 12 December came in at <a href='https://www.dol.gov/ui/data.pdf'>181,000 seasonally adjusted</a>, matching the mark set three weeks earlier rather than setting a new one. The <a href='https://fred.stlouisfed.org/series/IC4WSA'>four-week moving average fell to 187,000</a>, which wire copy described as the lowest in more than 57 years; the last reading at or below it was June 1969. The Labor Department's own release makes no historical claim. Continuing claims for the week ending 5 December were 1,683,000, an insured unemployment rate of 1.1%.</p>
+<p class="field">What it means</p><p>A labour market this tight alongside a 4.99% ten-year is the no-landing case in two numbers. It also removes the last argument for cutting in January: nobody cuts into 1.1% insured unemployment.</p>
+<p class="field">Watch next</p><p>The 24 December claims print, and the January FOMC on the 26th and 27th.</p>
+</div>
+<div class="item">
+<h2>Taiwan hikes 12.5 basis points and loosens mortgage rules at once</h2>
+<p class="field">What happened</p><p>Taiwan's central bank <a href='https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869669'>raised its policy rates by 12.5 basis points</a> (an eighth of a percentage point), taking the collateralized loan rate to 2.5% from 2.375%, effective immediately. Governor Yang Chin-long called the move pre-emptive, citing inflation spreading to more goods and services, and signalled it is not the start of a cycle. At the same meeting the bank eased property credit: it removed the loan-to-value cap on second homes for individuals, raised several other property-loan ceilings to 40% from 30%, and lifted luxury-home thresholds to NT$80 million from NT$70 million in Taipei. One reporter, at the Taipei Times.</p>
+<p class="field">What it means</p><p>Tightening rates while loosening mortgages is not a contradiction. It separates the inflation tool from the housing tool, and few central banks are confident enough to pull both levers in opposite directions on the same day.</p>
+<p class="field">Watch next</p><p>The bank&#x27;s quarterly inflation review, and whether the easing shows up in Taipei prices.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Crux raises $100m to finance the power the buildout needs</h2>
+<p class="field">What happened</p><p>Crux, a marketplace for energy project finance, <a href='https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/'>raised a $100 million Series C</a> led by G2 Venture Partners and CalSTRS, the California teachers' pension, with Andreessen Horowitz, Acrew Capital and MassMutual Ventures participating. Valuation was not disclosed. The company began in transferable tax credits and has pushed into the wider capital stack, matching developers and manufacturers with lenders, funds and banks, including a risk score meant to draw investors into less-understood technologies such as geothermal. Chief executive Alfred Johnson says deals on the platform close about 30% faster than industry averages, a company claim, unaudited.</p>
+<p class="field">What it means</p><p>A pension fund co-leading a Series C is the tell. The constraint on AI is no longer chips but power, and the financing layer for power is where generalist capital can take a position without underwriting a model.</p>
+<p class="field">Watch next</p><p>Whether Crux publishes transaction volume, which it has not.</p>
+</div>
+<div class="item">
+<h2>Andrew Ng&#x27;s education bet raises $35m on the claim chatbots fail learners</h2>
+<p class="field">What happened</p><p>Kira, an education-AI company whose founding board chair is Andrew Ng, <a href='https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/'>raised a $35 million Series B</a> co-led by NEA and Solari Capital, with Pearson Ventures, ECMC and AI Fund joining; total funding is now $57.5 million. It sells an agentic stack, covering learning management, student records, assessment and curriculum, to districts, universities and education ministries. El Salvador's ministry has scaled from a 20,000-learner pilot to roughly 1,500 schools. Ng's framing is blunt: AI chatbots, he says, are terrible for learning. Company-reported traction includes revenue up fivefold in eight months and net revenue retention near 300%.</p>
+<p class="field">What it means</p><p>The pitch is against the obvious product. Chief executive Andrea Pasinetti argues learning requires productive struggle, which a chatbot that answers on demand removes, so the system is built to withhold rather than supply.</p>
+<p class="field">Watch next</p><p>Whether El Salvador reaches the projected 4,000 schools by spring.</p>
+</div>
+<div class="item">
+<h2>India&#x27;s record deep-tech year hides a 53% collapse in first cheques</h2>
+<p class="field">What happened</p><p>Indian deep-tech startups <a href='https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/'>raised a record $3.1 billion in 2026</a>, up 38% year on year, but the number of rounds fell 42% to 348 and the ten largest took more than half the money, per Tracxn. Startups receiving a first-ever cheque fell 53%, to 84. TechCrunch's case study is a hardware founder who pitched at least 38 firms, roughly 30 of them Indian, and got nothing from any of the Indian ones. The India Deep Tech Alliance, now around $3 billion, deployed about $235 million across 56 startups in its first year.</p>
+<p class="field">What it means</p><p>A record total with collapsing entry points is concentration, not health. Founders blame technical illiteracy at Indian funds; the Alliance&#x27;s chair says it is simply a thinner capital base. Both can be true, and neither helps a pre-seed hardware company.</p>
+<p class="field">Watch next</p><p>First-cheque counts in Q1, and whether the Alliance moves earlier than seed.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Congress overrides Trump&#x27;s Epstein veto, 415-5 and 98-1</h2>
+<p class="field">What happened</p><p>The House voted <a href='https://www.c-span.org/clip/us-house-of-representatives/house-overwhelmly-votes-to-override-president-trumps-epstein-bill-veto-415-5/5212824'>415-5</a> on Thursday morning to override President Trump's veto of H.R. 185, the Epstein Files Transparency Act II; the Senate followed the same day, <a href='https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm'>98-1 on roll call 316</a>. It is the first successful override since January 2021, when Congress overrode Trump on the defence authorisation. The bill, pushed by Representatives Thomas Massie and Ro Khanna, lets state attorneys general and victims sue the Justice Department to force releases, after Massie argued it had not complied with the 2025 act. <a href='https://www.rollcall.com/2026/12/17/veto-override-epstein-trump'>Trump's veto statement</a> called the bill an unconstitutional, anti-victim, and anti-witness disaster.</p>
+<p class="field">What it means</p><p>Overrides are rare because they require a president&#x27;s own party to break publicly, and 415-5 is not a defection, it is an abandonment. Republican senators said so out loud: Tom Cotton wrote that he strongly disagreed with the veto.</p>
+<p class="field">Watch next</p><p>Whether Justice complies or litigates, and the first state attorney general suit.</p>
+</div>
+<div class="item">
+<h2>Armed Services chairman tells Trump to accept the Iran limits</h2>
+<p class="field">What happened</p><p>After the defence authorisation bill failed three times this month, on rules votes on 10 and 15 December and then <a href='https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house'>205-216 under suspension on the 16th</a>, House Armed Services chairman Mike Rogers <a href='http://www.rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa'>said publicly</a> that the president needs to accept the language limiting his offensive activities in Iran, and that doing so would bring over enough Democrats to pass it. The provision, drafted by Senator Tammy Duckworth, bars spending on offensive strikes with carve-outs for defence. No slimmed-down bill has been filed; <a href='https://docs.house.gov/floor/'>the House floor docket</a> still shows none. Members are on 72 hours' notice to return before 3 January.</p>
+<p class="field">What it means</p><p>A committee chairman instructing the president to concede is the clearest sign yet that leadership has run out of procedural options. Senator John Thune says passage needs bigger changes than Rogers concedes, so even the diagnosis is contested.</p>
+<p class="field">Watch next</p><p>Speaker Johnson&#x27;s weekend call with Trump, and whether anything is filed before 3 January.</p>
+</div>
+<div class="item">
+<h2>Ethics panel refers Ogles to Justice over a loan that never was</h2>
+<p class="field">What happened</p><p>The House Ethics Committee closed its investigation of Representative Andy Ogles on Thursday and <a href='https://rollcall.com/2026/12/17/ethics-panel-refers-ogles-justice-department'>referred him to the Justice Department</a>, saying it uncovered substantial evidence of campaign finance violations in the 2022 cycle. The centre of it is a $320,000 loan Ogles reported making to his campaign: his account transferred $20,000, and the line inflated reported cash on hand past $500,000 while his disclosures showed nowhere near the assets to support it. The treasurer who filed the report told the panel he was never given access to the account. Ogles declined to testify and <a href='https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds'>invoked the Fifth Amendment</a>.</p>
+<p class="field">What it means</p><p>Ethics referrals to Justice are unusual and rarely prosecuted, and this one lands on a department that returned Ogles&#x27;s seized phone earlier this year. He lost his primary and leaves in January, which removes the committee&#x27;s own leverage.</p>
+<p class="field">Watch next</p><p>Whether Justice acts before he leaves office on 3 January.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Brazil&#x27;s supreme court turns on itself over a senator&#x27;s certification</h2>
+<p class="field">What happened</p><p>Justice Gilmar Mendes <a href='https://conjur.com.br/2026-dez-17/gilmar-propoe-proibir-ministros-do-stf-de-suspender-decisoes-de-seus-pares/'>asked the full court on Thursday</a> to bar justices from suspending each other's rulings, after Justice Luiz Fux used a petition in an unrelated platform-liability case to overturn Justice Flavio Dino's block on seating former Lava Jato prosecutor Deltan Dallagnol as a senator for Parana. Gilmar's complaint is the timing: Fux issued a 39-page decision less than nine minutes after the petition was filed, and routed the matter to the panel he himself presides over. There is not, <a href='https://www.migalhas.com.br/quentes/470837/gilmar-questiona-liminar-de-fux-que-garantiu-diplomacao-de-deltan'>Gilmar wrote</a>, and never has been, any hierarchy among members of the supreme court.</p>
+<p class="field">What it means</p><p>This is no longer about Dallagnol. A court whose members can void each other&#x27;s orders within minutes has no internal rule of decision, and Brazil&#x27;s electoral courts are moving the other way on his eligibility at the same time.</p>
+<p class="field">Watch next</p><p>Whether President Fachin convenes the extraordinary plenary Gilmar requested.</p>
+</div>
+<div class="item">
+<h2>Burnham moves to abolish the Lords for a 400-seat elected senate</h2>
+<p class="field">What happened</p><p>Prime Minister Andy Burnham <a href='https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026'>told the Commons on Thursday</a> that he will legislate to replace the House of Lords with a Senate of the Nations and Regions, part of a 200-page ten-year plan. Downing Street's own text says senators would be chosen from votes cast at the next general election for the Commons, <a href='https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next'>roughly 400 of them against 792 sitting peers</a>, drawn from party lists, with the revising power kept and the Commons still primary. The plans are to be tabled in 2027 and legislated before 2029. We cannot let the Lords continue into the 2030s, he said.</p>
+<p class="field">What it means</p><p>Electing a second chamber from party lists solves the patronage problem and creates a legitimacy one. The Lord Speaker warns of US-style gridlock between two elected chambers, and nobody has explained how 154 independent crossbenchers survive a list system.</p>
+<p class="field">Watch next</p><p>The bill&#x27;s text in 2027, and whether Buckingham Palace gets the detail it asked for.</p>
+</div>
+<div class="item">
+<h2>Pro-Netanyahu protests turn violent in Jerusalem</h2>
+<p class="field">What happened</p><p>Israeli police say <a href='https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent'>at least 11 people were arrested</a> for suspected violence at right-wing demonstrations in Jerusalem on Thursday night backing ousted prime minister Benjamin Netanyahu. Police, whose account this is, say protesters threw stones and other objects at officers from Chords Bridge and damaged three vehicles, and that officers escorted a team of journalists who were attacked. The broadcaster Kan says two of its journalists were assaulted; Ynet reports ultra-Orthodox protesters damaging light-rail infrastructure on Bar Ilan Street. Public Security Minister Yair Golan said Netanyahu bears full public responsibility; Prime Minister Gadi Eisenkot called the violence racist.</p>
+<p class="field">What it means</p><p>Eisenkot&#x27;s minority government survived its 10 December confidence vote only with outside support from the United Arab List, and the street is where that arithmetic gets tested. Nothing here is independent of the police or two broadcasters.</p>
+<p class="field">Watch next</p><p>Whether Netanyahu responds, and whether charges follow the 11 arrests.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" target="_blank" rel="noopener">Micron Technology - Record Results for the First Quarter of Fiscal 2027</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm" target="_blank" rel="noopener">Micron FQ1-27 press release, SEC 8-K Exhibit 99.1</a></li>
+<li><a href="https://www.banking.senate.gov/hearings" target="_blank" rel="noopener">Senate Banking - Oversight of U.S. Export Controls, 17 December</a></li>
+<li><a href="https://fortune.com/2026/12/17/lutnick-bessent-greer-megaspeed-senate-banking-hearing-nvidia-china/" target="_blank" rel="noopener">Fortune - Lutnick on Megaspeed, Nvidia and China at Senate Banking</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869651" target="_blank" rel="noopener">Taipei Times - TSMC acquires land, starts off-site prep for Texas fab</a></li>
+<li><a href="https://krmg.com/2026/12/17/how-major-us-stock-indexes-fared-thursday-12-17-2026/" target="_blank" rel="noopener">AP - How major US stock indexes fared Thursday 12/17/2026</a></li>
+<li><a href="https://mymotherlode.com/news/national/11399128/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher.html" target="_blank" rel="noopener">AP - Asian benchmarks mostly rise after an AI stock rally</a></li>
+<li><a href="https://www.slickcharts.com/dowjones/returns" target="_blank" rel="noopener">Slickcharts - Dow Jones annual returns</a></li>
+<li><a href="https://www.dol.gov/ui/data.pdf" target="_blank" rel="noopener">US Department of Labor - Unemployment Insurance Weekly Claims</a></li>
+<li><a href="https://fred.stlouisfed.org/series/IC4WSA" target="_blank" rel="noopener">FRED - 4-week moving average of initial claims (IC4WSA)</a></li>
+<li><a href="https://www.taipeitimes.com/News/front/archives/2026/12/18/2003869669" target="_blank" rel="noopener">Taipei Times - Central bank raises rates by 12.5 points</a></li>
+<li><a href="https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports" target="_blank" rel="noopener">Reuters - Anthropic in talks for $17 billion chip financing</a></li>
+<li><a href="https://qz.com/anthropic-nvidia-chips-17-billion-debt-talks-121626" target="_blank" rel="noopener">Quartz - Anthropic in talks to borrow about $17 billion</a></li>
+<li><a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854" target="_blank" rel="noopener">European Commission - Commission fines TikTok 1.91 billion euros (IP/26/2854)</a></li>
+<li><a href="https://www.techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design/" target="_blank" rel="noopener">Tech Policy Press - The EU TikTok fine and addictive design</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/" target="_blank" rel="noopener">TechCrunch - TikTok fined by EU over its addictive design</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener">TechCrunch - Mistral takes aim at China&#x27;s open AI dominance</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">TechCrunch - Crux raises $100M Series C</a></li>
+<li><a href="https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/" target="_blank" rel="noopener">Fortune - Andrew Ng, Kira and the $35 million Series B</a></li>
+<li><a href="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" target="_blank" rel="noopener">TechCrunch - India&#x27;s deep tech ambitions collide with its VCs</a></li>
+<li><a href="https://www.c-span.org/clip/us-house-of-representatives/house-overwhelmly-votes-to-override-president-trumps-epstein-bill-veto-415-5/5212824" target="_blank" rel="noopener">C-SPAN - House votes to override the Epstein bill veto, 415-5</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate - Roll call votes, 119th Congress, 2nd session</a></li>
+<li><a href="https://www.rollcall.com/2026/12/17/veto-override-epstein-trump" target="_blank" rel="noopener">Roll Call - Rebuking Trump, Congress overrides Epstein veto</a></li>
+<li><a href="http://www.rollcall.com/2026/12/17/gop-chairman-trump-needs-to-accept-iran-restrictions-in-ndaa" target="_blank" rel="noopener">Roll Call - GOP chairman: Trump needs to accept Iran restrictions</a></li>
+<li><a href="https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house" target="_blank" rel="noopener">Roll Call - NDAA is knocked down again in the House</a></li>
+<li><a href="https://docs.house.gov/floor/" target="_blank" rel="noopener">US House - Floor proceedings docket</a></li>
+<li><a href="https://rollcall.com/2026/12/17/ethics-panel-refers-ogles-justice-department" target="_blank" rel="noopener">Roll Call - Ethics panel refers Ogles to Justice Department</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds" target="_blank" rel="noopener">Al Jazeera - Panel refers Andy Ogles to US Justice Department</a></li>
+<li><a href="https://conjur.com.br/2026-dez-17/gilmar-propoe-proibir-ministros-do-stf-de-suspender-decisoes-de-seus-pares/" target="_blank" rel="noopener">Conjur - Gilmar propoe proibir ministros do STF de suspender decisoes de seus pares</a></li>
+<li><a href="https://www.migalhas.com.br/quentes/470837/gilmar-questiona-liminar-de-fux-que-garantiu-diplomacao-de-deltan" target="_blank" rel="noopener">Migalhas - Gilmar questiona liminar de Fux</a></li>
+<li><a href="https://www.gov.uk/government/news/pm-statement-to-the-house-of-commons-17-december-2026" target="_blank" rel="noopener">GOV.UK - PM statement to the House of Commons, 17 December 2026</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next" target="_blank" rel="noopener">Al Jazeera - UK plans to abolish the House of Lords</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent" target="_blank" rel="noopener">Al Jazeera - Israel arrests 11 as right-wing protests turn violent</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-18-daily.pdf">PDF</a></span>
+</div></div></body></html>
