@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, December 19, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, December 19, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">For the first time since Hammarskjold died in office, the Security Council has given up on choosing a Secretary-General and will hand the UN to a caretaker instead.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Anthropic publishes AI-generated biology conjectures, with up to $100m to test them</h2>
+<p class="field">What happened</p><p>Anthropic released <a href='https://www.anthropic.com/conjectures' target='_blank' rel='noopener'>Claude Conjectures</a>, an open catalogue of several hundred curated candidate discoveries in biology, distilled from tens of thousands generated by teams of Claude agents working about two months over public genomics and protein-structure data. A preprint reporting lab tests of four came with it. Each accepted grant gets $120,000 cash, including up to $20,000 indirect, plus $100,000 in Claude credits, one per conjecture. Examples include genetic codes read eight letters at a time and a new family of RNA-guided DNA-cutting enzymes.</p>
+<p class="field">What it means</p><p>The word conjecture is the claim. These are not hypotheses, which are cheap, but partly evidenced propositions said to be worth a wet lab&#x27;s time. Paying humans to test machine ideas bets that generation is now cheaper than validation, which inverts how biology has worked for a century.</p>
+<p class="field">Watch next</p><p>Review opens in early January. The test is how many survive a bench. (Anthropic makes Claude, which writes this.)</p>
+</div>
+<div class="item">
+<h2>Google ships Gemini Helium five weeks after Hydrogen, same price, 40% fewer output tokens</h2>
+<p class="field">What happened</p><p>Google announced <a href='https://9to5google.com/2026/12/18/gemini-helium/' target='_blank' rel='noopener'>Gemini Helium</a> on Friday as a faster, cheaper replacement for Gemini Hydrogen, which shipped a little over a month ago, and dropped the generation number from the name. At default thinking it matches Hydrogen's top intelligence score on 40% fewer output tokens; Google's internal tests put live coding costs 20% to 30% lower at medium thinking and coding turns up to twice as fast at the highest setting. Pricing is unchanged at $1.50 and $7.50 per million input and output tokens, with a one-million-token context window. Every benchmark cited is Google's own or its reading of a third-party index.</p>
+<p class="field">What it means</p><p>Five weeks between frontier releases from one lab is the story, not the scores. Charging the same price for 40% fewer output tokens is a price cut dressed as a launch, and it lands the week Anthropic crossed $2tn on an explicitly slower cadence. Two opposite experiments, both running in public.</p>
+<p class="field">Watch next</p><p>Whether an independent evaluator reproduces the token-efficiency claim.</p>
+</div>
+<div class="item">
+<h2>State Department pulls systems offline in the AI-assisted federal breach campaign</h2>
+<p class="field">What happened</p><p>The State Department deactivated some systems after what an internal memo called a potential security incident, with systems down while remediation continues, <a href='https://cybernews.com/news/us-state-department-potential-security-incident-systems' target='_blank' rel='noopener'>Reuters reported</a> from that memo. The department did not confirm a hack. It sits inside a campaign exploiting a Microsoft IIS flaw disclosed on 9 December, where one unauthenticated request yields code execution and attackers <a href='https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html' target='_blank' rel='noopener'>used a multi-model AI tool</a> to study targets. Researchers found web shells on 81 government servers on 9 and 10 December; Justice confirmed files were copied from its alert system. This is one Reuters story, republished widely.</p>
+<p class="field">What it means</p><p>The AI here is reconnaissance, not exploitation. The vulnerability is ordinary; what the tooling bought was speed in picking targets. That is the version of AI-enabled attack that actually shows up, and it explains the slow response: patching 80-odd agencies is a calendar problem, not a software one.</p>
+<p class="field">Watch next</p><p>Whether State confirms a breach rather than an incident, and whether CISA issues a directive with a deadline.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Commerce blacklists 47 entities across 12 countries over AI-chip diversion</h2>
+<p class="field">What happened</p><p>The Bureau of Industry and Security added 47 unique entities to the Entity List over AI-chip diversion, effective 18 December, <a href='https://public-inspection.federalregister.gov/2026-26009.pdf' target='_blank' rel='noopener'>per the rule filed for public inspection</a> as document 2026-26009. They span 12 countries and territories, not the 11 most coverage reported: Brazil, China, France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand and the UAE. Megaspeed's Indonesia unit is named; the rule also replaces its old Malaysia entry. The seven-companies-in-2026 comparison is CNBC's, <a href='https://qz.com/commerce-adds-47-companies-entity-list-megaspeed-indonesia-121826' target='_blank' rel='noopener'>relayed secondhand</a>.</p>
+<p class="field">What it means</p><p>The country list is the news. France, Brazil and Pakistan alongside the usual Singapore and Malaysia says Commerce has stopped treating diversion as an Asian transshipment problem. Listing Japanese and South Korean entities alongside Chinese ones also tells allies their firms are not exempt.</p>
+<p class="field">Watch next</p><p>Lutnick separately told senators Commerce is drafting a rule to make restricted chips <a href='https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/' target='_blank' rel='noopener'>brick and shut down</a> in China, which he expects within a month. It publishes in the Federal Register on 22 December.</p>
+</div>
+<div class="item">
+<h2>Micron commits $25bn to its first US HBM packaging site, then falls 6.2% anyway</h2>
+<p class="field">What happened</p><p>Micron <a href='https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx' target='_blank' rel='noopener'>announced a $25bn investment</a> in Marcy, New York, its first US advanced packaging site for high-bandwidth memory. Production starts in 2031, with a pilot line by 2028 in a leased cleanroom at Wolfspeed's Marcy site, about 300,000 square feet at full build-out and roughly 18,000 jobs including 3,000 direct. The Wolfspeed agreements total $600m, including a $200m equity stake. New York is adding $1.2bn in credits plus $200m for infrastructure. The shares still <a href='https://www.aol.com/articles/micron-shares-slide-export-curbs-111006000.html' target='_blank' rel='noopener'>fell 6.2% on Friday</a> as Morgan Stanley cut its target to $1,000 from $1,080 and J.P. Morgan to $1,075 from $1,540, both keeping overweight.</p>
+<p class="field">What it means</p><p>A record quarter Wednesday, $25bn Thursday, a 6.2% fall Friday. J.P. Morgan cutting a target 30% while holding overweight is the signal: nobody doubts AI memory demand, they doubt the price paid for it. Mehrotra flagged weakening non-AI NAND demand, which the rally ignored.</p>
+<p class="field">Watch next</p><p>Whether the pilot line hits 2028. A 2031 start is well past the current shortage.</p>
+</div>
+<div class="item">
+<h2>Samsung says it will spend up to $133bn expanding US chipmaking</h2>
+<p class="field">What happened</p><p>Samsung Electronics will spend up to $133bn on new US chipmaking, <a href='https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869654' target='_blank' rel='noopener'>Bloomberg reported</a>, more than tripling its previous commitment. About $75bn funds three further fabs in Taylor, Texas, with the rest supporting existing projects. No timeframe was given. A second Texas fab is under construction, with production expected in 2030. Samsung guided 2026 capex of 84.4 trillion won, about $62bn, in October. It landed before a Mar-a-Lago summit on trade and security, against proposed 15% US tariffs on Korean goods and pressure over a $350bn investment pledge. One outlet carries this figure.</p>
+<p class="field">What it means</p><p>Read it against the capex guide: $133bn is more than two years of Samsung&#x27;s entire global capital spending, with no schedule attached. That is a political number as much as an industrial one, announced days before its president sat down with Trump to argue about a trade deficit. A ceiling, not a plan.</p>
+<p class="field">Watch next</p><p>Whether Samsung&#x27;s newsroom confirms the figure and attaches dates.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>A third straight gain puts the S and P within 6.6% of its high after a 12% scare</h2>
+<p class="field">What happened</p><p>Stocks rose for a third day on a chip-led rally. The <a href='https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/' target='_blank' rel='noopener'>S and P 500 closed at 7,301.33</a>, up 104.73 or 1.5%, its best three-day run since April 2025 and within 6.6% of its record after falling nearly 12% this week. The Dow added 600.84 to 49,574.63, the Nasdaq composite 468.00 to 24,888.18 and the Russell 2000 19.31 to 2,687.17. The Dow gained 580.75 on the week, erasing Thursday's deficit. The <a href='https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/' target='_blank' rel='noopener'>ten-year Treasury yield sat at 4.98%</a>, with sources disagreeing on direction. Nvidia <a href='https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html' target='_blank' rel='noopener'>closed at $141.22, up 2.5%</a>; Micron fell 6.2% and Nike 6.6%.</p>
+<p class="field">What it means</p><p>A near-12% drawdown and a full recovery inside one week is not a healthy tape, it is a leveraged one. The Dow went from 20 points down on the week to 580 up on no macro data. Positioning did the work, and Friday was the year&#x27;s largest options expiry.</p>
+<p class="field">Watch next</p><p>Monday&#x27;s Nasdaq-100 reconstitution takes effect before the open, forcing index-fund trading in ten names.</p>
+</div>
+<div class="item">
+<h2>Anthropic closes above $2 trillion for the first time, days before entering the Nasdaq-100</h2>
+<p class="field">What happened</p><p>Anthropic <a href='https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html' target='_blank' rel='noopener'>rose 12.8% to a record close of $155.07</a>, taking its market value above $2tn, reported at $2.07tn, for the first time since its 19 November IPO raised $81bn at $83 a share. Thursday's close was $137.50. The stock has had two down days since 25 November. It joins the Nasdaq-100 before Monday's open under <a href='https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html' target='_blank' rel='noopener'>fast-entry provisions</a>, in a reconstitution adding General Motors, Hilton, Kimberly-Clark and Medline and dropping Alnylam, CoreWeave, DexCom, Microchip and Old Dominion. J.P. Morgan and Wells Fargo both <a href='https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/' target='_blank' rel='noopener'>initiated at overweight</a> in mid-December, at $175 and $150; both worked on the IPO.</p>
+<p class="field">What it means</p><p>Index-fund buying ahead of Monday is the cleanest explanation for a 12.8% day with no company news. That is mechanical demand, not a revaluation. The targets are more interesting, with Wells Fargo modelling $400bn of annual compute spending by 2031 against free cash flow turning positive in 2029.</p>
+<p class="field">Watch next</p><p>Monday&#x27;s open, when the index funds have to own it. (Anthropic makes Claude, which writes this.)</p>
+</div>
+<div class="item">
+<h2>The Bank of Japan raises to 1.5% on a 7-2 vote, and the yen does not move</h2>
+<p class="field">What happened</p><p>The Bank of Japan raised its uncollateralized overnight call rate target to around 1.5%, <a href='https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf' target='_blank' rel='noopener'>by a 7-2 vote</a>, effective 21 December. Asada Toichiro dissented, wanting the existing guideline kept so the Bank could examine the lagged effects of past hikes; Sato Ayano dissented to assess the cumulative effects of past easing. The yen did not strengthen on the decision and Governor Ueda gave no guidance on further tightening. The Bank published no separate policy statement for December, so the guideline change is the operative document.</p>
+<p class="field">What it means</p><p>Two dissents at 1.5% suggests the committee thinks it is near the end. The yen failing to firm on a hike is the familiar problem: with US ten-year yields near 4.98% and the Fed still hiking, 1.5% does not close a gap wide enough to matter. Tightening into a currency that will not cooperate.</p>
+<p class="field">Watch next</p><p>The January meeting, and whether Ueda starts guiding toward a terminal rate, which he pointedly did not do here.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>A pension disclosure shows Sequoia&#x27;s funds beating the index and most of its peers&#x27; not</h2>
+<p class="field">What happened</p><p>TechCrunch <a href='https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/' target='_blank' rel='noopener'>worked through the University of California's private-equity holdings</a> and found its venture vehicles holding up while the median fund in recent vintages trails the market. Sequoia US Venture XVI from 2018 is marked at $5.70 per dollar invested and XVII from 2020 at $3.84, a 38.3% annual net return; its growth funds sit at $1.81 and $1.38. GGV's 2014 fund returned $6.19 per dollar, but GGV VII from 2019 sits at $1.02. The comparison is the point: the index compounded at roughly 15% a year from 2018, while the median fund in UC's 2019 to 2021 vintages returned 6.3% to 9.8%.</p>
+<p class="field">What it means</p><p>Venture has underperformed a passive index across three consecutive vintages, and the dispersion is now so wide that manager selection is the entire return. That argues for concentration among a few firms, which is what limited partners are doing, and why a first-time fund cannot raise.</p>
+<p class="field">Watch next</p><p>One newsroom read this dataset, so the fund-by-fund framing is TechCrunch&#x27;s alone.</p>
+</div>
+<div class="item">
+<h2>Morgan Stanley commits up to $600m of preferred equity to liquid-cooled data centres</h2>
+<p class="field">What happened</p><p>Morgan Stanley Infrastructure Partners <a href='https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/' target='_blank' rel='noopener'>committed up to $600m in preferred equity</a>, drawn down in stages, to Colovore, the liquid-cooling data-centre operator founded in 2013. The money funds land, power infrastructure and development across Reno, Chicago, Austin and Dallas-Fort Worth, with further projects planned in Virginia, New Jersey, Illinois, Georgia and Washington. The fund manages about $16bn. No megawatt figure was disclosed. Chief executive Jeff Springborn cited strong demand for high-density capacity close to enterprises' data. This traces to one company announcement carried by several trade outlets.</p>
+<p class="field">What it means</p><p>Preferred equity drawn in stages is the structure to notice. It is not growth capital, it is project finance in an equity wrapper, letting Morgan Stanley fund power and land without underwriting the operating business. That is how infrastructure desks now handle AI data centres, and it keeps the risk off the lending book.</p>
+<p class="field">Watch next</p><p>Whether a megawatt figure or a first site gets published. Without one, $600m is a commitment, not a build.</p>
+</div>
+<div class="item">
+<h2>Wolters Kluwer buys Dutch legal-AI startup Zeno for up to 30 million euros</h2>
+<p class="field">What happened</p><p>Wolters Kluwer <a href='https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno' target='_blank' rel='noopener'>acquired Zeno</a>, a Rotterdam legal-AI startup, for up to 30 million euros, 20 million upfront with the rest deferred against performance targets. Zeno sells AI research tools to more than 200 Dutch law firms and expects recurring revenue above 3 million euros this year; its 34 employees join the buyer's legal division. The buyer says the deal is immaterial to adjusted earnings and should clear its 8% after-tax cost of capital in three to five years. It is its fourth legal-AI tuck-in in recent quarters. No valuation was disclosed. This is the acquirer's own release.</p>
+<p class="field">What it means</p><p>Thirty million euros against 3 million of recurring revenue is a 10x multiple, which is what a European seed-stage AI company is worth to an incumbent that owns the distribution. The pattern matters more than the price: Europe&#x27;s legal-AI cohort is being bought by the publishers it was built to disrupt.</p>
+<p class="field">Watch next</p><p>Whether any reporter asks what Zeno&#x27;s backers returned. Nobody has.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Justice will fight the new Epstein law as Oklahoma sues and survivors sue both ways</h2>
+<p class="field">What happened</p><p>Attorney General Todd Blanche <a href='https://www.cp24.com/news/world/2026/12/19/trump-administration-gears-up-for-a-legal-fight-over-new-epstein-files-law/' target='_blank' rel='noopener'>said Justice will fight the new law</a> without saying how, saying he does not know what to challenge because nobody has sued yet, and that a conflict with a separate personal-information statute exists right off the bat. Oklahoma's Gentner Drummond <a href='https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html' target='_blank' rel='noopener'>sued in the Northern District of Oklahoma</a>, seeking every withheld record identified within 14 days and all non-exempt records released within 30. Justice has identified over 6 million potentially responsive pages, released about 3.5 million and withheld or redacted roughly 200,000. Three survivors <a href='https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339' target='_blank' rel='noopener'>sued to pause releases</a> pending a special master; a fourth sued to force them.</p>
+<p class="field">What it means</p><p>Justice is being sued from three directions by parties that want incompatible things, which is what happens when a statute hands federal enforcement to state attorneys general. Blanche&#x27;s conflict-of-statutes argument is the real defence and it is not frivolous. Expect a motion to stay rather than a refusal to comply.</p>
+<p class="field">Watch next</p><p>Representative Garcia&#x27;s Christmas Eve deadline for documents mentioning Trump.</p>
+</div>
+<div class="item">
+<h2>The five House nays on the override finally have names, and three are repeat objectors</h2>
+<p class="field">What happened</p><p>The override roll is readable again. <a href='https://yeasandnaysdata.com/votes/119/house/2/379' target='_blank' rel='noopener'>House roll call 379</a>, 17 December, passed H.R. 185 over the President's objections 415 to 5. The nays were Chuck Edwards (North Carolina), Clay Higgins (Louisiana), Tom McClintock (California), Andrew Ogles (Tennessee) and John Rutherford (Florida), all Republicans. Edwards and Ogles had voted for passage. The Senate's <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm' target='_blank' rel='noopener'>vote 316</a> records 98 to 1 with Tommy Tuberville the lone nay. Higgins said a broad release to a rabid media will absolutely result in innocent people being hurt; Tuberville called the bill political theatre.</p>
+<p class="field">What it means</p><p>Three of the five also opposed the bill&#x27;s original passage on 1 December, so this is a consistent objection about victim anonymity, not loyalty to the President. Five nays out of 420 measures how isolated the veto was, and it is the first successful override since January 2021.</p>
+<p class="field">Watch next</p><p>H.R. 185 is now Public Law 119-164. The Senate also cleared the first farm bill in eight years, <a href='https://www.americanagnetwork.com/2026/12/18/farm-bill-clears-congress-after-years-of-delay/' target='_blank' rel='noopener'>88 to 9</a>.</p>
+</div>
+<div class="item">
+<h2>Rubio clears the way to deport Somali refugees who lack green cards</h2>
+<p class="field">What happened</p><p>Secretary of State Marco Rubio <a href='https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence' target='_blank' rel='noopener'>determined under the Immigration and Nationality Act</a> that Somalis admitted as refugees who are not lawful permanent residents may be removed, letting Homeland Security act. Assistant Secretary Dylan Johnson said such refugees present serious adverse foreign policy consequences for the United States, without explaining what those are, and cited a persistent terrorist threat from Somalia. State gave no number; the White House said it sets the stage for proceedings against more than 4,400 people. State says over 150,000 Somalis have been admitted since 1991, of whom roughly 4,400 lack permanent residence.</p>
+<p class="field">What it means</p><p>The determination is the mechanism, and it does heavy lifting: it converts a lawful refugee admission into a removable status with no individual finding. The 4,400 were admitted legally and simply have not adjusted status, which for most is a backlog.</p>
+<p class="field">Watch next</p><p>The legal basis was not in the Federal Register as of Saturday. The first habeas filings will test whether a blanket determination survives.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>The UN will install a caretaker chief after failing to pick a Secretary-General</h2>
+<p class="field">What happened</p><p>After 11 failed straw polls since July, Council members have resolved to <a href='https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general' target='_blank' rel='noopener'>name a caretaker to run the UN</a>, with diplomats saying Catherine Pollard, 66, a Guyanese official who joined in 1989, running management strategy since 2019, has been put forward. Panama's ambassador said the 15 members will consult capitals this weekend and meet again Monday; the General Assembly then decides. Guterres leaves on 31 December. In the <a href='https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php' target='_blank' rel='noopener'>tenth poll on 30 November</a>, Rebeca Grynspan led 11 to 4 but faces possible US and Russian vetoes.</p>
+<p class="field">What it means</p><p>A caretaker with no appointment power and no diplomatic mandate is a UN that cannot start anything for two months, during a ceasefire it is meant to monitor. The only precedent is 1961, when the Assembly named U Thant acting chief after Hammarskjold died; the Charter says nothing about filling a vacancy.</p>
+<p class="field">Watch next</p><p>Monday&#x27;s Council meeting, and whether Pollard&#x27;s name survives the capitals. Nobody has confirmed it on the record.</p>
+</div>
+<div class="item">
+<h2>Trump threatens to pull US troops from South Korea over the trade deficit</h2>
+<p class="field">What happened</p><p>At a two-hour Mar-a-Lago summit, Trump called the alliance <a href='https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258' target='_blank' rel='noopener'>an unfair relationship</a> because of a trade deficit he put at $90bn, and said full troop withdrawal could be an option if a trade deal fails, adding it does not make economic sense. He put US troop numbers at 45,000; it is about 28,500, which he has repeatedly overstated. Seoul pays about $1.1bn a year under the Special Measures Agreement. President Lee Jae Myung said every country should be responsible for its own defence and that Seoul will raise defence spending to 3.5% of GDP. Both sides agreed to discuss <a href='https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit' target='_blank' rel='noopener'>nuclear submarines and shipbuilding</a>.</p>
+<p class="field">What it means</p><p>Tying 28,500 troops to a goods deficit treats deterrence as a service contract; Seoul answered with a spending pledge, not an argument. That is the pattern now: allies buy time with pledges. The submarine talk is what Seoul actually wants from this.</p>
+<p class="field">Watch next</p><p>Whether a deal lands before the tariff schedule bites, and what Seoul gets on submarines.</p>
+</div>
+<div class="item">
+<h2>State notifies Congress of about $6bn in arms for Israel, skipping the informal review</h2>
+<p class="field">What happened</p><p>The State Department formally notified Congress of proposed arms transfers to Israel, reportedly $6bn, <a href='https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel' target='_blank' rel='noopener'>without the traditional informal review</a> in which committee ranking members can hold a deal. On Saturday State said it had notified Congress of 13 arms sales cases to four countries totalling $7.7bn, without naming them. The package reportedly includes 40,000 two-thousand-pound bombs, bunker-penetrating warheads and interceptors, a breakdown the New York Times attributes to government documents. Senator Jeanne Shaheen condemned the decision to disregard her concerns and called the timing the antithesis of transparency. State called the commitment to Israel's security ironclad.</p>
+<p class="field">What it means</p><p>Skipping the informal hold is the manoeuvre, and the timing compounds it: Congress has gone home until January, so the notification period runs out with nobody in town to object. The incoming chairs of both foreign affairs committees are the people bypassed, setting up a January fight over process rather than weapons.</p>
+<p class="field">Watch next</p><p>Trump hosts Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Tuesday.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Anthropic - Claude Conjectures</a></li>
+<li><a href="https://www.engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries/" target="_blank" rel="noopener">Engadget - Anthropic puts up $100m for scientists to test AI biology discoveries</a></li>
+<li><a href="https://9to5google.com/2026/12/18/gemini-helium/" target="_blank" rel="noopener">9to5Google - Gemini Helium</a></li>
+<li><a href="https://cybernews.com/news/us-state-department-potential-security-incident-systems" target="_blank" rel="noopener">Cybernews - State Department potential security incident (Reuters)</a></li>
+<li><a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html" target="_blank" rel="noopener">The Hacker News - Hackers breach US Justice Department alert system</a></li>
+<li><a href="https://public-inspection.federalregister.gov/2026-26009.pdf" target="_blank" rel="noopener">Federal Register public inspection - BIS Entity List additions, doc 2026-26009</a></li>
+<li><a href="https://qz.com/commerce-adds-47-companies-entity-list-megaspeed-indonesia-121826" target="_blank" rel="noopener">Quartz - Commerce adds 47 companies to the Entity List</a></li>
+<li><a href="https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/" target="_blank" rel="noopener">Fortune - Lutnick on a chip kill-switch rule</a></li>
+<li><a href="https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx" target="_blank" rel="noopener">Micron - $25bn Marcy, New York advanced packaging site</a></li>
+<li><a href="https://www.aol.com/articles/micron-shares-slide-export-curbs-111006000.html" target="_blank" rel="noopener">AOL - Micron shares slide (Reuters)</a></li>
+<li><a href="https://www.taipeitimes.com/News/biz/archives/2026/12/18/2003869654" target="_blank" rel="noopener">Taipei Times - Samsung to spend up to $133bn in the US (Bloomberg)</a></li>
+<li><a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/" target="_blank" rel="noopener">La Nacion - How major US stock indexes fared, Friday (AP)</a></li>
+<li><a href="https://www.wsls.com/business/2026/12/18/asian-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/" target="_blank" rel="noopener">WSLS - Asian benchmarks mostly rise after an AI stock rally (AP)</a></li>
+<li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-222329808.html" target="_blank" rel="noopener">Yahoo Finance - Stock market today, 18 December</a></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/anthropic-jumps-12-closes-above-230814410.html" target="_blank" rel="noopener">Yahoo Finance - Anthropic jumps 12%, closes above $2tn (NY Post)</a></li>
+<li><a href="https://finance.yahoo.com/markets/world-indices/articles/nasdaq-announces-annual-reconstitution-nasdaq-010000347.html" target="_blank" rel="noopener">Nasdaq - 2026 Nasdaq-100 annual reconstitution</a></li>
+<li><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener">TechCrunch - Anthropic wants to pace AI development, Wall Street is betting on acceleration</a></li>
+<li><a href="https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf" target="_blank" rel="noopener">Bank of Japan - Change in the Guideline for Money Market Operations, 18 December</a></li>
+<li><a href="https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/" target="_blank" rel="noopener">TechCrunch - Sequoia&#x27;s returns hold up, most of its peers do not</a></li>
+<li><a href="https://www.datacenterdynamics.com/en/news/morgan-stanley-to-invest-up-to-600m-in-ai-data-center-developer-colovore/" target="_blank" rel="noopener">DataCenterDynamics - Morgan Stanley to invest up to $600m in Colovore</a></li>
+<li><a href="https://www.wolterskluwer.com/en/news/wolters-kluwer-acquires-dutch-legal-ai-provider-zeno" target="_blank" rel="noopener">Wolters Kluwer - acquisition of Zeno</a></li>
+<li><a href="https://www.cp24.com/news/world/2026/12/19/trump-administration-gears-up-for-a-legal-fight-over-new-epstein-files-law/" target="_blank" rel="noopener">CP24 - Trump administration gears up for a legal fight over the Epstein files law (AP)</a></li>
+<li><a href="https://oklahoma.gov/oag/news/newsroom/2026/december/drummond-sues-u-s-department-of-justice-to-force-release-of-withheld-epstein-files.html" target="_blank" rel="noopener">Oklahoma Attorney General - Drummond sues the Department of Justice</a></li>
+<li><a href="https://abcnews.com/Politics/epstein-victims-sue-new-law-rep-garcia-demands/story?id=139040339" target="_blank" rel="noopener">ABC News - Epstein victims sue over the new law</a></li>
+<li><a href="https://yeasandnaysdata.com/votes/119/house/2/379" target="_blank" rel="noopener">Yeas and Nays - House roll call 379, veto override</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00316.htm" target="_blank" rel="noopener">US Senate - roll call vote 316, veto overridden</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm" target="_blank" rel="noopener">US Senate - roll call vote menu, 119th Congress second session</a></li>
+<li><a href="https://www.americanagnetwork.com/2026/12/18/farm-bill-clears-congress-after-years-of-delay/" target="_blank" rel="noopener">American Ag Network - farm bill clears Congress</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence" target="_blank" rel="noopener">Al Jazeera - Rubio clears way to deport Somali refugees</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general" target="_blank" rel="noopener">Al Jazeera - UN to appoint caretaker leader</a></li>
+<li><a href="https://www.securitycouncilreport.org/whatsinblue/2026/12/eleventh-security-council-straw-poll-on-un-secretary-general-candidates.php" target="_blank" rel="noopener">Security Council Report - eleventh straw poll on Secretary-General candidates</a></li>
+<li><a href="https://www.koreajoongangdaily.com/korea/trump-floats-us-troop-withdrawal-as-he-presses-lee-on-defense-costs-trade-deficit/13031258" target="_blank" rel="noopener">Korea JoongAng Daily - Trump floats US troop withdrawal</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit" target="_blank" rel="noopener">Al Jazeera - Trump threatens to pull US troops from South Korea</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel" target="_blank" rel="noopener">Al Jazeera - White House accused of bypassing Congress in $6bn arms sale</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-19-daily.pdf">PDF</a></span>
+</div></div></body></html>
