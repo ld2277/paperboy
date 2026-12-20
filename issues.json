@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-20",
+  "kind": "daily",
+  "dateline": "Sunday, December 20, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-20-daily.html",
+  "pdf": "pdf/2026-12-20-daily.pdf",
+  "standfirst": "Anthropic says the next Opus will refuse to help with the research that builds models like it \u2014 the first time a frontier lab has capped a capability its rivals still sell."
+ },
+ {
   "date": "2026-12-19",
   "kind": "daily",
   "dateline": "Saturday, December 19, 2026",
