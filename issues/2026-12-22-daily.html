@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Tuesday, December 22, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Tuesday, December 22, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">An export-control bill nobody voted against cleared Congress, and Asian chip shares spent Tuesday pricing it in.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Anthropic ships Opus 5.6, and a classifier that will not help you pretrain</h2>
+<p class="field">What happened</p><p>Anthropic released <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>Claude Opus 5.6 and Sonnet 5.6</a> on Monday. Opus 5.6 scores 57.6% on FrontierCode 2.0 at its highest effort setting, against 44.1% for OpenAI GPT-6.3 Astra and 46.2% for Gemini 4 Neon; Terminal-Bench 4.1 goes 73.0% to Astra 67.3%. Prices are unchanged at $4 and $20 per million tokens. The news is the other half: Opus 5.6 now carries a classifier that routes work on pretraining data, tokenizers, architectures, optimizers and scaling down to Opus 5.5. Anthropic puts it at fewer than 0.1% of sessions.</p>
+<p class="field">What it means</p><p>Co-founder Sam McCandlish <a href='https://www.anthropic.com/news/expanding-safeguards-ai-research'>set out the policy on Friday</a>, saying Anthropic had delayed its own next pretraining run by at least six weeks. Hugging Face chief Clement Delangue called the block a very bad decision that makes the world much more unsafe, in remarks reported by CNBC.</p>
+<p class="field">Watch next</p><p>Whether any rival adopts the same block. The benchmark comparison is not like-for-like on effort setting.</p>
+</div>
+<div class="item">
+<h2>OpenAI opens an unreleased model to invited partners</h2>
+<p class="field">What happened</p><p>OpenAI announced Voyager on Monday, a programme giving a limited set of companies access to GPT-Ada, an unreleased model. <a href='https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/'>TechCrunch names AMD, Shopify and Epic Games</a>; pricing is undisclosed. On OpenAI’s own <a href='https://deploymentsafety.openai.com/gpt-ada'>deployment-safety page</a>, GPT-Ada scores 38.31 of 100 on the Vals RSI index, which measures a model’s ability to do AI research, up from 29.01 for GPT-6.2 Astra and first among models Vals has tested.</p>
+<p class="field">What it means</p><p>Researcher Noam Brown put it plainly: “I think it’s quite possible, perhaps even likely, that AI research follows a similar trajectory to math.” Six outside labs tested Ada before release, but none appear to have tested alignment, and the engineering figures are OpenAI’s own and unaudited.</p>
+<p class="field">Watch next</p><p>Whether any Voyager partner publishes a result OpenAI did not supply.</p>
+</div>
+<div class="item">
+<h2>Mathematicians start reading an 896-page proof</h2>
+<p class="field">What happened</p><p>OpenAI claimed on 19 December, just outside this window, to have proved the Birch and Swinnerton-Dyer conjecture, one of four remaining Millennium Prize Problems. The first substantive expert reaction landed Monday. <a href='https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/'>Quanta reports</a> a manuscript of 896 pages and a Lean formalisation of nearly 2.1 million lines, independently verified by Andrew Sutherland of MIT among others. The technique, arithmetic tensor geometry, was reportedly also turned on the abc conjecture.</p>
+<p class="field">What it means</p><p>Duke number theorist Samit Dasgupta called it “theory-building at the highest level” while adding that he does not claim to understand arithmetic tensor geometry. Lean verification establishes that the argument is internally valid. It does not establish that anyone has read it.</p>
+<p class="field">Watch next</p><p>A referee report. Nobody has yet had time to unpack the proof in detail.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>What the chip export bill actually does</h2>
+<p class="field">What happened</p><p>The Export Controls Modernization Act, which cleared Congress on Monday, is <a href='https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm'>one consolidated bill</a>, not the bundle of four named Acts most coverage describes. Section 2 creates a licence requirement for covered integrated circuits sold to countries of concern, with rules on remote and cloud access due in 60 days and Congress owed 15 days’ notice before any licence is approved. Section 4, titled simply Chip security, requires location verification and audits on covered exports, excluding CPUs and non-data-centre products.</p>
+<p class="field">What it means</p><p><a href='https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252'>ABC News reports</a> two performance tiers, Nvidia’s advanced Blackwell parts restricted and the older H200 covered. Putting thresholds in statute rather than a Commerce rule makes them much harder to loosen later. Section 5 stretches the statute of limitations to ten years.</p>
+<p class="field">Watch next</p><p>The 60-day cloud-access rulemaking, and whether the President signs before year-end.</p>
+</div>
+<div class="item">
+<h2>Asian chip shares take the bill badly</h2>
+<p class="field">What happened</p><p>Taipei closed Tuesday with the <a href='https://news.cnyes.com/news/id/6701495'>TAIEX down 853.2 points, or 2.16%, at 38,667.49</a>, through both its monthly moving average and the 39,000 line, on NT$707.186bn of turnover. TSMC fell NT$50 to NT$2,145. <a href='https://money.udn.com/money/story/12509/9955728'>Electronics fell 2.45%</a>, with electronic components down 5.08% and several substrate makers limit-down. In Seoul the <a href='https://view.asiae.co.kr/article/2026122215460969436'>KOSPI fell 2.21% to 5,173.41</a>: Samsung Electronics closed 3.61% lower at 178,900 won, SK hynix 5.21% lower at 1,182,000 won.</p>
+<p class="field">What it means</p><p>Reporting on the ground ties the fall to the export controls landing on top of existing AI-financing nerves. Taiwan’s national stabilisation fund was buying and short-selling restrictions stayed in force. Foreigners sold Korean shares for a thirteenth straight session.</p>
+<p class="field">Watch next</p><p>The New York close at 21:00 UTC, the first US read on the bill.</p>
+</div>
+<div class="item">
+<h2>Taipei says its firms will comply, and keeps its head down</h2>
+<p class="field">What happened</p><p>Taiwan’s economics ministry said on Tuesday that Taiwanese manufacturers <a href='https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924'>would work with international customers and business partners to comply</a> with the new US controls, in CNA copy carried by the Taipei Times. The ministry framed Taiwan’s exposure narrowly: its role in advanced AI chips is contract manufacturing, and its equipment suppliers mostly build components to foreign specifications. It named no official and did not address how chip tracking would work.</p>
+<p class="field">What it means</p><p>That is a deliberate minimisation. Location verification on covered exports lands on whoever physically makes and ships the chip, which in advanced AI silicon is overwhelmingly TSMC.</p>
+<p class="field">Watch next</p><p>Whether TSMC comments. Its January earnings call is the next scheduled chance.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Starship flies, and SpaceX catches the booster again</h2>
+<p class="field">What happened</p><p>Starship Flight 16 lifted off from Starbase at about 21:14 UTC on Monday, a day late after a ground-side propellant leak scrubbed the first attempt. The Super Heavy booster <a href='https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/'>returned to the tower and was caught</a>, the first catch since March 2025 and, per Spaceflight Now, the first of a third-generation booster. The roughly 22-hour mission is deploying 24 Starlink satellites, against 26 on Flight 15.</p>
+<p class="field">What it means</p><p>The booster was never the open question; the ship is. Flight 15 managed the first ship catch, and repeating it with a V3 vehicle is what turns a demonstration into a cadence.</p>
+<p class="field">Watch next</p><p>The ship-catch attempt at about 19:46 UTC today, with heatshield performance the stated test goal.</p>
+</div>
+<div class="item">
+<h2>Capital One buys Cars.com for about $993m</h2>
+<p class="field">What happened</p><p>Capital One agreed on Monday to acquire Cars.com at <a href='https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/d193636dex991.htm'>$17.00 a share in cash</a>, valuing its equity at about $993m. The structure is a cash tender offer with a back-end merger, so there is no shareholder vote; closing is guided to the first quarter of 2027, subject to US and Canadian antitrust clearance and a non-waivable minimum tender. Cars.com’s termination fee is $30m. Bloomberg puts the price at a 33% premium to Friday’s close.</p>
+<p class="field">What it means</p><p>Capital One already runs Auto Navigator and Dealer Navigator. Buying the marketplace that nearly 20,000 dealers list on moves it from financing cars to owning the shop window. This is a lender buying distribution.</p>
+<p class="field">Watch next</p><p>The antitrust filings, due by 8 January, and the offer’s expiry on or after 29 January.</p>
+</div>
+<div class="item">
+<h2>Amazon contracts an entire nuclear plant</h2>
+<p class="field">What happened</p><p>Vistra <a href='https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm'>disclosed on Monday</a> a twenty-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from its Beaver Valley nuclear plant, beginning 1 January 2027 and fully ramped by 1 January 2029. That is the whole plant. The two also signed a funding development agreement to study a 960 MW X-energy small modular reactor on the site. No pricing is disclosed.</p>
+<p class="field">What it means</p><p>Full-output nuclear contracts keep arriving because data centres need firm power nobody has to build. The reactor study is the opposite bet: it only pays if Amazon still wants this capacity in the 2030s.</p>
+<p class="field">Watch next</p><p>Any price disclosure in Vistra’s next annual report, and whether the reactor study becomes an order.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">Genuinely thin, and the one dated feed is backfill: three of the largest rounds posted to it on Monday had in fact broken days or months earlier. One item survived sourcing.</p>
+<div class="item">
+<h2>Dalpha raises $35m to model how people react</h2>
+<p class="field">What happened</p><p>Seoul-based Dalpha, founded in 2023, <a href='https://en.prnasia.com/releases/global/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-561400.shtml'>announced a $35m Series A</a> on Monday, 47bn won, to build what it calls social world models: general-purpose models that simulate how people and markets respond to a business decision such as a price change or a launch. Investors include K2 Investment Partners, Legend Capital, KRAFTON, Mirae Asset Venture Investment and DSC Investment. No lead investor and no valuation were named.</p>
+<p class="field">What it means</p><p>Simulated consumer response is a market that has swallowed money before, usually because the simulation is unfalsifiable until the decision has already been made. The claim of more than 300 enterprise customers is company-supplied and unaudited.</p>
+<p class="field">Watch next</p><p>Whether any customer publishes a backtest.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>House clears the chip export bill 331 to nothing</h2>
+<p class="field">What happened</p><p>The House passed S. 6088 under suspension of the rules on Monday, <a href='https://yeasandnaysdata.com/votes/119/house/2/382/'>331 to zero on roll call 382</a>, with 101 members not voting: Republicans 166-0 with 52 absent, Democrats 165-0 with 48. Because the House took up the Senate bill without amendment, the measure has cleared Congress. The Senate passed it by unanimous consent on Sunday, which left no roll call there.</p>
+<p class="field">What it means</p><p>A unanimous vote with a quarter of the chamber absent, on the last working day before Christmas, is a bill nobody wanted to be recorded against and nobody stayed in town for. Export controls on China are now the least contested thing in Washington.</p>
+<p class="field">Watch next</p><p>Presentment and signature. Neither is recorded in any primary yet.</p>
+</div>
+<div class="item">
+<h2>Texas wildfire relief dies on a Haiti trade shell</h2>
+<p class="field">What happened</p><p>Minutes later the House failed to concur in the Senate’s amendments to H.R. 6504, <a href='https://yeasandnaysdata.com/votes/119/house/2/383/'>182 to 150 on roll call 383</a>, forty short of the two-thirds needed. Democrats voted 150 against and 15 for; Republicans were 167-0. The vote page carries the House-stage title, the Haiti Economic Lift Program Extension Act; the Senate had replaced the text with tax relief for victims of the 2024 Smokehouse Creek and Windy Deuce fires.</p>
+<p class="field">What it means</p><p>Ways and Means chairman Jason Smith <a href='https://abc7amarillo.com/news/local/congressman-ronny-jackson-says-democrats-blocked-wildfire-tax-relief-for-texas-panhandle-victims-smokehouse-creek-windy-deuce-hr-6504'>has said</a> those fires never got a major disaster declaration, which is why they sat outside relief extended to other wildfires. No Democrat has put an explanation on the record.</p>
+<p class="field">Watch next</p><p>Whether the relief reappears in the next tax vehicle, or dies with the session.</p>
+</div>
+<div class="item">
+<h2>Congress’s last day was mostly failing to pass things</h2>
+<p class="field">What happened</p><p>The Senate transacted no business at all: a <a href='https://www.dailypress.senate.gov/'>pro forma session</a> at 10 a.m. Monday, Senator Lummis presiding. The House’s first recorded vote of the day, on S. 2440, a Franklin County land conveyance in Mississippi, <a href='https://yeasandnaysdata.com/votes/119/house/2/381/'>also failed under suspension</a>, 159 to 173, Republicans 159-9 and Democrats 0-164. Of sixteen suspension items listed for the week, one passed.</p>
+<p class="field">What it means</p><p>Suspension needs two-thirds, so a minority that turns up can kill anything. Three recorded votes, two failures, and no action at all on the defence authorisation, appropriations or the farm bill before the holiday.</p>
+<p class="field">Watch next</p><p>When either chamber next sits, and whether the NDAA returns in January.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Manila sets a vice-presidential vote, and nobody agrees on the threshold</h2>
+<p class="field">What happened</p><p>Senate President Sherwin Gatchalian said on Monday the Senate is <a href='https://www.pna.gov.ph/article/senate-targets-wednesday-confirmation-of-sotto-as-vp'>targeting Wednesday</a>, its last session day, to vote on confirming Tito Sotto as vice president. He put the requirement at eleven votes, using the twenty-member base from Sara Duterte’s impeachment trial. Senator Robin Padilla <a href='https://newsinfo.inquirer.net/2361111/padilla-may-not-vote-for-sottos-vp-nomination-as-but-wishes-him-success'>said separately</a> that senators who voted against conviction, himself among them, would do better to abstain. Sotto has said a simple majority of those present suffices.</p>
+<p class="field">What it means</p><p>The constitution requires a majority of all the Members of both Houses, voting separately. The Senate seats twenty-four, which reads as thirteen, not eleven. Gatchalian’s authority for the lower number is a quorum case, not one on a fixed threshold.</p>
+<p class="field">Watch next</p><p>Wednesday’s count, and whether anyone puts the arithmetic before a court.</p>
+</div>
+<div class="item">
+<h2>Anwar freezes his cabinet while he waits for letters</h2>
+<p class="field">What happened</p><p>Anwar Ibrahim said at a Putrajaya press conference on Tuesday that he has <a href='https://www.freemalaysiatoday.com/category/nation/2026/12/22/anwar-to-defer-decisions-on-cabinet-until-resignation-letters-received'>deferred decisions on his line-up</a> until Barisan Nasional ministers and deputy ministers actually send resignation letters. BN withdrew from his unity government on Monday. Anwar said the king conveyed the same intention to wait at an audience that morning, and that some BN ministers told him they were willing to keep serving.</p>
+<p class="field">What it means</p><p>That last claim is Anwar’s own, at his own press conference, with no minister named and no BN confirmation, and it is the only version of events on the record. No confidence motion has been tabled and Parliament is not sitting.</p>
+<p class="field">Watch next</p><p>The letters, and whether BN’s leadership confirms anyone is staying.</p>
+</div>
+<div class="item">
+<h2>Poland charges four over GRU-directed arson</h2>
+<p class="field">What happened</p><p>Poland’s internal security agency said on Monday it had charged four Polish nationals aged 30 to 42 with espionage over arson carried out and planned for Russia, <a href='https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots'>AFP reports via Al Jazeera</a>. Two are accused over a July arson attack on a centre for Ukrainian refugees in Riga; two others allegedly planned to burn a Gdansk warehouse holding tyres bound for Ukraine’s military. All four were detained on 19 November and held for three months pre-trial.</p>
+<p class="field">What it means</p><p>The agency says the GRU issued instructions through an Italian intermediary, detained in Latvia on 10 November, and that the group was paid in cryptocurrency. That is a security service’s account of its own operation, untested in court.</p>
+<p class="field">Watch next</p><p>Charges against the Italian national, and whether the Latvian and Polish cases are joined.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://abc7amarillo.com/news/local/congressman-ronny-jackson-says-democrats-blocked-wildfire-tax-relief-for-texas-panhandle-victims-smokehouse-creek-windy-deuce-hr-6504" target="_blank" rel="noopener">ABC 7 Amarillo - Jackson says Democrats blocked wildfire tax relief</a></li>
+<li><a href="https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252" target="_blank" rel="noopener">ABC News - House votes on Senate-passed chip export control package</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots" target="_blank" rel="noopener">Al Jazeera - Poland detains four suspected of Russia-linked arson plots</a></li>
+<li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic - Claude Opus 5.6 and Sonnet 5.6</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic - Expanding safeguards for AI research</a></li>
+<li><a href="https://news.cnyes.com/news/id/6701495" target="_blank" rel="noopener">Anue cnyes - Taiwan market close, 22 December</a></li>
+<li><a href="https://view.asiae.co.kr/article/2026122215460969436" target="_blank" rel="noopener">Asiae - KOSPI close, 22 December</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/d193636dex991.htm" target="_blank" rel="noopener">Capital One 8-K exhibit 99.1 - acquisition of Cars.com</a></li>
+<li><a href="https://money.udn.com/money/story/12509/9955728" target="_blank" rel="noopener">Economic Daily News - electronics sector close</a></li>
+<li><a href="https://www.freemalaysiatoday.com/category/nation/2026/12/22/anwar-to-defer-decisions-on-cabinet-until-resignation-letters-received" target="_blank" rel="noopener">Free Malaysia Today - Anwar to defer cabinet decisions</a></li>
+<li><a href="https://newsinfo.inquirer.net/2361111/padilla-may-not-vote-for-sottos-vp-nomination-as-but-wishes-him-success" target="_blank" rel="noopener">Inquirer - Padilla may not vote for Sotto nomination</a></li>
+<li><a href="https://deploymentsafety.openai.com/gpt-ada" target="_blank" rel="noopener">OpenAI - GPT-Ada deployment safety addendum</a></li>
+<li><a href="https://en.prnasia.com/releases/global/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-561400.shtml" target="_blank" rel="noopener">PR Newswire Asia - Dalpha raises $35 million Series A</a></li>
+<li><a href="https://www.pna.gov.ph/article/senate-targets-wednesday-confirmation-of-sotto-as-vp" target="_blank" rel="noopener">Philippine News Agency - Senate targets Wednesday confirmation of Sotto</a></li>
+<li><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/" target="_blank" rel="noopener">Quanta Magazine - OpenAI claims another Millennium Prize Problem</a></li>
+<li><a href="https://www.dailypress.senate.gov/" target="_blank" rel="noopener">Senate Daily Press - 21 December session</a></li>
+<li><a href="https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/" target="_blank" rel="noopener">SpacePolicyOnline - Starship Flight 16 lifts off, booster returns for a catch</a></li>
+<li><a href="https://www.taipeitimes.com/News/front/archives/2026/12/22/2003869924" target="_blank" rel="noopener">Taipei Times - Taiwan firms to comply with US chip controls</a></li>
+<li><a href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/" target="_blank" rel="noopener">TechCrunch - OpenAI wants partners for GPT-Ada</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm" target="_blank" rel="noopener">Vistra 8-K - Beaver Valley agreement with Amazon</a></li>
+<li><a href="https://yeasandnaysdata.com/votes/119/house/2/381/" target="_blank" rel="noopener">Yeas and Nays - House roll call 381</a></li>
+<li><a href="https://yeasandnaysdata.com/votes/119/house/2/382/" target="_blank" rel="noopener">Yeas and Nays - House roll call 382</a></li>
+<li><a href="https://yeasandnaysdata.com/votes/119/house/2/383/" target="_blank" rel="noopener">Yeas and Nays - House roll call 383</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088es/html/BILLS-119s6088es.htm" target="_blank" rel="noopener">govinfo - S. 6088 engrossed text</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-22-daily.pdf">PDF</a></span>
+</div></div></body></html>
