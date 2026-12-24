@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Thursday, December 24, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Thursday, December 24, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Trump is sitting on the chip export bill and will not rule out a veto — while his Treasury quietly bought six more months of trade peace with Beijing.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Altman asks for a federal AI agency — one that would cap capability, not just deployment</h2>
+<p class="field">What happened</p><p>Sam Altman posted on X on 23 December calling for a new federal agency to protect the public from AI harms. As <a href='https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/'>TechCrunch renders the post</a>, it would cover only the most capable labs, and only systems reasonably able to cause catastrophic harm; those would have to observe “common capability limits” and meet “safety case requirements” before going further. Longer term, he wrote, the agency would need to limit how smart AI can be relative to people, with that ceiling rising as human capability rises. He named no agency and proposed no statute.</p>
+<p class="field">What it means</p><p>A frontier-lab chief asking for a statutory ceiling on capability — not merely on release — is a different ask from the licensing regimes debated so far, and it lands while the White House sits on a chip bill the industry opposes. No rival lab head had answered.</p>
+<p class="field">Watch next</p><p>Whether another lab or a member of Congress picks the idea up when the session resumes in January.</p>
+</div>
+<div class="item">
+<h2>Palo Alto Networks is buying Terra Security, an AI red-teaming startup</h2>
+<p class="field">What happened</p><p>Palo Alto Networks said on Wednesday it will acquire <a href='https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/'>Terra Security</a>, an Israeli startup that stress-tests corporate networks and web applications using AI agents alongside human testers to simulate attacks and surface exploitable flaws. Palo Alto disclosed no price; TechCrunch reports that Calcalist put it at about $550m, which is second-hand and uncorroborated elsewhere. Chief executive Nikesh Arora said Terra will “help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.” No closing date was given.</p>
+<p class="field">What it means</p><p>The pitch for the category is that the only answer to agents that find bugs is agents that find them first. If the Calcalist figure is near right, it is a large sum for a company with no disclosed revenue — which says what offensive-security talent now costs.</p>
+<p class="field">Watch next</p><p>A purchase price in Palo Alto’s next quarterly filing, and a stated close date.</p>
+</div>
+<div class="item">
+<h2>Cloudflare says incident-response calls are up 3,000% this month</h2>
+<p class="field">What happened</p><p>Cloudflare <a href='https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/'>reported</a> that calls to its incident-response team have risen 3,000% since 1 December, which it attributes to AI-driven attacks scaling up. It gave no baseline count, so the percentage is unanchored — this is the company’s own characterisation of demand for its own paid service, not a measured volume. For scale, its infrastructure blocked an average of 190 billion cyber threats a day in the second quarter of 2025, a figure counting suspicious network requests rather than distinct attacks. Its blog: “Non-production systems need production-level security or, better yet, an identity-gated edge.”</p>
+<p class="field">What it means</p><p>The missing denominator is the reason to read this carefully, and a vendor reporting a surge in demand for its own service is the softest class of evidence there is. The specific advice is the useful part: whatever is happening is landing on staging and test systems nobody bothered to harden.</p>
+<p class="field">Watch next</p><p>Whether a second vendor, or CISA, reports the same shape in January.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Chips bounce back: the SOX adds 1.7% as Wall Street rallies, and Taipei follows</h2>
+<p class="field">What happened</p><p>Wall Street rose across the board on Wednesday, the first full session after S&amp;P cut Nvidia’s credit rating. The Dow closed at 50,106.46, up 325.23 points or 0.7%; the S&amp;P 500 at 7,378.44, up 60.37 or 0.8%; the Nasdaq Composite at 25,028.96, up 282.98 or 1.1% (<a href='https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html'>AP</a>, <a href='https://news.cnyes.com/news/id/6703128'>cnyes</a>). The <a href='https://indexes.nasdaqomx.com/Index/History/SOX'>Philadelphia Semiconductor Index</a> closed at 9,831.26, up 167.91 or 1.7%. Nvidia <a href='https://news.sbs.co.kr/english/article.do?news_id=N1008907765'>rose about 4.4%</a> to roughly $140.8, recovering most of Tuesday’s 4.6% fall. <a href='https://focustaiwan.tw/business/202612240007'>Taipei followed on Thursday</a> — the Taiex up 2.06% to 38,040.02 — while <a href='https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes'>Seoul</a> opened 1.34% higher and closed up only 0.44%.</p>
+<p class="field">What it means</p><p>Tuesday’s selloff was about the export bill, not anything in Nvidia’s accounts, and Wednesday reversed most of it on one newspaper report about one customer (below). A tape that moves 4% in its largest company on second-hand sourcing has no independent view of what it is pricing.</p>
+<p class="field">Watch next</p><p>Christmas Eve is a half session — the US bell is 13:00 ET, 18:00 UTC. Full trading resumes Monday 28 December.</p>
+</div>
+<div class="item">
+<h2>SpaceX may buy $250bn of Nvidia chips next year, the New York Times reports</h2>
+<p class="field">What happened</p><p>The New York Times reported on Wednesday, citing a person familiar with Nvidia’s finances, that SpaceX plans to buy about $250bn of Nvidia chips in 2027 — around a third of Nvidia’s projected $700bn of sales (<a href='https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt'>Oninvest</a>). One of the paper’s sources said SpaceX has already become Nvidia’s largest customer, and that its AI division runs roughly two million advanced Nvidia chips today. Musk, SpaceX and Tesla did not respond to the paper. Every element rests on that one report and its unnamed sources.</p>
+<p class="field">What it means</p><p>The concentration is the story. A third of the largest chipmaker’s revenue coming from one private company is exposure Nvidia does not currently break out, and it would make SpaceX’s own fundraising a semiconductor variable. Until Nvidia or SpaceX says otherwise, treat all of it as one report with anonymous sourcing.</p>
+<p class="field">Watch next</p><p>Nvidia’s next quarterly filing, and whether it names any customer above 10% of revenue.</p>
+</div>
+<div class="item">
+<h2>Memory makers are locking in supply for seven years, not five</h2>
+<p class="field">What happened</p><p>Micron’s fiscal 2027 first-quarter report extended the period over which it expects to recognise revenue from contracted supply from five years to seven, with remaining performance obligations rising from $134bn to $172bn and customer security-deposit refunds pushed from 2029–2031 out to 2028–2033, <a href='https://longbridge.com/en/news/309669893'>according to Cailian Press</a>. Samsung said at its October results that it had signed long-term agreements with ten major customers, locking in orders equal to 70% of capacity through 2030; SK hynix has agreements with fourteen customers covering more than half its 2027–2028 capacity (<a href='https://en.sedaily.com/finance/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years-1'>Seoul Economic Daily</a>).</p>
+<p class="field">What it means</p><p>Buyers paying to be certain of memory years out is what a shortage looks like before it reaches prices. The deposit schedule is the tell: customers are putting money down and waiting longer to get it back. The Samsung and SK hynix figures are October disclosures, not news.</p>
+<p class="field">Watch next</p><p>Samsung and SK hynix report fourth-quarter results in late January.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>The US and China extend their trade truce six months, to 10 July</h2>
+<p class="field">What happened</p><p>Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer said on Wednesday that the US–China trade truce, due to expire on 10 January, will now run to 10 July 2027 (<a href='https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says'>Al Jazeera</a>, <a href='https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html'>Yahoo Finance</a>). Their joint statement said the extension “avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries,” and that “our priority will always remain the security of the United States, the resilience of our supply chains.” China’s Ministry of Commerce confirmed on Thursday, saying the extension “meets the expectations of the people of both countries.”</p>
+<p class="field">What it means</p><p>The timing is the message. The truce was extended while the White House still has an unsigned chip export bill on the desk — six months of quiet on tariffs, bought before deciding whether to spend it on export controls. Neither statement says whether the existing tariff rates change.</p>
+<p class="field">Watch next</p><p>Whether the export bill is signed, and the 10 July 2027 expiry.</p>
+</div>
+<div class="item">
+<h2>Anthropic jumps 10.9% as Jefferies and Citi reaffirm buy ratings</h2>
+<p class="field">What happened</p><p>Anthropic (NASDAQ: ANT) closed Wednesday at $152.91, up $15.06 from a prior close of $137.85 — a gain of 10.9% — recovering from the two-session slide that followed the chip export bill clearing Congress (<a href='https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/'>Motley Fool</a>, <a href='https://financefeeds.com/why-anthropic-stock-jumped-after-two-day-slide/'>FinanceFeeds</a>). Jefferies reaffirmed a buy on 22 December with a one-year target of $165, Brent Thill citing the new Claude Opus and Sonnet 5.6 models; Citi reiterated a buy at $185. Published market-capitalisation figures for the company contradict one another and are not reproduced here.</p>
+<p class="field">What it means</p><p>The stock gave back two days to the bill and took them straight back on analyst notes, not on anything the bill did. That is a market with no settled view of what the export controls cost Anthropic — the honest position, given the bill is still unsigned.</p>
+<p class="field">Watch next</p><p>Whether the bill is signed, and Anthropic’s next set of quarterly results.</p>
+</div>
+<div class="item">
+<h2>A blank-cheque merger clears with $3.4m left in the trust</h2>
+<p class="field">What happened</p><p>EigenQ Holdings, formerly Silicon Valley Acquisition Corp, <a href='https://www.sec.gov/Archives/edgar/data/2085659/000121390026132594/ea0316427-8k425_silicon.htm'>filed an 8-K on 23 December</a> reporting that shareholders approved its combination with EigenQ, Inc. at a meeting that day, with about 72.47% of voting power present. Holders of 21,171,887 Class A shares redeemed, leaving roughly $3.4m in the trust account. Closing is expected on 28 December, with shares trading as EIGQ and warrants as EIGQW from the 29th. The underlying agreement dates from 17 June and was amended three times. No deal value is stated.</p>
+<p class="field">What it means</p><p>A trust emptied down to $3.4m means almost every public shareholder took the cash and walked, so the merger delivers the listing and essentially none of the money. It is a clean reading of what the 2026 blank-cheque market is actually clearing at.</p>
+<p class="field">Watch next</p><p>The 28 December close and the first trade as EIGQ on the 29th.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">A genuinely thin day — Christmas Eve, and only two rounds cleared sourcing. A third, an Indian Series A, reached us with no real byline and is held.</p>
+<div class="item">
+<h2>Bounce raises $27m led by Sofina, with Eicher Motors taking up to 4.8%</h2>
+<p class="field">What happened</p><p>Bounce, the Bengaluru electric two-wheeler and shared-mobility company operated by WickedRide Adventure Services, raised about $27m in an equity round led by Belgium’s Sofina (<a href='https://evreporter.com/bounce-raises-27-million-in-funding-round-led-by-sofina/'>EVreporter</a>, <a href='https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411'>Deccan Herald</a>). Eicher Motors, which makes Royal Enfield, disclosed in a regulatory filing dated 23 December that it is investing up to ₹43 crore for up to a 4.8% stake. Razor Capital joined alongside existing backers Accel and B Capital. Eicher’s B Govindarajan said the company “is committed to building a sustainable electric mobility”.</p>
+<p class="field">What it means</p><p>Sofina has now led two rounds in this brief inside a week, which says more about who is still signing cheques in late December than about the sector. The Eicher stake is the interesting half: a listed incumbent buying a small option on a shared-mobility brand rather than building one.</p>
+<p class="field">Watch next</p><p>Whether Eicher takes the holding to the full 4.8%, and its next quarterly disclosure.</p>
+</div>
+<div class="item">
+<h2>Elephantech closes a ¥11.1bn Series F and walks away from flexible circuits</h2>
+<p class="field">What happened</p><p>The Tokyo deep-tech company Elephantech raised ¥11.1bn, about $68m, in a Series F anchored by GLOBIS Capital Partners — a roughly ¥7bn second close on top of a ¥4bn tranche in March, taking total equity funding to about ¥20.6bn (<a href='https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972'>DealStreetAsia</a>). The whole transaction was valued near ¥13bn including about ¥2bn of secondary sales, with a further ¥2.7bn committed under a put-and-call option. Chief executive Shinya Shimizu is redirecting the company to equipment and materials for AI server hardware, closing its Nagoya factory and opening a Santa Clara office. Single-outlet.</p>
+<p class="field">What it means</p><p>A hardware company abandoning its shipping product to chase AI server supply is the sharpest version of a trade much of Japanese deep-tech is making this year. The secondary component reads as early backers being given a way out as part of the pivot.</p>
+<p class="field">Watch next</p><p>Whether the put-and-call tranche is drawn, and what replaces the Nagoya output.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>Trump has not signed the chip export bill, and will not rule out a veto</h2>
+<p class="field">What happened</p><p>S. 6088, the Export Controls Modernization Act of 2026, cleared both chambers before the holiday and has not become law. As of early Thursday the <a href='https://www.whitehouse.gov/presidential-actions/'>White House</a> had published no signing statement for it, and <a href='https://www.archives.gov/federal-register/laws/current.html'>no public law number</a> above PL 119-164 had been assigned. Trump told the Wall Street Journal the bill “could drive these stocks down very substantially” and that he was “studying the bill in great detail,” adding it would “likely cause a large-scale trade war, and worse” (<a href='https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html'>Investing.com</a>). Bernd Lange, who chairs the European Parliament’s trade committee, <a href='https://irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china'>called the measure “unacceptable”</a>.</p>
+<p class="field">What it means</p><p>The veto arithmetic is what matters. The House passed it 331-0 and both chambers are now out of session, so a fight over the recess clock is live. The precedent is three weeks old: Congress overrode his veto of H.R. 185 on 17 December, a day after he issued it.</p>
+<p class="field">Watch next</p><p>A signing statement or veto message at whitehouse.gov/presidential-actions, and any public law number above 119-164.</p>
+</div>
+<div class="item">
+<h2>Trump signs the farm bill, and an order to claw SNAP overpayments back from the states</h2>
+<p class="field">What happened</p><p>Trump <a href='https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/'>signed H.R. 11270</a>, the Farm, Food, and National Security Act of 2026, on Wednesday, extending USDA programmes including SNAP, farm payments, crop insurance and conservation through fiscal 2031. No public law number has been assigned yet. The same day he signed an <a href='https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/'>executive order</a> directing USDA to recover the full value of improperly issued SNAP benefits from states, propose a rule defining state negligence within 90 days, and raise quality-control sampling for high-error states to at least 10% of households, across seven graduated tiers.</p>
+<p class="field">What it means</p><p>The two documents point opposite ways: the bill reauthorises SNAP for five years, the order makes states liable for its error rate. The order’s projections — the government’s own, not independent — put the five-year saving at nearly $45bn in federal benefits and more than $6bn in state ones.</p>
+<p class="field">Watch next</p><p>The negligence rule, due within 90 days, and a public law number for H.R. 11270.</p>
+</div>
+<div class="item">
+<h2>A Boston judge pauses Rubio’s Somali removal policy until 8 January</h2>
+<p class="field">What happened</p><p>US District Judge Myong Joun, in Massachusetts, <a href='https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/'>blocked the State Department</a> on Wednesday from implementing a policy Secretary of State Marco Rubio issued the previous Friday, which determined that Somali nationals “present serious adverse foreign policy consequences for the United States.” The administrative stay runs through 8 January, which the judge said allows “adequate time for briefing and deliberation.” <a href='https://www.arabnews.com/world/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees-3017593'>Reuters</a> puts the affected group at more than 4,400 Somalis admitted as refugees, within a population the government estimates at more than 5,000. The suing groups’ complaint called the directive “brazen, cruel and patently unlawful.”</p>
+<p class="field">What it means</p><p>Nothing is decided — this buys two weeks of briefing. The more revealing document is the response from the DHS general counsel, who said in a social media post that Massachusetts trial judges “never have the last word.” The administration is already arguing the appeal.</p>
+<p class="field">Watch next</p><p>The 8 January expiry, and whether the government goes to the First Circuit before then.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>A 48-hour Christmas truce takes hold in Ukraine, the first of three</h2>
+<p class="field">What happened</p><p>A US-brokered 48-hour pause took effect at 21:01 GMT on Wednesday and ends at the same hour on Friday; David Arakhamia of Ukraine’s negotiating team gave the time on Telegram (<a href='https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/'>The Defense Post</a>). Two more pauses follow: 30 December to 1 January, and 5 to 7 January for Orthodox Christmas. In the day before, Kyiv said Russia struck energy sites and the Kyiv hydroelectric dam with 240-plus drones and dozens of missiles; <a href='https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes'>Al Jazeera</a>, naming no source, puts the dead at at least 20. Moscow claims it downed more than 850 Ukrainian drones.</p>
+<p class="field">What it means</p><p>Three separate 48-hour windows rather than one open-ended pause is a design that tests compliance cheaply and gives both sides a scheduled off-ramp. It also means the strikes resume on Friday night unless something else changes first.</p>
+<p class="field">Watch next</p><p>The 21:01 GMT expiry on Friday, and confirmation of the 30 December window.</p>
+</div>
+<div class="item">
+<h2>Sotto sworn in as the Philippines’ 16th vice-president, by the justice who dissented</h2>
+<p class="field">What happened</p><p>Vicente “Tito” Sotto III took the oath as the Philippines’ 16th vice-president on Thursday morning, in the Supreme Court’s en banc session hall (<a href='https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/'>GMA</a>, <a href='https://www.philstar.com/headlines/2026/12/24/2578904/tito-sotto-takes-oath-new-vice-president'>Philstar</a>). He asked for Senior Associate Justice Marvic Leonen to administer it — who dissented from the court’s 9 December decision. In the court’s <a href='https://sc.judiciary.gov.ph/senior-associate-justice-leonen-to-administer-oath-of-office-of-vice-president-sotto/'>release</a> announcing the rite, Leonen wrote: “My personal belief in the cogency of that dissent cannot displace the consequences of a majority decision. That would abandon the humility that a collegial court requires of each of us.” No outlet carries remarks by Sotto from the ceremony.</p>
+<p class="field">What it means</p><p>Asking the dissenter to swear you in is a deliberate gesture, and Leonen’s acceptance is the more consequential half of it: the court’s institutional position is now that the December majority binds its own members. The legal fight over the ruling is not finished; the succession is.</p>
+<p class="field">Watch next</p><p>The motions still pending before the court, and Sotto’s first senior appointments.</p>
+</div>
+<div class="item">
+<h2>Malaysia’s King orders every minister to stay; Umno says twelve have already resigned</h2>
+<p class="field">What happened</p><p>Istana Negara announced on Thursday morning that Sultan Ibrahim has decreed that all ministers and deputy ministers remain in the federal government through its full term (<a href='https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability'>The Star</a>). The palace’s account says Anwar Ibrahim had given the King a list of names of those who had expressed an intention to resign. That afternoon Umno’s secretary-general, Asyraf Wajdi Dusuki, <a href='https://www.thestar.com.my/news/nation/2026/12/24/umno-says-12-leaders-submitted-resignation-letters-insists-party-now-in-opposition'>said</a> seven ministers and five deputy ministers had formally submitted resignation letters under Article 43(5) and that the party is now in opposition. Johari Abdul Ghani, the investment, trade and industry minister, <a href='https://www.freemalaysiatoday.com/category/nation/2026/12/24/johari-to-heed-king-s-order-and-remain-as-minister'>said he will comply</a>.</p>
+<p class="field">What it means</p><p>Two incompatible accounts of the same event: the palace holds a list of intentions, Umno says it has filed letters. Only one of those is reversible. The King’s intervention is the Malaysian constitutional monarchy doing what it does — freezing a party fight rather than resolving it.</p>
+<p class="field">Watch next</p><p>Umno’s special general assembly on 9 January, and whether Anwar’s office confirms receiving any letters.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">TechCrunch — Sam Altman proposes a new federal agency</a></li>
+<li><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/" target="_blank" rel="noopener">TechCrunch — Palo Alto Networks to acquire Terra Security</a></li>
+<li><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" target="_blank" rel="noopener">TechCrunch — Cloudflare reports 3,000% jump in cyberattack-response calls</a></li>
+<li><a href="https://indexes.nasdaqomx.com/Index/History/SOX" target="_blank" rel="noopener">Nasdaq OMX — PHLX Semiconductor Sector index history</a></li>
+<li><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html" target="_blank" rel="noopener">AP via Yahoo Finance — how the major US stock indexes fared, 23 December</a></li>
+<li><a href="https://news.cnyes.com/news/id/6703128" target="_blank" rel="noopener">鉅亨網 (cnyes) — New York close, 23 December</a></li>
+<li><a href="https://news.sbs.co.kr/english/article.do?news_id=N1008907765" target="_blank" rel="noopener">SBS News — Nvidia rebounds on the SpaceX report</a></li>
+<li><a href="https://focustaiwan.tw/business/202612240007" target="_blank" rel="noopener">Focus Taiwan (CNA) — Taiex closes up 2.06%, 24 December</a></li>
+<li><a href="https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes" target="_blank" rel="noopener">Seoul Economic Daily — Kospi pulls back at the 5,300 threshold</a></li>
+<li><a href="https://en.oninvest.com/article/spacex-plans-to-purchase-250-billion-worth-of-nvidia-chips-in-2027-nyt" target="_blank" rel="noopener">Oninvest — SpaceX plans to buy $250bn of Nvidia chips in 2027 (NYT)</a></li>
+<li><a href="https://en.sedaily.com/finance/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years-1" target="_blank" rel="noopener">Seoul Economic Daily — Samsung and SK hynix extend memory supply deals to seven years</a></li>
+<li><a href="https://longbridge.com/en/news/309669893" target="_blank" rel="noopener">Cailian Press (科创板日報) — memory makers stretch contracted supply, via Longbridge</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says" target="_blank" rel="noopener">Al Jazeera — US and China extend trade truce by six months</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html" target="_blank" rel="noopener">Yahoo Finance — Bessent says the US and China agree a six-month extension</a></li>
+<li><a href="https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/" target="_blank" rel="noopener">The Motley Fool — why Anthropic stock surged</a></li>
+<li><a href="https://financefeeds.com/why-anthropic-stock-jumped-after-two-day-slide/" target="_blank" rel="noopener">FinanceFeeds — why Anthropic stock jumped after a two-day slide</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/2085659/000121390026132594/ea0316427-8k425_silicon.htm" target="_blank" rel="noopener">SEC EDGAR — EigenQ Holdings Form 8-K, 23 December 2026</a></li>
+<li><a href="https://www.deccanherald.com/business/startups/bounce-raises-rs-250-crore-eicher-motors-to-acquire-48-stake-4265411" target="_blank" rel="noopener">Deccan Herald — Bounce raises funding, Eicher Motors to take up to 4.8%</a></li>
+<li><a href="https://evreporter.com/bounce-raises-27-million-in-funding-round-led-by-sofina/" target="_blank" rel="noopener">EVreporter — Bounce raises $27m led by Sofina</a></li>
+<li><a href="https://www.dealstreetasia.com/stories/japan-elephantech-raises-68m-504972" target="_blank" rel="noopener">DealStreetAsia — Japan&#x27;s Elephantech raises $68m</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/" target="_blank" rel="noopener">The White House — presidential actions index</a></li>
+<li><a href="https://www.archives.gov/federal-register/laws/current.html" target="_blank" rel="noopener">National Archives — public and private laws of the current Congress</a></li>
+<li><a href="https://finance.yahoo.com/economy/policy/articles/trump-says-chip-export-bill-111200615.html" target="_blank" rel="noopener">Investing.com via Yahoo Finance — Trump says the chip export bill could drive stocks down</a></li>
+<li><a href="https://irishtimes.com/world/2026/12/23/us-crosses-red-line-with-restrictions-on-europe-selling-ai-chips-to-china" target="_blank" rel="noopener">The Irish Times — Brussels reaction to the US chip export restrictions</a></li>
+<li><a href="https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/" target="_blank" rel="noopener">The White House — H.R. 11270 signed into law</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/protecting-the-integrity-of-the-supplemental-nutrition-assistance-program/" target="_blank" rel="noopener">The White House — executive order, Protecting the Integrity of SNAP</a></li>
+<li><a href="https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/" target="_blank" rel="noopener">CBS News — judge blocks the Somali removal policy</a></li>
+<li><a href="https://www.arabnews.com/world/us-judge-temporarily-blocks-trump-effort-to-deport-somali-refugees-3017593" target="_blank" rel="noopener">Reuters via Arab News — US judge temporarily blocks the Somali refugee removals</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes" target="_blank" rel="noopener">Al Jazeera — Russia and Ukraine begin the Christmas ceasefire</a></li>
+<li><a href="https://thedefensepost.com/2026/12/24/russia-ukraine-christmas-truce/" target="_blank" rel="noopener">The Defense Post — the three holiday truce windows</a></li>
+<li><a href="https://sc.judiciary.gov.ph/senior-associate-justice-leonen-to-administer-oath-of-office-of-vice-president-sotto/" target="_blank" rel="noopener">Supreme Court of the Philippines — Leonen to administer the oath of Vice-President Sotto</a></li>
+<li><a href="https://www.gmanetwork.com/news/topstories/nation/1013585/tito-sotto-sworn-in-as-16th-philippine-vice-president/story/" target="_blank" rel="noopener">GMA News — Tito Sotto sworn in as the 16th Philippine vice-president</a></li>
+<li><a href="https://www.philstar.com/headlines/2026/12/24/2578904/tito-sotto-takes-oath-new-vice-president" target="_blank" rel="noopener">Philstar — Tito Sotto takes oath as the new vice-president</a></li>
+<li><a href="https://www.thestar.com.my/news/nation/2026/12/24/king-orders-all-ministers-deputy-ministers-to-stay-on-to-preserve-political-stability" target="_blank" rel="noopener">The Star — King orders all ministers and deputy ministers to stay on</a></li>
+<li><a href="https://www.thestar.com.my/news/nation/2026/12/24/umno-says-12-leaders-submitted-resignation-letters-insists-party-now-in-opposition" target="_blank" rel="noopener">The Star — Umno says twelve leaders submitted resignation letters</a></li>
+<li><a href="https://www.freemalaysiatoday.com/category/nation/2026/12/24/johari-to-heed-king-s-order-and-remain-as-minister" target="_blank" rel="noopener">Free Malaysia Today — Johari to heed the King’s order and remain as minister</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-24-daily.pdf">PDF</a></span>
+</div></div></body></html>
