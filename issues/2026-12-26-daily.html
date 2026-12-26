@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, December 26, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, December 26, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The Christmas truce expired at 21:01 GMT and ballistic missiles were over Kyiv within the hour, but Moscow has now confirmed the next two pauses were agreed, not merely announced.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>England’s employment tribunals hand self-represented claimants a prompt sheet, and a word cap</h2>
+<p class="field">What happened</p><p>England’s employment tribunals have issued 18 pages of <a href='https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf'>Presidential Guidance</a> on artificial intelligence, plus public <a href='https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/'>standing prompts</a> for people running their own cases. Judge Barry Clarke’s guidance does not ban AI outside national-security cases. It caps grounds of complaint at 500 to 4,000 words by track; requires witness statements to attest AI did not shape them, on pain of being disregarded; and tells litigants to read what they cite. Of chatbots: “They invent authorities. They misstate the law.” It took effect 21 December, and <a href='https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge'>The Next Web</a> reported it on Christmas Day.</p>
+<p class="field">What it means</p><p>A court has stopped treating AI as contraband and started treating it as a drafting tool that inflates documents. The word caps are the real instrument: they punish the output, not the tool, which is far easier to enforce than a ban nobody can police.</p>
+<p class="field">Watch next</p><p>Comparable guidance from the civil and family divisions, and whether the caps survive their first appeal.</p>
+</div>
+<div class="item">
+<h2>India proposes letting users switch off the algorithm, and making WhatsApp talk to its rivals</h2>
+<p class="field">What happened</p><p>India’s IT ministry released a 2,140-page consultation paper on online safety, unveiled by minister Ashwini Vaishnaw, with comments open until 31 January. Users could switch off algorithmic recommendations, including suggested accounts and non-chronological feeds; platforms would face independent audits, disclosure of major algorithm updates and must publish what paid boosts cost; and services would be sorted into ten classes with safe harbour tied to compliance. It also proposes VPN registration and messaging interoperability “where technically feasible”, so a domestic app could reach WhatsApp users. Reported by <a href='https://www.businesstoday.in/technology/story/indias-new-online-safety-proposal-what-changes-for-whatsapp-vpns-and-your-instagram-feed-575722-2026-12-26'>Business Today</a> and <a href='https://thesouthfirst.com/beyond-south/centre-moots-algorithm-opt-outs-vpn-registration-whatsapp-interoperability/'>South First</a>.</p>
+<p class="field">What it means</p><p>The opt-out is the part with teeth, because recommendation is the product. Note this is a separate paper from the AI accountability draft already in circulation, and none of it is law: a consultation is a negotiating position, not a rule.</p>
+<p class="field">Watch next</p><p>Whether platforms file against the interoperability clause before the 31 January deadline.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>The chip export bill is still unsigned, and the constitutional clock runs out on 1 January</h2>
+<p class="field">What happened</p><p>S. 6088, the Export Controls Modernization Act, had not been signed as of Saturday morning. Congressional records show it <a href='https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml'>presented to the President on 21 December</a>, with the <a href='https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm'>enrolled text</a> issued on the 22nd, no public law number assigned, and no signing statement among the four bills the <a href='https://www.whitehouse.gov/news/'>White House</a> has posted this month. Trump said on Christmas Eve that he would sign it and ruled out a veto, telling <a href='https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation'>reporters</a> he would read it first. Several unbylined sites have already published “Trump signs” headlines; they are wrong.</p>
+<p class="field">What it means</p><p>Nothing here suggests a reversal, only a holiday. But the deadline is real: without a signature by 1 January the bill dies by pocket veto, because Congress has adjourned. Two-tier chip export rules are not yet law.</p>
+<p class="field">Watch next</p><p>A signing statement at whitehouse.gov, or a PLAW package at govinfo, any day to 1 January.</p>
+</div>
+<div class="item">
+<h2>Beijing answers before the pen moves: countermeasures promised, rare-earth retaliation only reported</h2>
+<p class="field">What happened</p><p>China’s commerce ministry published an unsigned spokesperson’s <a href='https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html'>answer to reporters</a> on Christmas night, saying Beijing firmly opposes the legislation, will certainly counter it resolutely, and that if it is implemented the resulting shock to supply chains is Washington’s responsibility. The conditional matters: that responsibility attaches to implementation, not the signature. Foreign ministry spokesperson <a href='https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261225_12086533.htm'>Guo Jiakun</a> said on Friday: “China once again calls on the U.S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process. ... Otherwise China will respond with resolute countermeasures.”</p>
+<p class="field">What it means</p><p>Two ministries, no specifics, which is itself the signal: Beijing is reserving the right to retaliate without naming the instrument. Reports that rare-earth export curbs are being weighed are a sourced news report, not a Chinese position.</p>
+<p class="field">Watch next</p><p>Whether any countermeasure is announced before the signature, or only after.</p>
+</div>
+<div class="item">
+<h2>SK hynix commits $10bn to an outside AI fund it will not name</h2>
+<p class="field">What happened</p><p>SK hynix’s board approved a commitment of about $10bn, or 13.4 trillion won, to an external fund it is helping establish, with the money paid in quarterly instalments across 2027. The general partner, fund size and co-investors are undisclosed; the amount may change with conditions. The board met on 23 December and disclosed the following day, so this sits just before our window. <a href='https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480016.html'>Invest Chosun</a> broke it and <a href='https://www.businesskorea.co.kr/news/articleView.html?idxno=284597'>Businesskorea</a> has the clean English. It follows HYAICO, a similar US vehicle of up to $10bn set up in January.</p>
+<p class="field">What it means</p><p>A memory maker putting $10bn into other people’s AI companies is hedging its own cycle: if the demand it is building fabs for softens, the fund captures value elsewhere. The undisclosed manager is the detail to chase.</p>
+<p class="field">Watch next</p><p>The fund’s formation filing and the identity of its general partner, due in the first quarter.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Japan approves a record 151.7 trillion yen budget, and borrows far more to pay for it</h2>
+<p class="field">What happened</p><p>The cabinet approved a general-account budget of 151.7 trillion yen, about $937bn, for the year from April. Tax receipts are forecast at a record 99.8 trillion yen. Defence spending under the buildup plan rises 44% to 12.7 trillion yen, including 192bn yen for glide-phase interceptors developed with the United States. The <a href='https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf'>finance ministry’s own frame table</a> shows new bond issuance of 39.5 trillion yen, up a third on this year, not down as some coverage reported. Approval came on Friday morning in Tokyo, hours before our window opened (<a href='https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html'>primary</a>, <a href='https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113'>coverage</a>).</p>
+<p class="field">What it means</p><p>The 24% headline increase is measured against this year’s initial budget; against this year plus its 14.1 trillion yen supplementary it is nearer 11%. Either way Takaichi is funding a defence build-out with borrowing, and calling it sustainable because tax receipts keep beating forecasts.</p>
+<p class="field">Watch next</p><p>The Diet vote in the new year, and whether the bond figure survives the debate intact.</p>
+</div>
+<div class="item">
+<h2>Coal fell below half of China’s power generation for the first time</h2>
+<p class="field">What happened</p><p>The National Energy Administration told its annual work conference that coal’s share of electricity generation fell below 50% for the full year, which it called historic, and that renewables generated 4.2 trillion kilowatt-hours. Wind and solar capacity passed 2.1 billion kilowatts by year-end, close to half of all installed capacity, and the agency estimates total consumption at 10.8 trillion kilowatt-hours. The year is not over, so these are the agency’s year-end assessment, not settled data; the first-half milestone was reported in July (<a href='http://www.nea.gov.cn/20261225/c2e125ad175c43558fb57f8442ac56d4/c.html'>NEA</a>, <a href='https://www.globaltimes.cn/page/202612/1376897.shtml'>Global Times</a>).</p>
+<p class="field">What it means</p><p>Share is not volume. Coal generation has barely fallen; renewables grew faster than demand, which is the actual achievement and also the reason coal plants are being paid to sit idle. Expect that bill to surface in tariff policy.</p>
+<p class="field">Watch next</p><p>The final 2026 figures from the China Electricity Council, usually late January.</p>
+</div>
+<div class="item">
+<h2>Goldman buys control of TMAP cheaply, after SK Square pays its old backers 2.5 times as much</h2>
+<p class="field">What happened</p><p>Goldman Sachs is taking 81.5% of South Korea’s TMAP Mobility for about 600bn won, valuing the navigation business near 730bn won. First, SK Square is buying out the 21.7% held by Affirma Capital and EastBridge for 402.8bn won, or 119,567 won a share, under an agreement signed on 24 December and closing on the 30th. Those 2021 investors held common shares with a put option, and leave with about 1.4 times their money (<a href='https://www.etoday.co.kr/news/view/2665262'>DART-sourced detail</a>, <a href='https://www.bloter.net/news/articleView.html?idxno=682420'>Bloter</a>).</p>
+<p class="field">What it means</p><p>The two prices are not rival valuations: one is a contractual exit honoured under a put, the other an arm’s-length sale. Clearing the cap table cost SK Square 402.8bn won to collect 600bn. Downside protection is why Korean growth equity still prices.</p>
+<p class="field">Watch next</p><p>The 30 December close, and any merger filing over a foreign bank taking Korean location data.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Indian startup funding halved week on week, to $197.6m</h2>
+<p class="field">What happened</p><p>Nineteen Indian startups raised $197.6m in the week to 26 December, down 41.9% from $340m the week before, across six growth-stage rounds, twelve early-stage and one undisclosed, according to <a href='https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767'>Entrackr’s weekly tally</a>. The report does not date individual deals, so none of it can be attributed to the past 24 hours specifically. It is the shape of the week rather than news of a day, and the fall is what you would expect of the week containing Christmas.</p>
+<p class="field">What it means</p><p>One outlet’s count, and a holiday week, so read it as a seasonal dip rather than a turn. The early-to-growth ratio of twelve to six is the more durable signal: seed money is still moving, later cheques are not.</p>
+<p class="field">Watch next</p><p>The first full week of January, the real test of whether the slowdown is calendar or climate.</p>
+</div>
+<div class="item">
+<h2>Tradomate raises $2.5m to build analytics for India’s retail traders</h2>
+<p class="field">What happened</p><p>The Bengaluru fintech raised $2.5m in a seed round led by Roots Ventures, with Antler and a group of angels including Aashish Sommaiyaa and Yash Raj Films chief executive Akshaye Widhani. Antler had put in $500,000 at pre-seed in January 2025. Tradomate sells screeners, chart analysis and a weekly trade-review scorecard, and holds a stockbroker registration through a subsidiary. It plans to add execution and launch an AI trading terminal in the second quarter of 2027. No valuation was disclosed (<a href='https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497'>Entrackr</a>, single outlet, from a company release).</p>
+<p class="field">What it means</p><p>Tooling for retail traders is a bet that India’s new brokerage accounts keep trading after the first loss. The move from analytics into execution is where the revenue is, and where the regulator starts paying attention.</p>
+<p class="field">Watch next</p><p>Whether the execution launch needs a broader SEBI licence than the one it holds.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>A US warship is filmed off Cuba as Trump says he will decide on military action within weeks</h2>
+<p class="field">What happened</p><p>Passengers on a cruise ship filmed the USS Hershel “Woody” Williams about 12km off Playa Covarrubias on Christmas Eve; <a href='https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/'>Reuters verified</a> the video by matching the hull and tracking the ship. Southern Command did not comment on its purpose. In a Christmas Eve call with NBC News, Trump said: “We don’t know if they are making weapons or anything, but we’ll figure it out,” adding he would decide within weeks whether military action was necessary (<a href='https://www.cp24.com/news/world/2026/12/25/trump-says-weighing-whether-cuba-military-action-necessary-nbc/'>AFP</a>). Cuba’s UN ambassador told <a href='https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/'>CBS</a>: “No one in Cuba is thinking to surrender.”</p>
+<p class="field">What it means</p><p>The statements are from Christmas Eve and reached us through Friday’s wires, so this is reporting catching up rather than a new move. A single amphibious ship is not an invasion force; it is a message with a hull number.</p>
+<p class="field">Watch next</p><p>Any Southern Command statement, and whether more hulls appear in the Windward Passage.</p>
+</div>
+<div class="item">
+<h2>Washington’s planning commission meets on New Year’s Eve, with a judge expected to rule first</h2>
+<p class="field">What happened</p><p>The National Capital Planning Commission has scheduled a session from 10am on 31 December that its agenda allows to run into 2027. Up for decision: a final vote on turning East Potomac Park into a 36-hole golf course, a draft Tidal Basin plan including 250 statues, and plans for the Eisenhower building. The District’s attorney general is suing to stop the meeting, and Judge Ana Reyes, who has already issued a preliminary injunction in the golf case, is expected to rule before it (<a href='https://www.wsls.com/news/politics/2026/12/25/dc-planning-panel-expects-its-meeting-on-trumps-projects-reshaping-the-capital-to-go-for-hours/'>AP</a>, filed just before our window).</p>
+<p class="field">What it means</p><p>Eight of the twelve seats are Trump’s appointments until Democrats name members and the panel goes 6-6. That arithmetic, not the golf, explains the New Year’s Eve date and the hearing question about why the hurry.</p>
+<p class="field">Watch next</p><p>Reyes’s ruling, due before 31 December, and whether the commission meets at all.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>The Christmas truce expired on schedule and missiles were over Kyiv within the hour</h2>
+<p class="field">What happened</p><p>The 48-hour pause ended at 21:01 GMT on Friday, 23:01 in Kyiv. Ballistic missiles struck the capital shortly after midnight and again after 2am local time, killing one person and injuring at least 13, per the city military administration and emergency service, with a five-storey block damaged in Desnianskyi district and water cut across the left bank (<a href='https://zn.ua/ukr/war/balistichna-ataka-na-kijiv-zahinula-ljudina-13-poranenikh-dsns-pokazala-foto-naslidkiv.html'>DSNS</a>, <a href='https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/'>Kyiv Independent</a>, <a href='https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor'>Al Jazeera</a>). Ukraine’s general staff logged <a href='https://zn.ua/ukr/war/ponad-sim-tisjach-porushen-rf-pid-chas-rizdvjanoho-peremirja-je-zahibli-j-poraneni-henshtab.html'>7,383 violations</a> during the truce; Russia’s defence ministry counted <a href='https://ria.ru/20261224/svo-2140937696.html'>337 Ukrainian drones</a>.</p>
+<p class="field">What it means</p><p>Both tallies are each army’s account of the other, and neither is independent. What the truce proved is that a pause can be observed well enough to hold and badly enough to kill, which is the worst possible precedent for a longer one.</p>
+<p class="field">Watch next</p><p>The next pause, 23:01 Kyiv time on 30 December to 1 January, and a third on 5 January.</p>
+</div>
+<div class="item">
+<h2>The next two pauses are agreed, not merely announced, and that is the week’s most underrated fact</h2>
+<p class="field">What happened</p><p>Dmitry Peskov said on Friday that “these three temporary periods” have been agreed, confirming from Moscow what Kyiv’s negotiators had published as a schedule clarified after consultations (<a href='https://www.rbc.ua/rus/news/kremli-zrobili-zayavu-shchodo-prodovzhennya-1798196342.html'>Peskov, via TASS</a>). The two sides date the same windows differently because Moscow is an hour ahead of Kyiv, so the Ukrainian 30 December to 1 January pause is the Russian 31 December to 2 January one. Peskov also said Putin has received no concrete proposals for anything larger, which is a statement about an absence, not a refusal.</p>
+<p class="field">What it means</p><p>Three agreed pauses is the first thing in this war that looks like a mechanism rather than a gesture. It is also the most that has been agreed: anyone reading a ceasefire into it is reading ahead of both governments.</p>
+<p class="field">Watch next</p><p>Whether the 30 December pause starts on time, the only real test of the mechanism.</p>
+</div>
+<div class="item">
+<h2>Sudan accuses Ethiopia of backing a cross-border drone campaign; Addis Ababa rejects it</h2>
+<p class="field">What happened</p><p>Fighting broke out along the Gedaref frontier from dawn on Friday. Sudan’s army says <a href='https://sudantribune.com/article/322720'>more than ten drones</a> struck positions at Gallabat, Basunda, Gedaref city and the Wad Zaid airfield, and that RSF fighters crossed from Ethiopian territory; Khartoum says a drone came from the direction of Bahir Dar. Ethiopia’s foreign ministry <a href='https://horndiplomat.com/2026/12/26/ethiopia-rejects-sudans-accusations-over-rsf-drone-attacks/'>categorically rejects</a> attempts to attribute RSF actions to the Ethiopian state and says it will keep its territory from being used by any party. A figure of 107 drones, from a <a href='https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border'>single interview</a>, conflicts with the army’s own count.</p>
+<p class="field">What it means</p><p>Nothing here shows the two armies fighting each other, and no independent source confirms launches from Ethiopia. That matters because a proxy accusation between neighbours is how this war widens, and both capitals know it.</p>
+<p class="field">Watch next</p><p>Any African Union or IGAD statement, and whether Ethiopia moves forces to the border.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.judiciary.uk/wp-content/uploads/2026/12/Presidential-Guidance-The-Use-of-Artificial-Intelligence.pdf" target="_blank" rel="noopener">Presidential Guidance: The Use of Artificial Intelligence - Employment Tribunals (England and Wales)</a></li>
+<li><a href="https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/" target="_blank" rel="noopener">Artificial intelligence prompts for litigants in person - judiciary.uk</a></li>
+<li><a href="https://thenextweb.com/news/employment-tribunals-ai-prompts-guidance-uk-judge" target="_blank" rel="noopener">The Next Web - Ana-Maria Stanciuc on the tribunal AI guidance</a></li>
+<li><a href="https://www.businesstoday.in/technology/story/indias-new-online-safety-proposal-what-changes-for-whatsapp-vpns-and-your-instagram-feed-575722-2026-12-26" target="_blank" rel="noopener">Business Today - Subhankar Paul on India&#x27;s online safety consultation</a></li>
+<li><a href="https://thesouthfirst.com/beyond-south/centre-moots-algorithm-opt-outs-vpn-registration-whatsapp-interoperability/" target="_blank" rel="noopener">South First - algorithm opt-outs, VPN registration, WhatsApp interoperability</a></li>
+<li><a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml" target="_blank" rel="noopener">govinfo - BILLSTATUS for S. 6088, 119th Congress</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener">govinfo - enrolled text of S. 6088</a></li>
+<li><a href="https://www.whitehouse.gov/news/" target="_blank" rel="noopener">The White House - news and briefings</a></li>
+<li><a href="https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html" target="_blank" rel="noopener">China Ministry of Commerce - spokesperson&#x27;s answer on the Export Control Modernization Act</a></li>
+<li><a href="https://sl.china-embassy.gov.cn/eng/fyrth/202612/t20261225_12086533.htm" target="_blank" rel="noopener">Chinese foreign ministry - Guo Jiakun&#x27;s press conference, 25 December 2026</a></li>
+<li><a href="https://www.globaltimes.cn/page/202612/1376915.shtml" target="_blank" rel="noopener">Global Times - Chi Jingyi on Beijing&#x27;s response to the chip bill</a></li>
+<li><a href="https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation" target="_blank" rel="noopener">The Korea Times - Reuters on Trump&#x27;s intention to sign</a></li>
+<li><a href="https://www.investchosun.com/site/data/html_dir/2026/12/24/2026122480016.html" target="_blank" rel="noopener">Invest Chosun - Han Seol-hee on SK hynix&#x27;s AI fund commitment</a></li>
+<li><a href="https://www.businesskorea.co.kr/news/articleView.html?idxno=284597" target="_blank" rel="noopener">Businesskorea - Shin So-hyeon on the SK hynix fund</a></li>
+<li><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/index.html" target="_blank" rel="noopener">Japan Ministry of Finance - FY2027 draft budget</a></li>
+<li><a href="https://www.mof.go.jp/policy/budget/budger_workflow/budget/fy2027/seifuan2027/02.pdf" target="_blank" rel="noopener">Japan Ministry of Finance - FY2027 budget frame (PDF)</a></li>
+<li><a href="https://www.taipeitimes.com/News/front/archives/2026/12/26/2003870113" target="_blank" rel="noopener">Taipei Times - Bloomberg on the Japanese cabinet budget</a></li>
+<li><a href="http://www.nea.gov.cn/20261225/c2e125ad175c43558fb57f8442ac56d4/c.html" target="_blank" rel="noopener">National Energy Administration - 2027 national energy work conference</a></li>
+<li><a href="https://www.globaltimes.cn/page/202612/1376897.shtml" target="_blank" rel="noopener">Global Times - Li Yu and Tao Mingyang on coal&#x27;s falling share</a></li>
+<li><a href="https://www.etoday.co.kr/news/view/2665262" target="_blank" rel="noopener">etoday - Yoo Han-sae on the TMAP share purchase agreement</a></li>
+<li><a href="https://www.bloter.net/news/articleView.html?idxno=682420" target="_blank" rel="noopener">Bloter - on the TMAP valuation gap</a></li>
+<li><a href="https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767" target="_blank" rel="noopener">Entrackr - weekly Indian startup funding report</a></li>
+<li><a href="https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497" target="_blank" rel="noopener">Entrackr - Gyan Vardhan on Tradomate&#x27;s seed round</a></li>
+<li><a href="https://www.cp24.com/news/world/2026/12/25/trump-says-weighing-whether-cuba-military-action-necessary-nbc/" target="_blank" rel="noopener">CP24 - AFP on Trump weighing Cuba military action</a></li>
+<li><a href="https://www.cbsnews.com/news/cuba-ready-to-face-any-military-threat-from-us-ambasador-says/" target="_blank" rel="noopener">CBS News - Aliza Chasan interviews Cuba&#x27;s UN ambassador</a></li>
+<li><a href="https://www.spokesman.com/stories/2026/dec/25/us-warship-spotted-off-cuba-as-fears-of-military-s/" target="_blank" rel="noopener">The Spokesman-Review - Reuters verifies the warship video off Cuba</a></li>
+<li><a href="https://www.wsls.com/news/politics/2026/12/25/dc-planning-panel-expects-its-meeting-on-trumps-projects-reshaping-the-capital-to-go-for-hours/" target="_blank" rel="noopener">WSLS - Gary Fields, AP, on the National Capital Planning Commission</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor" target="_blank" rel="noopener">Al Jazeera - missile attack on Kyiv after the truce ended</a></li>
+<li><a href="https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/" target="_blank" rel="noopener">The Kyiv Independent - Dmytro Basmat on the post-truce strike</a></li>
+<li><a href="https://zn.ua/ukr/war/balistichna-ataka-na-kijiv-zahinula-ljudina-13-poranenikh-dsns-pokazala-foto-naslidkiv.html" target="_blank" rel="noopener">ZN.ua - DSNS on one killed and 13 injured in Kyiv</a></li>
+<li><a href="https://zn.ua/ukr/war/ponad-sim-tisjach-porushen-rf-pid-chas-rizdvjanoho-peremirja-je-zahibli-j-poraneni-henshtab.html" target="_blank" rel="noopener">ZN.ua - Ukraine&#x27;s general staff tally of truce violations</a></li>
+<li><a href="https://www.rbc.ua/rus/news/kremli-zrobili-zayavu-shchodo-prodovzhennya-1798196342.html" target="_blank" rel="noopener">RBC-Ukraine - Peskov on the agreed pauses</a></li>
+<li><a href="https://ria.ru/20261224/svo-2140937696.html" target="_blank" rel="noopener">RIA Novosti - Russian defence ministry drone count</a></li>
+<li><a href="https://sudantribune.com/article/322720" target="_blank" rel="noopener">Sudan Tribune - Sudanese army account of the border attacks</a></li>
+<li><a href="https://horndiplomat.com/2026/12/26/ethiopia-rejects-sudans-accusations-over-rsf-drone-attacks/" target="_blank" rel="noopener">Horn Diplomat - Ethiopia&#x27;s foreign ministry statement</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border" target="_blank" rel="noopener">Al Jazeera - what is happening along the Sudan-Ethiopia border</a></li>
+<li><a href="https://www.wral.com/news/ap/5cd12-bangladeshs-ousted-leader-hasina-to-return-home-monday-as-tensions-rise-in-the-country/" target="_blank" rel="noopener">WRAL - Julhas Alam, AP, on Hasina&#x27;s planned return</a></li>
+<li><a href="https://www.malaymail.com/news/world/2026/12/26/bangladeshs-hasina-vows-to-return-home-monday-despite-death-sentence/248574" target="_blank" rel="noopener">Malay Mail - AFP on Hasina&#x27;s vow to return</a></li>
+<li><a href="https://www.dhakatribune.com/bangladesh/428593/" target="_blank" rel="noopener">Dhaka Tribune - on the reported Monday crossing</a></li>
+<li><a href="https://www.ksat.com/news/world/2026/12/26/an-attack-by-boko-haram-killed-56-chadian-soldiers-some-200-militia-members-also-died/" target="_blank" rel="noopener">KSAT - AP on the Boko Haram attack in Chad</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-26-daily.pdf">PDF</a></span>
+</div></div></body></html>
