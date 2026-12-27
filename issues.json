@@ -1,6 +1,15 @@
 [
  {
   "date": "2026-12-27",
+  "kind": "weekly",
+  "dateline": "Sunday, December 27, 2026",
+  "month": "December 2026",
+  "href": "issues/2026-12-27-weekly.html",
+  "pdf": "pdf/2026-12-27-weekly.pdf",
+  "standfirst": "The chip bill nobody voted against is still unsigned, becomes law by default on Friday, and has already put The Hague, Brussels, Tokyo and Beijing on the record against it."
+ },
+ {
+  "date": "2026-12-27",
   "kind": "daily",
   "dateline": "Sunday, December 27, 2026",
   "month": "December 2026",

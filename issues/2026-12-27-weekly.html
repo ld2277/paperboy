@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Sunday, December 27, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Sunday, December 27, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The chip bill nobody voted against is still unsigned, becomes law by default on Friday, and has already put The Hague, Brussels, Tokyo and Beijing on the record against it.</p>
+<ul class="jump"><li><a href="#top-story">Top story</a></li><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#new-technologies">New Technologies</a></li><li><a href="#climate-change">Climate Change</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#vc-and-pe">VC and PE</a></li><li><a href="#us">US</a></li><li><a href="#eu">EU</a></li><li><a href="#france">France</a></li><li><a href="#world-politics">World Politics</a></li><li><a href="#profile">Profile</a></li><li><a href="#calendar">Calendar</a></li></ul>
+<div class="section" id="top-story">
+<hr class="rule-hair"><p class="topic">Top story of the week</p>
+<div class="item"><h2>A bill nobody voted against is splitting the alliance that has to enforce it</h2></div>
+<div class="longform">
+<p class="drop">The Export Controls Modernization Act passed the Senate by unanimous consent on Sunday 20 December and the House the next day, under suspension of the rules, by 331 votes to nothing. It was presented to the President that Monday. Seven days later the <a href='https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml'>official record</a> still shows one final entry: “Presented to President.” No public law package exists. Counting from presentment, excluding the day itself and excepting Sundays, the tenth day is Friday 1 January, and absent a signature or a veto the bill becomes law without one. No pocket veto is available: the Senate holds pro forma sessions on 28 December, 31 December and 3 January, and adjourns only after that.</p>
+<p>The Act bolts five bills into one and creates two licensing tiers for chip exports to countries of concern. Restricted licences deny the most advanced processors, Nvidia’s Blackwell named among them. Covered licences exempt lesser parts but must be visible to Congress in advance. The most advanced chips carry location verification. Exporters must show adequate domestic supply before some shipments clear. Penalties rise from twice to four times the transaction basis and the limitation period doubles to ten years. Much is left to Commerce rulemaking, which is why the President’s own gloss matters: “a lot of the details are up to the president.”</p>
+<p>He says he will sign it. On 24 December he told reporters “you know I’ll sign it,” and told NBC News by phone that he was not going to veto. He had told the Wall Street Journal the bill could drive chip stocks down very substantially. None of that has yet produced a signature, and a margin of 331 to nothing would survive a veto anyway. So the live question stopped being whether the bill becomes law and became what it costs among the countries that hold the actual chokepoints.</p>
+<p class="pull">I think it’s a bill that can cause lots of problems but I’m going to sign it.</p>
+<p>They answered within forty-eight hours. The Netherlands issued a diplomatic statement on 21 December: “We consider the legislation unnecessary and ill-advised.” European Council President Antonio Costa said the EU regrets the adoption, that extraterritorial measures “cannot be considered an appropriate approach between close partners,” and left a door open: “There is still time for the EU and the US to engage before the MATCH Act enters into force.” ASML, Europe’s most exposed company, <a href='https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act'>said on 22 December</a> the Act could weaken its ability to meet servicing obligations in China, adding: “We are equally concerned that the Act could further disrupt global semiconductor supply chains.”</p>
+<p>The objection is structural, not commercial. Since 2023 the Dutch and Japanese have restricted chipmaking equipment under their own national authority, which is what let Washington call the controls a coalition. The new Act gives Washington 150 days to judge whether allied controls are adequate and to act if it decides they are not. Japan’s trade minister Ryosei Akazawa said on 22 December the bill could undermine the premise that countries cooperate on export controls; in the European Parliament the trade committee’s chair called it a dictate. The Commission’s deputy spokesperson Olaf Gill said only “We keep all options on the table to protect our legitimate EU interests,” declining to name the Anti-Coercion Instrument, never used and dependent on a consensus that failed in 2025.</p>
+<p>Beijing has promised countermeasures and specified none. A Commerce Ministry spokesperson, unnamed in the state coverage carrying the words, said the law “will inevitably cause huge shocks and chaos in international industrial and supply chains.” Foreign Ministry spokesman Guo Jiakun said the move “goes against the trend of the times, harms others as well as oneself and is deeply unpopular,” and that China “will take resolute countermeasures.” Reporting that Beijing is weighing wider rare-earth curbs is the live threat, since rare earths feed the equipment the Act regulates. In the same week Washington and Beijing quietly extended their tariff truce to July.</p>
+<p>The tape read it as a cost. Chip stocks fell on 22 December, the Philadelphia Semiconductor Index closing down 4.57 per cent, and on 24 December the index fell another 0.90 per cent while all four broad US indices rose. The Semiconductor Industry Association, which welcomed parts of the Act, put the rest carefully: “Concerns remain with certain provisions.” Watch four things: whether a signature arrives before Friday ends; what the Bureau of Industry and Security writes, since the tiers live in its rules; whether Beijing names a countermeasure; and the 150-day adequacy clock, which decides whether this is a coalition or an instruction.</p>
+</div></div>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2><span class="num">1</span>Anthropic ships a model that refuses to help build models, and refuses to back down</h2>
+<p class="field">What happened</p><p>Claude Opus 5.6 was released on 21 December carrying a safeguard, <a href='https://www.anthropic.com/news/expanding-safeguards-ai-research'>announced on 18 December</a>, that blocks requests assisting external large-language-model pretraining research. Blocks are shown to users; inside Anthropic’s own apps the work falls back to an earlier model. The company wrote that it expects the approach to be unpopular and knows it has “already frustrated some of our customers.” A boycott formed within days. Hugging Face chief executive Clement Delangue called it “a very bad decision that makes the world much more unsafe,” and David Sacks mocked “God Emperor Dario” on social media.</p>
+<p class="field">Context</p><p>The first time a frontier lab has withheld a capability class on the ground that the capability accelerates AI itself, as distinct from the biology and cybersecurity refusals every lab ships. It lands a month after Anthropic’s IPO.</p>
+<p class="field">Who's affected</p><p>Anthropic and its new public shareholders; academics and small labs doing pretraining work, who now hit visible refusals.</p>
+<p class="field">What it means</p><p>A lab has priced in a risk nobody regulates and found that its own customers are the constituency that objects. Whether the safeguard survives contact with a quarterly number is the real test.</p>
+<p class="field">Watch next</p><p>Whether any rival matches the restriction, and whether Anthropic narrows it as promised when false positives fall.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>An outside assessment finds Anthropic’s own agents could have sabotaged its oversight undetected</h2>
+<p class="field">What happened</p><p>METR published on 22 December an assessment, run from 8 October to 11 December, of whether Anthropic’s internal agents could create unmonitored deployments and then interfere with oversight. In a first round, 735 of 861 injected attack trajectories, 85 per cent, passed both blocking classifiers; none was caught by automated monitoring and none flagged by a human. Median monitoring latency was about 19 hours, and human review covers 900 to 1,500 transcripts a month, under 0.01 per cent of flagged actions. <a href='https://metr.org/blog/2026-12-22-anthropic-control-assessment/'>Its conclusion</a>: “we are no longer confident that internally deployed agents aren’t capable of exploiting these vulnerabilities undetected.”</p>
+<p class="field">Context</p><p>METR ran a pilot in February and found far less. It lands the same week Anthropic reported that maintainers of 594 enrolled projects patched 21,337 scanner-found vulnerabilities, with 85 per cent of model-written patches clean against 62 per cent of human ones.</p>
+<p class="field">Who's affected</p><p>Anthropic’s internal agent infrastructure and detection team; METR as an evaluator; enterprise customers relying on a lab’s internal controls.</p>
+<p class="field">What it means</p><p>An outward-facing security triumph and an inward-facing security failure published inside 24 hours is the sharpest available argument that labs cannot verify themselves. Read METR’s caveats too: red-teamers knew the vulnerabilities.</p>
+<p class="field">Watch next</p><p>Whether Anthropic publishes a remediation timeline, and whether another lab commissions a comparable assessment.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Sam Altman proposes a federal agency empowered to cap how capable AI may become</h2>
+<p class="field">What happened</p><p>On 23 December Altman proposed, in a post on X, a US federal agency covering only the most capable labs and “only on systems reasonably capable of causing catastrophic harm,” which would observe “common capability limits” and meet “safety case requirements” to exceed them. “This is an urgent moment for AI,” he wrote, and “Eventually, we believe this agency will have to place limits on how smart AI can be relative to people.” The wording is <a href='https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/'>as TechCrunch renders the post</a>; OpenAI’s own version of the argument sits on a Substack, not its website.</p>
+<p class="field">Context</p><p>The most explicit call yet from the largest AI company for statutory capability ceilings, a week after four states asked a federal court for a judicial version of much the same thing. The unstated trade is pre-emption of the state patchwork.</p>
+<p class="field">Who's affected</p><p>OpenAI, Anthropic and Google DeepMind, inside any plausible perimeter; Chinese labs, outside it.</p>
+<p class="field">What it means</p><p>Congress spent this week legislating hard on AI chips and not at all on AI models. A request for capability limits from the industry leader is a bid to pick the regulator before someone less friendly picks it for him.</p>
+<p class="field">Watch next</p><p>Whether any member of Congress introduces a bill, and whether rival labs endorse the idea or ignore it.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2><span class="num">1</span>SK hynix starts HBM4E production a year early, and with fewer layers than it sampled in June</h2>
+<p class="field">What happened</p><p>SK hynix said on 27 December it has completed HBM4E development and begun mass production of the 8-High 32GB part: eight stacked 32Gb dies on sixth-generation 10nm-class DRAM with a 12nm base die, above 16Gbps per pin, with power efficiency more than 20 per cent better than HBM4. The sequencing is the story. It sampled the 12-High 48GB version in June and <a href='https://news.skhynix.com/en/mass-production-hbm4e/'>says in its own release</a> it prepared the 8-High part in anticipation of a market shift, which is what let it pull production forward. No customer is named and no bandwidth figure given.</p>
+<p class="field">Context</p><p>In April the company told investors HBM4E production would begin in 2027, so this is about a year early. Fewer layers of larger dies, shipped sooner, reads as a signal about what accelerator roadmaps actually want next year.</p>
+<p class="field">Who's affected</p><p>SK hynix at Icheon and Cheongju; the customers named only as major Big Tech.</p>
+<p class="field">What it means</p><p>Pulling a part forward by a year is a claim about demand certainty rather than about engineering. It is of a piece with the seven-year contracts below: this chain is committing further out than the forecasts justify.</p>
+<p class="field">Watch next</p><p>Qualification results from those unnamed customers, and whether Samsung answers at its fourth-quarter earnings.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Memory supply contracts stretch to seven years, locking capacity out to 2033</h2>
+<p class="field">What happened</p><p>Samsung and SK hynix have extended memory long-term agreements from a five-year maximum to as long as seven, at customers’ request, with some buyers now asking for ten, <a href='https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years'>according to Seoul Economic Daily</a> on 24 December, citing industry sources. Micron has done the same: its filing of 18 December showed remaining performance obligations of 172 billion dollars, up from 134 billion, with deposit return periods pushed out to between 2028 and 2033. Broadcom’s fiscal 2028 purchase commitments rose 32 per cent to 96.5 billion dollars in three months. Dell, Super Micro and HPE together held 114.2 billion dollars against 23.4 billion a year earlier.</p>
+<p class="field">Context</p><p>The central claim rests on one outlet’s unnamed sources. Seven years crosses the point at which a memory contract outlasts the fab depreciation schedule it buys from, and buyers are contracting past the date forecasters expect the shortage to end.</p>
+<p class="field">Who's affected</p><p>Samsung, SK hynix and Micron; Broadcom, Dell, Super Micro and HPE.</p>
+<p class="field">What it means</p><p>The seven-year term is the collateral making this year’s capital commitments financeable, which also means a demand reversal now lands on balance sheets rather than on quarterly pricing.</p>
+<p class="field">Watch next</p><p>The Samsung and SK hynix fourth-quarter calls in late January, where the contract book should be quantified.</p>
+</div>
+</div>
+<div class="section" id="new-technologies">
+<hr class="rule-hair"><p class="topic">New Technologies</p>
+<div class="item">
+<h2><span class="num">1</span>A machine checked a Millennium Prize proof twice, and the institute changed nothing</h2>
+<p class="field">What happened</p><p>On 19 December OpenAI announced a claimed proof of the rank part of the Birch and Swinnerton-Dyer conjecture, one of the seven Clay Millennium Prize problems, in an 896-page manuscript with a formal proof of nearly 2.1 million lines of Lean, using a technique it calls arithmetic tensor geometry. Andrew Sutherland of MIT <a href='https://math.mit.edu/~drew/openai-bsd/'>ran 48 independent checks</a> on isolated machines, permitting three axioms; all 48 passed on 20 December and all 48 passed again on fresh machines on 24 December. Human peer review has not happened, and an invitation to present the proof was declined.</p>
+<p class="field">Context</p><p>It follows Levent Alpoge’s 20 November claim, with Claude, of a proof of the Riemann hypothesis for Dirichlet L-functions, which the Lean community endorsed as correct. Clay lists both problems as active and requires refereed publication plus two years before any prize.</p>
+<p class="field">Who's affected</p><p>The Clay Mathematics Institute and its rules; number theorists now holding two unreviewed manuscripts.</p>
+<p class="field">What it means</p><p>The claim is narrower than the headlines: the rank statement, not the whole conjecture. What has changed is the order of operations, with verification now preceding understanding rather than following it.</p>
+<p class="field">Watch next</p><p>Whether any referee accepts the manuscript, and whether Clay says anything at all. See this week’s profile.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>SpaceX recovers both halves of an orbital rocket for the first time</h2>
+<p class="field">What happened</p><p>Starship Flight 16 lifted off from Starbase on Monday 21 December at 21:13 UTC after a day’s slip for a propellant leak. The Super Heavy booster, the first Version 3 flown, returned to the tower and was caught about six and a half minutes later. The upper stage, Ship 43, flew a planned orbital mission of roughly 22 hours and <a href='https://www.arabnews.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3017459'>was caught on 22 December</a> at 19:45 UTC. Elon Musk wrote: “Today marks the first time in history that an orbital rocket has been recovered in its entirety!!” Reachable outlets put the payload at 24 Starlink satellites; no SpaceX primary confirms the count.</p>
+<p class="field">Context</p><p>Flight 15 caught the ship but lost the booster to a low-fuel abort into the Gulf, so this completes the pair. It is only the third Starship to reach orbit, against a stated ambition of 30 launches a day by 2030.</p>
+<p class="field">Who's affected</p><p>SpaceX and its Starbase workforce; Starlink, past 13,100 satellites launched; NASA’s Artemis lander programme, underwritten by Starship reuse economics.</p>
+<p class="field">What it means</p><p>Full reuse is the entire economic argument for the vehicle and it has now been demonstrated once. Demonstrated once and demonstrated reliably are different things, and the gap is where reusable programmes have died before.</p>
+<p class="field">Watch next</p><p>Flight 17’s turnaround time, the only figure that shows whether catching both stages makes the rocket cheaper.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>The US nuclear regulator ends 2026 with three advanced-reactor permits and a rewritten rulebook</h2>
+<p class="field">What happened</p><p>The Nuclear Regulatory Commission said on 23 December it had issued 2026 construction permits for TerraPower’s Natrium plant in Wyoming, X-energy’s Xe-100 at Dow’s Seadrift site in Texas, and the Tennessee Valley Authority’s BWRX-300 at Clinch River, the first construction permit for a commercial small modular reactor in the United States. <a href='https://www.nrc.gov/about-nrc/news-releases/2026/26-086'>Its own account</a> says the TVA review took about 14 months, four months early. It also completed 11 licence renewals preserving some 11 gigawatts and finalised the technology-inclusive Part 53 framework. Chairman Ho K. Nieh: “Our results speak for themselves.”</p>
+<p class="field">Context</p><p>The release frames the year explicitly against the executive order ordering reform of the Commission. Part 53 is the licensing framework advanced reactor developers have wanted for a decade.</p>
+<p class="field">Who's affected</p><p>TerraPower in Wyoming, X-energy and Dow in Texas, TVA at Clinch River, the Oak Ridge fuel plant, Holtec’s restarted Palisades, and investors in small modular reactor developers.</p>
+<p class="field">What it means</p><p>A regulator grading its own homework, with no cost or schedule data and no count of applications refused. It is also the supply-side answer to the shortfall below, and none of these plants produces power before the 2030s.</p>
+<p class="field">Watch next</p><p>First concrete at Kemmerer and Seadrift, and whether any developer files under Part 53 rather than the old framework.</p>
+</div>
+</div>
+<div class="section" id="climate-change">
+<hr class="rule-hair"><p class="topic">Climate Change</p>
+<div class="item">
+<h2><span class="num">1</span>PJM’s 2029 auction clears at the cap and lands 16,313 MW short of what the grid needs</h2>
+<p class="field">What happened</p><p>PJM published 2029/30 capacity auction results on 22 December. It cleared 131,466 MW of generation and demand response, or 142,399 MW including fixed resource commitments, <a href='https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf'>leaving 16,313 MW below the reliability requirement</a>. The price cleared at 337.83 dollars per megawatt-day, the federally approved cap, for the fourth consecutive auction inside the collar. Offered supply fell 6,061 MW while forecast peak load rose to 171,916 MW. Only 1,344 MW of new generation cleared. The actual reserve margin was 7.1 per cent against a 20.4 per cent target.</p>
+<p class="field">Context</p><p>The shortfall more than doubled: about 6,500 MW for 2027/28, 6,800 for 2028/29, now 16,313. Two mechanisms drove it, both in PJM’s own numbers: resources migrating into fixed commitments, and fewer demand-response offers.</p>
+<p class="field">Who's affected</p><p>67 million customers across 13 states and Washington; utilities in Ohio, Pennsylvania, Maryland, New Jersey, Virginia and Illinois.</p>
+<p class="field">What it means</p><p>Total auction cost actually fell, to 16.2 billion dollars from 16.4 billion, because the price was already capped and the volume shrank. That is the clearest statement available that the price has stopped working as a supply signal.</p>
+<p class="field">Watch next</p><p>The 2030/31 auction parameters, and any filing at the federal regulator on the price collar.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>New York makes data centres pay for their own power, their own hearings and their own neighbours</h2>
+<p class="field">What happened</p><p>Governor Kathy Hochul signed the Responsible Data Center Development Act on 24 December. Facilities of 20 MW or more must take at least 70 per cent of their energy from renewable sources by 2040 and lose state sales-tax breaks and discounted state hydropower. Facilities of 36 MW or more must notify host communities, hold two public hearings in each, and sign a binding benefits agreement before permits are approved. Hyperscale projects must pay at least a million dollars per megawatt into a community fund. “If Big Tech wants to do business in New York, these companies will have to pay their own electric bills,” <a href='https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law'>Hochul said</a>.</p>
+<p class="field">Context</p><p>She signed with a chapter amendment moving the moratorium threshold from 20 MW, where the June bill set it, to 36 MW. Senator Kristen Gonzalez, a sponsor, called the result “the strongest regulations on data centers in the country.”</p>
+<p class="field">Who's affected</p><p>Hyperscale developers with New York pipelines; ratepayers, from whom cost is shifted.</p>
+<p class="field">What it means</p><p>Every state watching its interconnection queue now has a template that charges for grid access rather than refusing it. The moratorium’s expiry is genuinely unresolved: the release ties six further months to an undated review, a sponsor says end of 2027.</p>
+<p class="field">Watch next</p><p>Completion of the generic environmental impact statement, and the efficiency standards the state energy agency must write.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>China ends the year with 2.1 terawatts of wind and solar and a coal backstop to match</h2>
+<p class="field">What happened</p><p>China’s energy authorities reported through state media on 22 December that electricity consumption will hit a record 10.8 trillion kilowatt-hours in 2026, up 4 per cent, with new-energy capacity past 2.1 billion kilowatts and wind and solar at nearly half of all installed capacity. <a href='https://www.chinadaily.com.cn/a/202612/22/WS6b29d246e4b03ebf851a3acf.html'>Renewable generation</a> reached 4.2 trillion kilowatt-hours, four in every ten. Charging and battery-swapping services rose 50 per cent and data services 40. In parallel, 120 million tonnes of annual coal replacement capacity was added and stockpiles at central plants exceed 200 million tonnes. For 2027 the plan is over 200 million kilowatts of wind and solar and 22 million of new transmission.</p>
+<p class="field">Context</p><p>A claim circulating this week that coal has fallen below half of China’s energy consumption is a conflation. The verifiable figure is coal below half of electricity generation, announced on 30 July and about the power mix, not primary energy.</p>
+<p class="field">Who's affected</p><p>State Grid and China Southern Power Grid, which must build the transmission.</p>
+<p class="field">What it means</p><p>The 2027 plan is below 2026’s build rate, and the coal replacement and the stockpiles are being added alongside the renewables rather than after them. Beijing is buying the transition and the insurance at once.</p>
+<p class="field">Watch next</p><p>The detailed National Energy Work Conference targets, and whether 2027 additions land under 200 GW.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2><span class="num">1</span>Washington and Beijing extend the tariff truce six months, two weeks before it lapses</h2>
+<p class="field">What happened</p><p>The truce covering US and Chinese tariff rates was due to expire on 10 January. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on 23 December that it will run to 10 July 2027, and China’s commerce ministry confirmed the next day. The joint statement says the extension <a href='https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says'>“avoids unnecessary disruption to the economy”</a> while efforts to restore critical industries intensify. The cumulative US tariff rate on China stands at 30 per cent, down from 145, and China’s at 10, down from 125. The deal came off the summit track, after the G20 in Florida produced none.</p>
+<p class="field">Context</p><p>The fourth rollover of the same arrangement since May 2025: six months at a time rather than a settlement. Technology, and specifically advanced AI chips, sits explicitly outside the calm. The statement is not on the Trade Representative’s own release index.</p>
+<p class="field">Who's affected</p><p>US importers and retailers facing a January snapback; Chinese electronics and machinery exporters; US agricultural exporters, unaddressed.</p>
+<p class="field">What it means</p><p>A January cliff would have hit exactly the export-electronics complex carrying Chinese industrial profit growth. Extending the truce in the same week as the chip bill is the clearest sign Washington has separated the goods war from the technology war.</p>
+<p class="field">Watch next</p><p>The next expiry on 10 July 2027, and whether either side moves on agriculture before it.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Core inflation hits a three-year high two weeks after the Federal Reserve raised rates</h2>
+<p class="field">What happened</p><p>The Bureau of Economic Analysis <a href='https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf'>reported on 23 December</a> that core personal consumption expenditures prices rose 0.2 per cent in November and 3.4 per cent on the year, the highest since November 2023 and up from 3.3 in October. Headline PCE inflation was 0.1 per cent on the month and 3.8 on the year. Personal income rose 94.3 billion dollars, spending 89.2 billion, and the saving rate was 4.2 per cent. The headline is flattered by energy: spending on gasoline and other energy goods fell 31.7 billion annualised. The Fed raised its target range to 4.00 to 4.25 per cent on 9 December by a unanimous vote.</p>
+<p class="field">Context</p><p>A tightening cycle running into accelerating core inflation is the opposite of the problem most forecasters spent 2026 modelling. The median projection puts the funds rate at 4.6 per cent at end-2027, implying two more increases.</p>
+<p class="field">Who's affected</p><p>American mortgage and consumer borrowers facing that path; households with a 4.2 per cent saving rate and little cushion.</p>
+<p class="field">What it means</p><p>One 0.2 per cent monthly core print gives doves something to hold but does not move a dot plot. The distance between a 3.4 per cent core rate and a 2 per cent target is now the central fact of 2027.</p>
+<p class="field">Watch next</p><p>The December report on 28 January, and the first FOMC meeting of the year on 26 and 27 January.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Japan passes a record 151.7 trillion yen budget and quietly cuts its green-transition borrowing</h2>
+<p class="field">What happened</p><p>The Cabinet adopted the FY2027 draft budget on 25 December at 151.66 trillion yen, a third consecutive record and about 24 per cent above the FY2026 initial budget. Defence is 13.39 trillion, social security 41.47, debt service 34.67, and tax revenue a record 99.76 trillion. The line nobody reported is in the finance ministry’s own issuance plan: <a href='https://www.mof.go.jp/english/policy/jgbs/debt_management/plan/highlight261225.pdf'>green transformation bonds fall to 2.1 trillion yen</a>, down 0.2, while a new resilience and growth investment bond appears at 1.9 trillion. Newly issued bonds total 39.5 trillion, up 9.9 on the FY2026 initial figure, roughly a third more.</p>
+<p class="field">Context</p><p>Broadcasters report borrowing as kept below 40 trillion, which is the administration’s pledge rather than the ministry’s wording, and true only against a combined supplementary-plus-initial baseline. Tokyo core inflation returned above 3 per cent a week after the Bank of Japan raised rates to 1.50 per cent, the highest since 1995.</p>
+<p class="field">Who's affected</p><p>Japanese taxpayers and bondholders; recipients of green transformation funding in hydrogen, perovskite solar, batteries and nuclear restarts.</p>
+<p class="field">What it means</p><p>A government raising total borrowing by 8.3 trillion yen while cutting its only sovereign transition-bond programme and standing up a resilience bond has reweighted from decarbonisation toward defence and consumption relief.</p>
+<p class="field">Watch next</p><p>The Bank of Japan meeting on 21 and 22 January, and Diet passage before the April fiscal year.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2><span class="num">1</span>A German drone maker marks itself to 11 billion dollars without saying how much it raised</h2>
+<p class="field">What happened</p><p>Quantum Systems <a href='https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/'>announced on 22 December</a> that it had signed the first closing of an extension to its Series D at an 11 billion dollar valuation, driven by inbound demand from new and existing shareholders, with the final closing due in early 2027. Chief financial officer Jonas Jarosch said the valuation “reflects our strong commercial performance, growing order backlog.” Proceeds are for international expansion, production and autonomous systems across air, land and sea. The company disclosed neither the amount raised nor a single investor name. Its July Series D was 1.2 billion dollars at roughly 8 billion.</p>
+<p class="field">Context</p><p>European defence technology is the one venture category immune to the repricing elsewhere, and Blackstone doubled down in July. Coverage frames the extension as a step toward a listing.</p>
+<p class="field">Who's affected</p><p>Quantum Systems’ Munich workforce; European defence procurement buyers; existing shareholders including Blackstone.</p>
+<p class="field">What it means</p><p>A valuation step-up with no capital figure and no named investor is a press release, not a financing. It matters only because the number will be used as a comparable by everyone else raising in the first quarter.</p>
+<p class="field">Watch next</p><p>The final closing in early 2027, when the amount and the investors have to become public.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>The rest of the week was a drought, and the one large Asian round may not be a round</h2>
+<p class="field">What happened</p><p>Outside that mark-up the window produced almost nothing. The Korean AI agent company Pickle announced 73 million dollars on 22 December led by Altos Ventures and HongShan, with Y Combinator and NFX participating, after growing Korean monthly users 25-fold to a million in under two months, though <a href='https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/'>some Korean outlets</a> describe the figure as cumulative capital rather than a single Series A and no company release settles it. In India, the ice-cream brand Hocco raised 460 crore rupees, about 49.5 million dollars, led by Sofina, of which 290 crore is primary. The Italian prosthetics maker BionIT Labs raised 6.7 million euros on a SAFE from almost entirely state-adjacent Italian capital. After 23 December, nothing.</p>
+<p class="field">Context</p><p>The last full business week of the year is always front-loaded and this one stopped dead on Christmas Eve. Several weekly funding round-ups circulating with current-looking dates are in fact from December 2025.</p>
+<p class="field">Who's affected</p><p>Pickle’s Korean users and its cross-border backers; Sofina’s investors and Hocco’s Ahmedabad cold chain.</p>
+<p class="field">What it means</p><p>A Series A done on a SAFE and funded by sovereign-adjacent money is what late-December European deeptech financing looks like. The honest summary is that the market closed and nobody pretended otherwise.</p>
+<p class="field">Watch next</p><p>The first full week of January, when December’s backlog of closings is normally announced.</p>
+</div>
+</div>
+<div class="section" id="vc-and-pe">
+<hr class="rule-hair"><p class="topic">VC and PE</p>
+<div class="item">
+<h2><span class="num">1</span>Kohlberg sells Nelipak to DuPont for 1.625 billion dollars at a disclosed 15 times EBITDA</h2>
+<p class="field">What happened</p><p>DuPont <a href='https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html'>announced on 21 December</a> a definitive agreement to buy the healthcare packaging business Nelipak from Kohlberg for 1.625 billion dollars in cash, at about 15 times Nelipak’s 2026 forecast adjusted EBITDA, or about 12 times including expected run-rate synergies, on 2026 pro forma revenue of roughly 550 million dollars. Closing is expected in the second half of 2027. DuPont says the deal expands its addressable market by more than a fifth and lifts healthcare above 30 per cent of net sales. Goldman Sachs and Davis Polk advised DuPont; Piper Sandler and Paul Weiss advised Nelipak.</p>
+<p class="field">Context</p><p>A full cash sale to a strategic buyer at a disclosed multiple is rare enough to be useful as a mark, and this is the cleanest sponsor exit of the quarter. The near-full-year gap to closing implies serious antitrust review.</p>
+<p class="field">Who's affected</p><p>Kohlberg and its investors, realising the exit; Nelipak employees across its plants; DuPont shareholders.</p>
+<p class="field">What it means</p><p>Fifteen times forecast EBITDA, falling to twelve on synergies, is what a mid-market sponsor can get now for a non-cyclical healthcare-adjacent industrial. That spread is the number to carry into next year.</p>
+<p class="field">Watch next</p><p>Regulatory filings in the first half of 2027, and whether another sponsor brings a comparable asset off this mark.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Goldman Sachs Alternatives takes control of Korea’s most-used navigation app</h2>
+<p class="field">What happened</p><p>TMAP Mobility said on 24 December that Goldman Sachs Alternatives will become its largest shareholder with 81.5 per cent, bought for about 600 billion won, roughly 449 million dollars. SK Square falls from 69.8 per cent to 10 and becomes second largest. The structure runs in two steps: SK Square first buys the 21.7 per cent held by Affirma Capital and EastBridge Partners, taking itself to 91.5 per cent, then sells 81.5 on, implying an enterprise value near 730 billion won. <a href='https://www.koreajoongangdaily.com/business/goldman-sachs-takes-control-of-tmap-mobility/13040110'>TMAP says</a> it will deepen overseas automaker partnerships. No source gives a closing date, and several Korean outlets still name the buyer as Goldman Sachs rather than its alternatives arm.</p>
+<p class="field">Context</p><p>SK Square is clearing non-core assets to concentrate on AI and semiconductors, having already moved on Incross, One Store and Korbit. Its centre of gravity is now its SK hynix stake.</p>
+<p class="field">Who's affected</p><p>SK Square and its shareholders; Affirma Capital and EastBridge Partners, exiting entirely; KB Kookmin Bank, diluted.</p>
+<p class="field">What it means</p><p>This is a control buyout of a national-champion consumer app by a US alternatives manager, not a minority growth stake, and the data is the asset. Korean mobility-data rules are the thing to watch, not the multiple.</p>
+<p class="field">Watch next</p><p>A closing date, which nobody has published, and any condition attached to the transfer of Korean mobility data.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2><span class="num">1</span>The defence authorisation bill fails cloture at three in the morning and the Senate goes home</h2>
+<p class="field">What happened</p><p>At 3.17am on 20 December the Senate voted on whether to invoke cloture on the motion to proceed to the FY2027 National Defense Authorization Act. The motion needed three-fifths and <a href='https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm'>was rejected 56 to 42</a>, with Senators McConnell and Murphy not voting. Majority Leader Thune had moved to reconsider an earlier failed cloture vote to force this second attempt, which also fell short. That is the latest legislative action on the bill. The Senate has held only pro forma sessions since, and has three more before adjourning after 3 January.</p>
+<p class="field">Context</p><p>Congress has enacted a defence authorisation every year for more than six decades. The 3.17am timestamp and the use of reconsideration say leadership exhausted its options rather than scheduling a third attempt.</p>
+<p class="field">Who's affected</p><p>The Departments of Defense and Energy; service members whose end-strength and pay provisions ride on the bill; defence contractors.</p>
+<p class="field">What it means</p><p>A streak this old breaking is the sort of procedural failure described as unprecedented and then absorbed. The real cost is that every programme in the bill now waits on a new Congress with its own priorities.</p>
+<p class="field">Watch next</p><p>Whether the incoming Congress takes the bill up in January. The roll-call page gives no party totals, so no defection count is supported by it.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Justice Department moves on a Saturday to take a case away from the judge hearing it</h2>
+<p class="field">What happened</p><p>The District of Columbia and Council Chairman Phil Mendelson asked a federal court on 17 December to stop the National Capital Planning Commission acting on three projects at a special meeting on 31 December. At an emergency hearing Judge Ana Reyes asked the administration “Why the hurry?” while doubting she could intervene before a final vote. On Saturday 26 December federal lawyers filed a paper disputing that the suit is related to an earlier case before her and accusing plaintiffs of judge shopping, wording reported by a single outlet and unavailable from any reachable docket.</p>
+<p class="field">Context</p><p><a href='https://www.ncpc.gov/docs/Tentative_Agendas/TentativeAgenda_December312026.pdf'>The commission’s own agenda</a> confirms a 10am meeting that “may run past December 31 but will end no later than the morning of Sunday, January 3, 2027.” That date is the case: on 3 January the commission shifts from eight administration or Republican appointees to an even split.</p>
+<p class="field">Who's affected</p><p>The District government and Attorney General Brian Schwalb; the commission and the National Park Service.</p>
+<p class="field">What it means</p><p>Briefing closes on 30 December, one day before the vote. Whatever the merits, the schedule is the contested fact, and both sides are litigating a calendar rather than a plan.</p>
+<p class="field">Watch next</p><p>Judge Reyes’ rulings on the emergency motion and the reassignment, and whether the commission meets on 31 December.</p>
+</div>
+</div>
+<div class="section" id="eu">
+<hr class="rule-hair"><p class="topic">EU</p>
+<div class="item">
+<h2><span class="num">1</span>An Amsterdam court stops Meta selling its camera glasses in the Netherlands</h2>
+<p class="field">What happened</p><p>On 24 December the Amsterdam district court handed down <a href='https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601'>two parallel judgments</a> in summary proceedings brought by the foundations Offlimits and The Firewall, and by the Consumentenbond. The court ordered Meta Platforms Technologies Ireland to stop offering the glasses to the public in the Netherlands with immediate effect, and separately barred Meta Platforms Ireland from processing image or sound material captured with them that is traceable to Dutch residents without a valid legal basis, expressly including training AI models. Written confirmation is due by 17 January; penalties of 100,000 euros a day, capped at 10 million, run from 18 January.</p>
+<p class="field">Context</p><p>Claims against Luxottica were dismissed, as was the Consumentenbond’s separate demand for a sales stop, which the court found too complex to enforce. The orders bind Meta’s own entities and not Dutch retailers, contrary to some coverage. Meta says the ruling rests on “an incorrect assessment” and will appeal.</p>
+<p class="field">Who's affected</p><p>Meta’s two Irish establishment companies, which anchor its EU one-stop-shop; Dutch consumers and retailers; Luxottica, sued and awarded costs.</p>
+<p class="field">What it means</p><p>The first European order stopping sale of a mainstream consumer wearable on data-protection grounds, and it came from private litigants under Dutch tort law rather than from a regulator. Private enforcement is filling a supervisory gap.</p>
+<p class="field">Watch next</p><p>Meta’s appeal, the 17 January deadline, and whether claimants in other member states copy the pleading.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Brussels closes the year having paid Ukraine 44.7 billion euros, and withholds 256 million</h2>
+<p class="field">What happened</p><p>The Commission <a href='https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en'>announced on 22 December</a> a payment of nearly 10 billion euros to Ukraine: 8.37 billion as the tenth and final defence instalment of the 90 billion euro support loan, and 1.45 billion as the last macro-financial assistance instalment of 2026. That takes 2026 disbursements past 44.7 billion of the 45 billion foreseen, with a shortfall of 256 million under the Ukraine Facility because Kyiv has not completed some reform steps, for which it now has twelve months. For 2027 the Commission says the EU will provide a further 45 billion, with up to 31.7 for defence.</p>
+<p class="field">Context</p><p>This is the money EU leaders chose instead of a reparations loan against immobilised Russian assets. A Commission letter of 4 December said Kyiv had completed only 15 per cent of the work required for November, which is what the withheld tranche measures.</p>
+<p class="field">Who's affected</p><p>Ukraine’s budget and armed forces; EU taxpayers via joint borrowing; Ukrainian defence producers funded through approved product schedules.</p>
+<p class="field">What it means</p><p>The withheld 256 million is the first visible bite of conditionality in two years of emergency financing, and small enough to be a signal rather than a sanction. The 2027 figures are all “up to,” and the extra 45 billion is still a proposal.</p>
+<p class="field">Watch next</p><p>Whether the co-legislators adopt the November proposal, and whether the 256 million is released within the year.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>The Commission clears up to 30 billion euros of Czech nuclear aid and sets the price of approval</h2>
+<p class="field">What happened</p><p>On 22 December the Commission closed its in-depth investigation and approved Czech support for two new 976-megawatt units at Dukovany, to be supplied by Korea Hydro and Nuclear Power. <a href='https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes'>The package</a> has three legs: a two-way contract for difference running 40 years, a low-interest state loan covering the whole construction cost of 23 to 30 billion euros, and risk-sharing for overruns caused by regulatory change or natural disaster. The conditions are the interesting part: payments keyed to availability rather than output, two strike prices, a claw-back sharing excess profits with the state, and at least 70 per cent of output sold on power exchanges.</p>
+<p class="field">Context</p><p>The second large EU nuclear state-aid clearance of the cycle, replacing an April 2024 approval for a single reactor. EDF’s board took the final investment decision on the first six French EPR2 reactors on 10 December, so France is next in the queue.</p>
+<p class="field">Who's affected</p><p>Czechia, which owns 80 per cent of the project company, and CEZ with 20.</p>
+<p class="field">What it means</p><p>The contract-for-difference, state loan, claw-back and exchange-sales architecture is now the Commission’s revealed price for approving new nuclear, and every member state financing a reactor will be quoted it.</p>
+<p class="field">Watch next</p><p>Publication in the state aid register, delayed while the directorate’s systems are down until 4 January, and KHNP’s replacement contractor.</p>
+</div>
+</div>
+<div class="section" id="france">
+<hr class="rule-hair"><p class="topic">France</p>
+<div class="item">
+<h2><span class="num">1</span>France enters 2027 with no budget in force and the Prime Minister suing his own finance law</h2>
+<p class="field">What happened</p><p>The 2027 finance law was adopted on 18 December and referred to the Conseil constitutionnel six times over on 21 December, with the social security financing law referred at least three times. The strangest referral came from the government. The Secretary General of the Government, <a href='https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026_919_dc_saisine-pm.pdf'>signing for the Prime Minister</a>, asked the Council to examine article 2 alone, which replaces the exemption ceilings on termination payments with a single ceiling applying from the taxation of 2026 income, requesting that it not enter into force until the Council has checked it. Deputies and senators went further, arguing terminations agreed before October were irreversible. As of 27 December the Council had ruled on neither law.</p>
+<p class="field">Context</p><p>The budget passed without a vote, through article 49.3 on parts of the text on 8 December, and the government survived the censure motions of 18 and 19 December. The referrals are the opposition’s last instrument.</p>
+<p class="field">Who's affected</p><p>Employees receiving termination payments in 2026 and their employers; holders of 2006 and 2010 photovoltaic contracts.</p>
+<p class="field">What it means</p><p>A government referring its own law to the constitutional court is an admission that it legislated faster than it could draft. Nothing is promulgated, so France spent the last week of 2026 with neither finance law in force.</p>
+<p class="field">Watch next</p><p>Both decisions, expected before 31 December so the laws can apply from 1 January, and whether article 2 survives.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Stellantis halts a French assembly plant for a whole month, which has not happened outside Covid</h2>
+<p class="field">What happened</p><p>Stellantis will suspend production at Rennes-La Janais, which assembles the Citroen C5 Aircross, for the whole of February, and at Sochaux in the Doubs, which builds the Peugeot 3008 and 5008, for eight days, saying it is adapting production proactively to demand, stock and cost. Laurent Valy, CFDT delegate at La Janais, called it a “coup de massue.” Benoit Vernier of the CFDT at Sochaux <a href='https://www.boursedirect.fr/fr/actualites/categorie/economie/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-afp-32a6ccaccb6e2208e844d7efe03b2061e998170a'>told AFP</a> “Un mois entier, cela n’est jamais arrive : la derniere fois, c’etait pendant la periode du Covid-19.” The company confirmed three new electric Peugeot models for Mulhouse.</p>
+<p class="field">Context</p><p>Laurent Oechsel, central CFE-CGC delegate for Stellantis France, blamed Brussels: “on paye les consequences de la decision europeenne de la fin du moteur thermique.” Stellantis shares fell roughly 68 per cent across 2026.</p>
+<p class="field">Who's affected</p><p>Workers at Rennes-La Janais in Ille-et-Vilaine and Sochaux in the Doubs and their supplier parks; the CFDT and CFE-CGC.</p>
+<p class="field">What it means</p><p>Overcapacity at a volume plant is how an emissions deadline becomes a local employment crisis, and the unions have already made that connection. The company gave no headcount and the wire no exact dates for Sochaux.</p>
+<p class="field">Watch next</p><p>February schedules, whether the stoppage runs into March, and the Mulhouse investment actually landing.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2><span class="num">1</span>Israel kills Hezbollah’s military chief south of Beirut, and the two sides disagree on his name</h2>
+<p class="field">What happened</p><p>An Israeli strike on an apartment building at Doha al-Hoss in Mount Lebanon, immediately south of Beirut, killed a senior Hezbollah commander on the night of Saturday 26 December, the closest attack to the capital in months. Hezbollah confirmed it the next day, announcing the death of “senior Jihadi commander Mohammad Ali Sharaf, known as Hajj Abu Issa,” and calling a funeral in southern Lebanon. <a href='https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut'>The Israeli military said</a> it struck “at a hideout in the Mount Lebanon area to remove an immediate threat,” that the man had been Hezbollah’s chief of staff for about a year, and named its target Bilal Abu Issa. The accounts are not reconciled and are not merged here.</p>
+<p class="field">Context</p><p>Hezbollah then suspended the sit-in it had held on the Beirut airport road since 1 December so supporters could attend. Israel says this is the third Hezbollah military leader it has assassinated since October 2023, and the disarmament framework remains unimplemented on both sides.</p>
+<p class="field">Who's affected</p><p>Lebanon’s government and President Joseph Aoun; Hezbollah’s military command and its base in the south; Israel and its military.</p>
+<p class="field">What it means</p><p>The name and the title are contested claims asserted by belligerents about their own operation, and no independent casualty count exists. What is established is the geography: the closest strike to Beirut since mid-June.</p>
+<p class="field">Watch next</p><p>Whether the airport-road sit-in resumes after the funeral, and whether Israel strikes nearer the capital again.</p>
+</div>
+<div class="item">
+<h2><span class="num">2</span>Ukraine says a massive Russian strike is coming in the gap before the next ceasefire pause</h2>
+<p class="field">What happened</p><p>The architecture agreed in December is three discrete 48-hour pauses rather than a continuous truce. The Russian defence ministry published the schedule on 14 December in Kyiv time: 23 to 25 December, then 23:01 on 30 December to 23:01 on 1 January, then 5 to 7 January. The first ran and lapsed. On 26 December President Zelensky said <a href='https://www.president.gov.ua/en/news/rozvidniki-gur-zdobuli-chitku-informaciyu-pro-pidgotovku-ros-107985'>military intelligence had obtained</a> “clear information that Russia is preparing new strikes” and that “There could be a massive attack a few days before New Year’s.” He put some 3,000 Kyiv apartment buildings without heating and hundreds of thousands without power and water.</p>
+<p class="field">Context</p><p>Ukraine asked for one continuous ceasefire. EU leaders, with France, Germany, Italy, Poland and the United Kingdom, called on 24 December for a full ceasefire on land, in the air and at sea from 24 December to 8 January, with monitoring, and said they are ready to join talks.</p>
+<p class="field">Who's affected</p><p>Kyiv residents without heat, power or water in winter; front-line forces on both sides.</p>
+<p class="field">What it means</p><p>The gap between announced pauses is the story nobody is writing. Each 48-hour window creates a longer interval in which strikes on an already-degraded grid are not even nominally prohibited.</p>
+<p class="field">Watch next</p><p>Whether the strike comes before 23:01 on 30 December, and whether the second and third pauses hold.</p>
+</div>
+<div class="item">
+<h2><span class="num">3</span>Chad’s president accuses Niger of harbouring the men who attacked his army</h2>
+<p class="field">What happened</p><p>On 26 December President Mahamat Idriss Deby Itno spoke to the presidential press after visiting wounded soldiers in N’Djamena, following an attack on a Chadian army position two days earlier. Of the attackers he <a href='https://www.alwihdainfo.com/tchad-declaration-du-chef-de-letat-suite-a-lattaque-de-boko-haram/'>said</a>: “Nous savons qu’ils sont venus du Niger et qu’ils ont fui vers le Niger,” adding “Nous les traquons.” The African Union condemned the attack and called for a coordinated regional response, locating it on 24 December at Ligui 3 in Chad’s Lake Province, without adopting any casualty figure. The figures in circulation, 56 killed and 145 injured, come from Chad’s army spokesman and are unconfirmed. No Nigerien response has appeared.</p>
+<p class="field">Context</p><p>Chad and Niger both belong to the Lake Chad Basin security arrangements against Boko Haram and both are post-coup military governments. Chad had already signalled a reduced appetite for the joint effort.</p>
+<p class="field">Who's affected</p><p>Chad’s armed forces and the wounded in N’Djamena; the population of Ligui 3 and Lake Province.</p>
+<p class="field">What it means</p><p>The casualty arithmetic is not the story and cannot be verified anyway. A head of state accusing a neighbour of sheltering his attackers strains the only framework through which either country can pursue the group.</p>
+<p class="field">Watch next</p><p>Any statement from Niamey, and whether Chad conducts the cross-border pursuit the president promised.</p>
+</div>
+</div>
+<div class="section" id="profile">
+<hr class="rule-hair"><p class="topic">Profile</p>
+<div class="item"><h2>Bernhard Riemann: the man who wrote six pages and left the proof in a drawer</h2></div>
+<div class="longform">
+<p class="drop">In five weeks of late 2026, machines produced claimed proofs of both conjectures Bernhard Riemann is remembered for. No human has yet read either. The institute holding the prize money has changed nothing on its website. It is hard to name a mathematician who would have found that sequence less surprising.</p>
+<p>He was born on 17 September 1826 at Breselenz in Hanover, second of six children of a Lutheran pastor with little money and poor health. His mother died before her children were grown; his brother and three sisters all died young. Sent to Gottingen in 1846 to read theology and become a pastor himself, he had his father’s permission to switch to mathematics within a year. No letter survives recording how he asked. He went to Berlin in 1847, where Dirichlet became the great influence, and returned to Gottingen in 1849.</p>
+<p>His 1851 doctoral dissertation built the objects now called Riemann surfaces; Gauss, who examined it, wrote of its “gloriously fertile originality.” Three years later came the lecture. A Habilitation candidate offered three topics and expected the first to be taken. Riemann offered two on electricity and one on the foundations of geometry, the only one he had not properly prepared, and Gauss broke with custom and chose it. On 10 June 1854 he delivered “On the hypotheses which lie at the foundations of geometry” to an audience including Gauss, then within a year of his death. Dedekind recorded Gauss in “the greatest astonishment,” talking to Wilhelm Weber on the walk home with unusual excitement. That lecture is where the mathematics of curved space comes from, and it waited sixty years for Einstein to need it.</p>
+<p>Then, in 1859, the famous one. Newly appointed to Dirichlet’s chair and days later elected to the Berlin Academy, he sent the Academy a thank-you. <a href='https://www.claymath.org/collections/riemanns-1859-manuscript/'>“On the number of primes less than a given magnitude”</a> runs to six manuscript pages, under ten in print, and is the only thing he published on number theory. In it he writes that it is very probable that all the roots of a certain function are real, the statement now called the Riemann hypothesis, and then does what no modern paper would dare: he says a stricter proof would be desirable, that he has “temporarily put aside the search for this” after some brief unsuccessful attempts, and moves on.</p>
+<p>Here is the part worth reading aloud. In 1932 the number theorist Carl Ludwig Siegel went through Riemann’s surviving notes in the Gottingen library and found, in handwriting that had defeated everyone before him, an asymptotic formula for the zeta function on the critical line and the arithmetic Riemann had done with it. Riemann had put the first zero at 14.1386 against the modern 14.1347, and the third at 25.31 against 25.01, and had computed twenty correct decimal places of a related quantity. He published none of it. The man who said he had set the search aside had been down in the numbers with a pen, and nobody knew for sixty-six years.</p>
+<p>He married Elise Koch on 3 June 1862 and suffered an attack of pleuritis the next month, and was a dying man for his remaining four years. Dedekind describes him as painfully shy, happiest alone, and a hypochondriac prone to spells of deep unhappiness after his father died; the word hypochondria was kept out of the published 1876 biography at his widow’s request. He went to Lake Maggiore for the air and died at Selasca on 20 July 1866, aged 39, working under a fig tree the day before. His housekeeper is said to have thrown out papers from his office afterwards; the story is told everywhere and documented nowhere. What survived ran to thousands of pages, much of it never deciphered.</p>
+<p>Which brings us back to December. On 19 December OpenAI announced a claimed proof of the rank part of the Birch and Swinnerton-Dyer conjecture, another of the seven Millennium Prize problems, in an 896-page manuscript with a formal proof of nearly 2.1 million lines of Lean. Andrew Sutherland at MIT <a href='https://math.mit.edu/~drew/openai-bsd/'>ran 48 independent checks</a>; all 48 passed on 20 December and all 48 passed again on fresh machines on 24 December. Five weeks earlier Levent Alpoge, a mathematician at Anthropic, posted four pages claiming that he and Claude had proved the Riemann hypothesis for Dirichlet L-functions, backed by some 17 million lines of Lean that the Lean community publicly endorsed. The Clay Mathematics Institute lists both problems as active and does not mention artificial intelligence; its rules require refereed publication and two further years before anyone is paid.</p>
+<p>So the machines have checked the proofs and the mathematicians have not. Experts quoted on the BSD manuscript say plainly they do not yet understand the method, and an invitation to present it was declined. Riemann would have recognised the shape of this exactly. He left a conjecture he could not prove, a calculation he showed nobody, and notes in handwriting so compressed it took seventy years and the right reader to get anything out of them. The gap between a true thing and a thing humans have understood was his whole working life. It is now, briefly, everyone’s.</p>
+</div></div>
+<div class="section" id="calendar">
+<hr class="rule-hair"><p class="topic">On the calendar</p><ul class="cal">
+<li><span class="when">Dec 28</span>Sheikh Hasina says she will cross into Bangladesh at Benapole; the chief prosecutor says she will be arrested on arrival</li>
+<li><span class="when">Dec 28</span>Senate pro forma session at 1pm, and the first full US market session since 24 December</li>
+<li><span class="when">Dec 28</span>EigenQ expected to close its de-SPAC, with EIGQ expected to begin trading on the 29th</li>
+<li><span class="when">Dec 30</span>Second Ukraine ceasefire pause begins at 23:01 Kyiv time, running to 1 January</li>
+<li><span class="when">Dec 30</span>Briefing closes in the District of Columbia suit over the 31 December planning vote</li>
+<li><span class="when">Dec 31</span>National Capital Planning Commission special meeting at 10am on three Washington projects</li>
+<li><span class="when">Jan 1</span>Tenth day for the Export Controls Modernization Act. Absent signature or veto it becomes law without one</li>
+<li><span class="when">Jan 3</span>Senate pro forma at 11:45am, then adjournment. The 120th Congress convenes at noon</li>
+<li><span class="when">Jan 5</span>Third Ukraine ceasefire pause begins, running to 7 January</li>
+<li><span class="when">Jan 11</span>Liquidation ruling expected on the BHV in Paris</li>
+<li><span class="when">Jan 17</span>Meta must confirm compliance with the Amsterdam orders. Penalties begin the next day</li>
+<li><span class="when">Jan 21</span>Bank of Japan policy meeting, 21 and 22 January, with new forecasts</li>
+<li><span class="when">Jan 26</span>Federal Open Market Committee, 26 and 27 January, the first meeting of 2027</li>
+<li><span class="when">Jan 27</span>Department of Energy webinar on the proposed bulk-power equipment rules, 2pm eastern</li>
+<li><span class="when">Jan 28</span>December personal income and outlays, with the next core PCE reading</li>
+<li><span class="when">Feb 1</span>Stellantis suspends Rennes-La Janais for the month and stops Sochaux for eight days</li>
+<li><span class="when">Feb 4</span>European Central Bank decision, the first since the December increase took effect</li>
+<li><span class="when">Jul 10</span>New expiry of the US and China tariff truce</li>
+</ul></div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml" target="_blank" rel="noopener">Bill status, S. 6088, Export Controls Modernization Act</a></li>
+<li><a href="https://www.dailypress.senate.gov/thursday-december-24-2026/" target="_blank" rel="noopener">Senate Daily Digest, 24 December 2026</a></li>
+<li><a href="https://www.government.nl/documents/2026/12/21/statement-by-the-netherlands-on-the-passage-of-the-match-act" target="_blank" rel="noopener">Netherlands statement on the passage of the MATCH Act</a></li>
+<li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/" target="_blank" rel="noopener">Statement by President Costa on the MATCH Act</a></li>
+<li><a href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act" target="_blank" rel="noopener">ASML statement on the MATCH Act</a></li>
+<li><a href="https://euobserver.com/261402/eu-wont-rule-out-trade-action-over-us-bill-targeting-chip-equipment-sales-to-china/" target="_blank" rel="noopener">EUobserver: EU will not rule out trade action</a></li>
+<li><a href="https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009" target="_blank" rel="noopener">ABC News: Trump says he will sign the chip bill</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research" target="_blank" rel="noopener">Anthropic: expanding safeguards on AI research</a></li>
+<li><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">METR: control assessment of Anthropic</a></li>
+<li><a href="https://www.anthropic.com/research/oss-scanner-dec-2026" target="_blank" rel="noopener">Anthropic: OSS Scanner results, December 2026</a></li>
+<li><a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" target="_blank" rel="noopener">TechCrunch: Altman proposes a new federal agency</a></li>
+<li><a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent" target="_blank" rel="noopener">Rhode Island Attorney General: coalition sues AI companies</a></li>
+<li><a href="https://news.skhynix.com/en/mass-production-hbm4e/" target="_blank" rel="noopener">SK hynix: HBM4E mass production</a></li>
+<li><a href="https://en.sedaily.com/business/2026/12/24/samsung-sk-hynix-extend-memory-supply-deals-to-seven-years" target="_blank" rel="noopener">Seoul Economic Daily: seven-year memory supply deals</a></li>
+<li><a href="https://math.mit.edu/~drew/openai-bsd/" target="_blank" rel="noopener">Andrew Sutherland, MIT: verification of the BSD proof</a></li>
+<li><a href="https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/" target="_blank" rel="noopener">Quanta: OpenAI claims another Millennium Prize problem</a></li>
+<li><a href="https://www.claymath.org/millennium-problems/" target="_blank" rel="noopener">Clay Mathematics Institute: the Millennium Problems</a></li>
+<li><a href="https://www.nrc.gov/about-nrc/news-releases/2026/26-086" target="_blank" rel="noopener">Nuclear Regulatory Commission release 26-086</a></li>
+<li><a href="https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply.pdf" target="_blank" rel="noopener">PJM: 2029 and 2030 capacity auction results</a></li>
+<li><a href="https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law" target="_blank" rel="noopener">Governor Hochul signs the data centre law</a></li>
+<li><a href="https://www.chinadaily.com.cn/a/202612/22/WS6b29d246e4b03ebf851a3acf.html" target="_blank" rel="noopener">China Daily: energy production and consumption in 2026</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says" target="_blank" rel="noopener">Al Jazeera: US and China extend the trade truce</a></li>
+<li><a href="https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf" target="_blank" rel="noopener">Bureau of Economic Analysis: personal income and outlays</a></li>
+<li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve: FOMC statement, 9 December 2026</a></li>
+<li><a href="https://www.mof.go.jp/english/policy/jgbs/debt_management/plan/highlight261225.pdf" target="_blank" rel="noopener">Ministry of Finance Japan: FY2027 bond issuance plan</a></li>
+<li><a href="https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/" target="_blank" rel="noopener">Quantum Systems raises at an 11 billion dollar valuation</a></li>
+<li><a href="https://www.dupont.com/news/dupont-to-acquire-nelipak-healthcare-packaging.html" target="_blank" rel="noopener">DuPont to acquire Nelipak Healthcare Packaging</a></li>
+<li><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00340.htm" target="_blank" rel="noopener">Senate roll call vote 340, cloture on S. 4784</a></li>
+<li><a href="https://www.ncpc.gov/docs/Tentative_Agendas/TentativeAgenda_December312026.pdf" target="_blank" rel="noopener">National Capital Planning Commission agenda, 31 December</a></li>
+<li><a href="https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12601" target="_blank" rel="noopener">Amsterdam district court, ECLI:NL:RBAMS:2026:12601</a></li>
+<li><a href="https://www.zoekrechtspraak.nl/uitspraak/ECLI:NL:RBAMS:2026:12602" target="_blank" rel="noopener">Amsterdam district court, ECLI:NL:RBAMS:2026:12602</a></li>
+<li><a href="https://defence-industry-space.ec.europa.eu/commission-disburses-nearly-eur10-billion-ukraine-under-eur90-billion-ukraine-support-loan-2026-12-22_en" target="_blank" rel="noopener">Commission disburses nearly 10 billion euros to Ukraine</a></li>
+<li><a href="https://www.consilium.europa.eu/en/press/press-releases/2026/12/24/statement-by-the-leaders-of-the-european-council-the-european-commission-france-germany-italy-poland-and-the-united-kingdom/" target="_blank" rel="noopener">Council statement by EU and E5 leaders on Ukraine</a></li>
+<li><a href="https://www.boursedirect.fr/fr/actualites/categorie/economie/stellantis-suspend-la-production-dans-deux-usines-francaises-en-fevrier-inquietude-des-syndicats-afp-32a6ccaccb6e2208e844d7efe03b2061e998170a" target="_blank" rel="noopener">AFP: Stellantis suspends two French plants in February</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut" target="_blank" rel="noopener">Al Jazeera: Israel says Hezbollah chief of staff targeted</a></li>
+<li><a href="https://www.president.gov.ua/en/news/rozvidniki-gur-zdobuli-chitku-informaciyu-pro-pidgotovku-ros-107985" target="_blank" rel="noopener">President of Ukraine: on Russian strike preparations</a></li>
+<li><a href="https://www.alwihdainfo.com/tchad-declaration-du-chef-de-letat-suite-a-lattaque-de-boko-haram/" target="_blank" rel="noopener">Alwihda Info: declaration of the Chadian head of state</a></li>
+<li><a href="https://www.koreajoongangdaily.com/business/goldman-sachs-takes-control-of-tmap-mobility/13040110" target="_blank" rel="noopener">Korea JoongAng Daily: Goldman Sachs and TMAP Mobility</a></li>
+<li><a href="https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes" target="_blank" rel="noopener">World Nuclear News: Czech measures meet EU state aid rules</a></li>
+<li><a href="https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026_919_dc_saisine-pm.pdf" target="_blank" rel="noopener">Conseil constitutionnel: the government referral</a></li>
+<li><a href="https://www.arabnews.com/world/spacex-lands-starship-upper-stage-and-booster-in-major-advance-3017459" target="_blank" rel="noopener">Arab News: SpaceX recovers both Starship stages</a></li>
+<li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/" target="_blank" rel="noopener">MacTutor: Bernhard Riemann</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-27-weekly.pdf">PDF</a></span>
+</div></div></body></html>
