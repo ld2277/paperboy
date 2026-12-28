@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Monday, December 28, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Monday, December 28, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">American jets hit a naval shipyard in Havana before dawn, and twelve hours on the only official account of the strike is still the President’s own social-media post.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Google tells Gemini to stop breaking codes</h2>
+<p class="field">What happened</p><p>Google DeepMind <a href='https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/'>published safeguards on 27 December</a> that make its latest Gemini models, Carbon and Neon, both released in November, refuse requests to break widely used cryptographic schemes, to weaken the hardness assumptions beneath them, or to &ldquo;reduce the gap between computational complexity classes in ways that impact cryptography.&rdquo; Google credits &ldquo;extensive discussions with defenders and engagement with the U.S. government&rdquo; and expects the guardrails to catch &ldquo;a limited number of very specific requests.&rdquo; Defensive work stays open: post-quantum migration, security reviews, textbook cryptanalysis and proof generation.</p>
+<p class="field">What it means</p><p>The written policy has not caught up. Google’s updated generative-AI prohibited-use policy <a href='https://policies.google.com/terms/generative-ai/use-policy/update'>takes effect on 5 January</a> and says nothing about cryptography at all. The restriction lives in the model, not in the terms, which makes it a capability judgement rather than a legal one, and a good deal easier to move.</p>
+<p class="field">Watch next</p><p>Whether the 5 January policy text is amended to match, and whether rival labs follow with model-level blocks.</p>
+</div>
+<div class="item">
+<h2>Chinese payment firms reportedly lost settlement funds to code-level intrusions</h2>
+<p class="field">What happened</p><p>Caixin reported on 26 December, and <a href='https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/'>SiliconANGLE relayed</a>, that intruders reached the enterprise-resource and office-automation systems of more than 50 Chinese third-party payment firms, altered system code, and pushed fraudulent transfer orders to banks over bank-enterprise direct connections. One firm is said to have lost several million yuan, and the most recent attack was on Christmas Eve. Most victims ran Kingdee or Yonyou software; both vendors warned customers on 25 December.</p>
+<p class="field">What it means</p><p>Treat the scale as unestablished. Caixin’s sourcing is unnamed payment-industry figures plus one UnionPay source, no Chinese authority has confirmed anything on the record, and the attackers’ use of AI tools is asserted rather than demonstrated. What is checkable is the channel: a direct bank link built to need no human approval is exactly where a code-level compromise pays.</p>
+<p class="field">Watch next</p><p>An on-the-record word from the People’s Bank of China or UnionPay, or a patch advisory from either vendor.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Trump will not sign the chip export bill, and it becomes law anyway</h2>
+<p class="field">What happened</p><p>In a Truth Social post on Sunday afternoon the President said he would neither sign nor veto S. 6088, the Export Controls Modernization Act of 2026, writing that he would &ldquo;allow this misguided Legislation to move forward, but will not sign it.&rdquo; The bill <a href='https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml'>passed the Senate on 20 December by unanimous consent</a> and the House on 21 December by 331 votes to nil under suspension of the rules, and was presented to him the same day. It is not the MATCH Act, which is a separate House bill. He added that Beijing had been preparing to double its purchases of soybeans, wheat, corn and pork, and that &ldquo;Now, all of that is DEAD.&rdquo;</p>
+<p class="field">What it means</p><p>Letting a bill lapse into law is the one move that delivers the policy without the signature. He gets the export controls the hawks wanted, keeps his name off the document, and leaves Beijing with a grievance addressed to Congress rather than to him. With both chambers in pro forma sessions there is no pocket veto available, so inaction enacts.</p>
+<p class="field">Watch next</p><p>Enactment will show as a PLAW package at govinfo and nowhere else; the window closes at the end of Friday 1 January.</p>
+</div>
+<div class="item">
+<h2>Seoul takes it hardest, and retail investors took the loss</h2>
+<p class="field">What happened</p><p>The KOSPI <a href='https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears'>closed at 5,139.09</a>, down 107.34 points or 2.05 per cent, led down by the chip names. Samsung Electronics closed at 178,700 won, off 2.72 per cent, on the last day to buy and qualify for the year-end dividend; the ex-dividend date is 29 December. SK hynix closed at 1,134,000 won, off 3.74 per cent. Retail investors were net sellers of 2.16 trillion won while institutions bought 1.7 trillion and foreigners 550.3 billion. The KOSDAQ closed up 0.06 per cent at 737.70, and the won weakened 1.7 to 1,335.8 per dollar.</p>
+<p class="field">What it means</p><p>Retail selling into a dividend deadline is an unhappy combination: the investors most likely to be holding for the payout were the ones who left. Institutions and foreigners took the other side of almost all of it, which is the more useful signal. The professional money read the bill as already in the price.</p>
+<p class="field">Watch next</p><p>Whether foreign buying holds through Tuesday, the first session after the ex-dividend date.</p>
+</div>
+<div class="item">
+<h2>Tokyo slips back under 60,000 while Taipei barely moves</h2>
+<p class="field">What happened</p><p>The Nikkei 225 <a href='https://english.news.cn/20261228/87246b00d94440eebede2687995204d4/c.html'>closed at 59,947.27</a>, down 297.77 points or 0.49 per cent, back below the 60,000 line, while the broader Topix closed up 0.14 per cent at 3,916.57. The selling concentrated in chip equipment, with Advantest and Tokyo Electron both under pressure. Taiwan’s TAIEX <a href='https://focustaiwan.tw/business/202612280008'>closed at 37,870.34</a>, down 169.68 points or 0.45 per cent, on turnover of NT$528.36 billion, with TSMC flat at NT$2,120. London and Sydney were shut for the holiday.</p>
+<p class="field">What it means</p><p>A Topix up and a Nikkei down on the same day is the cleanest available measure of how narrow this selling is. Japan’s exposure sits in the tools rather than the chips, and the tool makers are the ones with servicing revenue inside China to lose.</p>
+<p class="field">Watch next</p><p>Monday is the first full New York session since 24 December; the SOX last closed at 9,743.25 on Christmas Eve.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>A year-end tape with no American close to read</h2>
+<p class="field">What happened</p><p>There is no US close to report. The last full session was Thursday 24 December, itself shortened, and Christmas Day was a holiday, which makes Monday the first full New York session since. Through the European morning <a href='https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/'>S and P 500 futures were down 0.6 per cent</a> and Dow futures 0.3 per cent. The DAX traded up 0.3 per cent at 26,388.17 and the CAC 40 up 0.1 per cent at 8,393.96, both early and neither a close. Brent crude was $88.23 and the US benchmark $80.96. Hong Kong fell 1.4 per cent to 22,383.55; Shanghai was flat at 3,553.67.</p>
+<p class="field">What it means</p><p>Thin books make moves look bigger than the conviction behind them. The honest read of Monday is a market reacting to two headlines, Havana and the chip bill, on a fraction of normal volume, with the year’s positioning long since set. The Asian figures are a single wire; treat them as such.</p>
+<p class="field">Watch next</p><p>Thursday’s close is the year’s last. The Federal Open Market Committee next meets on 26 and 27 January.</p>
+</div>
+<div class="item">
+<h2>EigenQ’s close is due today and is not yet on the record</h2>
+<p class="field">What happened</p><p>Shareholders in Silicon Valley Acquisition Corp. <a href='https://www.sec.gov/Archives/edgar/data/2085659/000121390026132594/ea0316427-8k425_silicon.htm'>approved its combination with EigenQ on 23 December</a>. The company domesticated from the Cayman Islands to Delaware, 21,171,887 Class A shares were redeemed, and &ldquo;approximately $3.4 million remains in the Trust Account.&rdquo; The filing says the company &ldquo;currently expects to consummate the Business Combination on December 28, 2026,&rdquo; with shares and warrants to begin trading on the 29th as EIGQ and EIGQW. No closing filing had appeared on the company’s EDGAR record at press time.</p>
+<p class="field">What it means</p><p>A $3.4 million trust after redemptions means the public shell is contributing almost no cash: the deal is being done for the listing, not the money. That is now the ordinary shape of a quantum-adjacent SPAC, and it leaves the float thin enough that the first days of trading will tell you very little.</p>
+<p class="field">Watch next</p><p>An 8-K confirming the close, and the first EIGQ print on Tuesday.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<p class="quiet" style="margin-top:16px">A genuinely quiet weekend. The only in-window funding copy we could source was Indian, and two of the three items were headlines we could not open. One story follows; we would rather run short than dress up the other two.</p>
+<div class="item">
+<h2>A Bengaluru counter-drone startup raises $5m from the investors it already had</h2>
+<p class="field">What happened</p><p>UNMANND, founded by Yeshwanth Reddy and Hemaditya, <a href='https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252'>raised a $5 million seed</a> led by its existing backers Accel and Speciale Invest, taking total funding to about $7 million after a $2 million pre-seed the same two co-led in September 2025. It builds autonomous counter-drone systems and heavy-lift aerial platforms: its TITAN platforms are deployed with enterprise customers, the FURY interceptor is at proof of concept, and a medium-range loitering munition, FURY-LM, is in internal trials. No valuation was disclosed and the figures come from the company’s own release.</p>
+<p class="field">What it means</p><p>The interesting part is the investor list not changing. Accel and Speciale going again at seed, fifteen months on, with no new name leading, suggests a round about runway rather than price, which in Indian defence tech usually means a procurement timeline the founders can see and outsiders cannot.</p>
+<p class="field">Watch next</p><p>Whether FURY reaches service inside the 12 to 24 months the company claims.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The United States strikes Havana, and publishes nothing about it</h2>
+<p class="field">What happened</p><p>American aircraft struck what Washington calls Cuba’s drone and missile programme before dawn, hitting a military facility and a naval shipyard in the Port of Havana. The account is almost entirely the administration’s own. The President posted on Truth Social at about 2:08 a.m. Eastern that the strike was &ldquo;completely successful&rdquo;, that all offensive weapons &ldquo;have been eliminated and destroyed&rdquo;, and that <a href='https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions'>&ldquo;a much more powerful and severe attack&rdquo;</a> would follow any Cuban move. Pete Hegseth said on X that Cuba had been &ldquo;covertly procuring, assembling, storing, and testing these attack drones&rdquo;, offering no evidence. No casualty figures have been released by either government.</p>
+<p class="field">What it means</p><p>No department has published anything. Twelve hours on there is no release from the Pentagon, Southern Command, the State Department or the White House. There are two social-media posts, and a phrase, &amp;ldquo;precision strikes&amp;rdquo;, that wire reporters attribute to the Pentagon without producing the document. AP reporters at the gates saw ambulances and fire crews go in, and no visible damage. A large gap for an act of war.</p>
+<p class="field">Watch next</p><p>A War Powers notification is due within 48 hours of hostilities. Nothing on the record indicates one has been filed.</p>
+</div>
+<div class="item">
+<h2>Congress had already said no, in both parties and in writing</h2>
+<p class="field">What happened</p><p>The warnings came before the strike. Senator Rand Paul posted on Saturday, &ldquo;Can we not start a new war please, some of us are still trying to stop the last one.&rdquo; Senator Bill Cassidy wrote on Christmas Day that &ldquo;There has been zero effort to make the case that Cuba represents a significant national security risk to the U.S.&rdquo; Representative Hakeem Jeffries said on Saturday that the country &ldquo;must NOT launch military action against Cuba&rdquo;. The only clearly post-strike voice on the record is Representative Pramila Jayapal, who called it an <a href='https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china'>&ldquo;illegal, dangerous escalation&rdquo;</a> that &ldquo;took place despite bipartisan warnings from Congress&rdquo;.</p>
+<p class="field">What it means</p><p>Republican dissent that predates a strike is harder to wave away than opposition dissent that follows one, and Paul and Cassidy put theirs in writing days early. But the Senate is sitting in pro forma sessions until it goes out sine die, so there is no floor on which to force a war powers vote and no quorum with which to force it.</p>
+<p class="field">Watch next</p><p>Senate pro formas fall on Thursday at noon and Sunday at 11:45. A privileged resolution would need the chamber back.</p>
+</div>
+<div class="item">
+<h2>Trump says he will ban remittances to Somalia</h2>
+<p class="field">What happened</p><p>In a separate Sunday post the President said he was <a href='https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers'>&ldquo;directing my Administration to institute a BAN&rdquo;</a> on money transfers from the United States to Somalia, writing that &ldquo;Biden and the Democrats imported hundreds of thousands of Somali SCAMMERS into our Country.&rdquo; No legal authority was named. It lands alongside a 15 February voluntary-departure deadline set by Homeland Security Secretary Markwayne Mullin for Somali refugees, which a federal judge in Massachusetts has temporarily blocked through 8 January. That block is interim relief, not a ruling on the merits. Al Jazeera is the only outlet we could source for the post.</p>
+<p class="field">What it means</p><p>Remittances to Somalia are large against the size of its economy and move mostly as small transfers between relatives. A blanket ban reaches those first and the alleged fraud, if it runs at anything like this scale, last. That is the usual arithmetic of a blunt financial instrument.</p>
+<p class="field">Watch next</p><p>Whether an executive order actually issues, and the 8 January expiry of the Massachusetts block.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Hasina reaches the border and is turned back</h2>
+<p class="field">What happened</p><p>Sheikh Hasina <a href='https://www.daily-sun.com/bangladesh/917055'>reached the zero point of the Petrapole-Benapole crossing</a> on Monday morning and did not enter Bangladesh. She had been received on the Indian side beneath a canopy 400 feet by 100 with more than 300 chairs and a &ldquo;Welcome, Sheikh Hasina&rdquo; banner, and held a press conference at Petrapole. On the Bangladeshi side, BNP and Jamaat-e-Islami activists had taken the intersections after crude bomb explosions, sandbags blocked the checkpost gate and journalists were held 50 to 100 metres back from 8:30 a.m. Between 600 and 650 trucks were stranded. No official explanation has been issued and no agency has claimed the refusal.</p>
+<p class="field">What it means</p><p>Both governments got the outcome they wanted without either having to own it. Dhaka did not have to arrest a former prime minister at a border post in front of cameras, and Delhi did not have to be seen pushing her across. The 26 deaths since mid-November are what the four weeks of brinkmanship cost to arrive at a non-decision.</p>
+<p class="field">Watch next</p><p>She says she will set another date. The chief prosecutor’s standing position is that anyone at the border faces arrest under the crimes-against-humanity law.</p>
+</div>
+<div class="item">
+<h2>Serbia elects a chemistry professor outright</h2>
+<p class="field">What happened</p><p>Radomir Saicic, 65, a chemistry academic and member of the Serbian Academy of Sciences and Arts backed by the student movement, won Sunday’s presidential election in the first round. The election commission’s near-complete count <a href='https://www.clickorlando.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/'>puts him on 84.7 per cent</a> against 8.5 for Ivica Dacic, the Socialist Party leader, on turnout of about 33 per cent of 6.4 million voters. Aleksandar Vucic’s SNS boycotted the vote after being beaten heavily in October’s parliamentary elections. No candidate had conceded at press time. A widely quoted 83.7 per cent is a pollster’s sample, not the official count.</p>
+<p class="field">What it means</p><p>An 84.7 per cent share against a boycott measures who stayed home as much as who won: a third of the electorate voted and the largest party did not stand. The student movement now holds a presidency with real appointment powers and no parliamentary majority of its own to use them with.</p>
+<p class="field">Watch next</p><p>The final certified count, and whether Vucic pursues a return as prime minister.</p>
+</div>
+<div class="item">
+<h2>Three blasts in Dahiyeh, and three incompatible accounts</h2>
+<p class="field">What happened</p><p>Three explosions about a minute apart <a href='https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs'>destroyed buildings in the Madi quarter</a> of Beirut’s southern suburbs shortly after 1:20 a.m. local time, which is roughly 23:20 GMT on Sunday. Two Lebanese security sources told Reuters that suspected Israeli strikes caused the fire. An Israeli army source told Israel Hayom, &ldquo;We are not aware that the attack on Beirut was Israeli,&rdquo; and a military source told Channel 12 that &ldquo;there was no Israeli army air strike in the Beirut area.&rdquo; The Hezbollah lawmaker Ibrahim al-Moussawi told Al-Manar there were &ldquo;no injuries, nor airstrikes or assassinations&rdquo;, blaming a chemical reaction in a fire near a shoe factory.</p>
+<p class="field">What it means</p><p>These accounts are not merely different, they are incompatible: a strike, no strike, and an industrial accident. Hezbollah has reason to deny a strike it cannot answer and Israel has reason to deny one it did not announce, so nobody here is being careless. An AP photographer saw rescuers carrying out injured people, against al-Moussawi’s &amp;ldquo;no injuries&amp;rdquo;. No official casualty count exists.</p>
+<p class="field">Watch next</p><p>Whether the Lebanese army, which called Sunday’s Baalbek strikes &amp;ldquo;hostile air strikes&amp;rdquo;, says anything about these.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener">Google DeepMind - Dedicated cryptanalysis safeguards for Gemini</a></li>
+<li><a href="https://policies.google.com/terms/generative-ai/use-policy/update" target="_blank" rel="noopener">Google - Generative AI Prohibited Use Policy, effective 5 January 2027</a></li>
+<li><a href="https://siliconangle.com/2026/12/27/more-than-50-chinese-payment-firms-targeted-by-hackers-using-ai-tools/" target="_blank" rel="noopener">SiliconANGLE - More than 50 Chinese payment firms targeted</a></li>
+<li><a href="https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml" target="_blank" rel="noopener">GovInfo - BILLSTATUS for S. 6088, 119th Congress</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener">GovInfo - enrolled text of S. 6088</a></li>
+<li><a href="https://www.govinfo.gov/bulkdata/PLAW/119/public" target="_blank" rel="noopener">GovInfo - public laws of the 119th Congress</a></li>
+<li><a href="https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/" target="_blank" rel="noopener">CBS News - Trump says he will not sign the chip export bill</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china" target="_blank" rel="noopener">Al Jazeera - Trump refuses to sign Congress’ chip restriction</a></li>
+<li><a href="https://www.semiconductors.org/sia-statement-on-congressional-passage-of-semiconductor-export-control-legislation" target="_blank" rel="noopener">Semiconductor Industry Association - statement on congressional passage</a></li>
+<li><a href="https://www.koreatimes.co.kr/economy/20261228/kospi-slides-as-us-chip-export-curbs-fuel-trade-fears" target="_blank" rel="noopener">The Korea Times - Kospi slides as US chip export curbs fuel trade fears</a></li>
+<li><a href="https://www.koreajoongangdaily.com/business/kospi-slips-over-2-on-chip-export-curb-woes/13043246" target="_blank" rel="noopener">Korea JoongAng Daily - Kospi slips over 2 per cent on chip export curb worries</a></li>
+<li><a href="https://english.news.cn/20261228/87246b00d94440eebede2687995204d4/c.html" target="_blank" rel="noopener">Xinhua - Tokyo stocks close mixed, Nikkei back below 60,000</a></li>
+<li><a href="https://focustaiwan.tw/business/202612280008" target="_blank" rel="noopener">Focus Taiwan - TAIEX closes down 169.68 points</a></li>
+<li><a href="https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/" target="_blank" rel="noopener">AP via KSAT - Asian shares and US futures slip as a tumultuous year winds down</a></li>
+<li><a href="https://indexes.nasdaqomx.com/Index/History/SOX" target="_blank" rel="noopener">Nasdaq - PHLX Semiconductor Index history</a></li>
+<li><a href="https://www.sec.gov/Archives/edgar/data/2085659/000121390026132594/ea0316427-8k425_silicon.htm" target="_blank" rel="noopener">SEC - EigenQ Holdings 8-K of 23 December 2026</a></li>
+<li><a href="https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252" target="_blank" rel="noopener">Entrackr - UNMANND raises $5m led by Accel and Speciale Invest</a></li>
+<li><a href="https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions" target="_blank" rel="noopener">PBS NewsHour - Trump says the US has launched strikes on Cuba</a></li>
+<li><a href="https://arabnews.com/world/us-strikes-cuba-as-trump-threatens-much-more-powerful-attack-if-havana-responds-3018013" target="_blank" rel="noopener">AP via Arab News - US strikes Cuba as Trump threatens a more powerful attack</a></li>
+<li><a href="https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404" target="_blank" rel="noopener">ABC News Australia - Trump launches a precision strike against Cuba</a></li>
+<li><a href="https://www.stripes.com/theaters/americas/2026-12-28/trump-cuba-strike-23882694.html" target="_blank" rel="noopener">Stars and Stripes - Trump says US struck Cuban military targets</a></li>
+<li><a href="https://www.arabnews.com/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba-3017969" target="_blank" rel="noopener">Reuters via Arab News - Democrats and some Republicans warn against an attack on Cuba</a></li>
+<li><a href="https://www.arabnews.com/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis-3017870" target="_blank" rel="noopener">AFP via Arab News - US military repositions key aircraft near Cuba</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers" target="_blank" rel="noopener">Al Jazeera - Trump threatens a US remittance ban on Somalia</a></li>
+<li><a href="https://www.dailypress.senate.gov/" target="_blank" rel="noopener">Senate Daily Press Gallery - chamber schedule</a></li>
+<li><a href="https://www.daily-sun.com/bangladesh/917055" target="_blank" rel="noopener">Daily Sun - Hasina could not enter Bangladesh despite reaching the zero point</a></li>
+<li><a href="https://www.dhakatribune.com/bangladesh/428816/bnp-jamaat-activists-take-positions-around" target="_blank" rel="noopener">Dhaka Tribune - BNP and Jamaat activists take positions around Benapole</a></li>
+<li><a href="https://en.prothomalo.com/bangladesh/hmiz2pr6pq" target="_blank" rel="noopener">Prothom Alo - preparations at Petrapole for Hasina’s return</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return" target="_blank" rel="noopener">Al Jazeera - deadly riots rock Bangladesh ahead of Hasina’s anticipated return</a></li>
+<li><a href="https://www.clickorlando.com/news/world/2026/12/28/early-official-tally-confirms-student-candidate-saicic-won-serbia-presidency/" target="_blank" rel="noopener">AP via ClickOrlando - early official tally confirms Saicic won the Serbian presidency</a></li>
+<li><a href="https://www.srbija.gov.rs/vest/en/292578/saicic-wins-majority-of-votes-from-2456-polling-stations-processed.php" target="_blank" rel="noopener">Government of Serbia - Saicic wins a majority from 2,456 polling stations processed</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs" target="_blank" rel="noopener">Al Jazeera - three blasts destroy buildings in Beirut’s southern suburbs</a></li>
+<li><a href="https://www.arabnews.com/middle-east/explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says-3017996" target="_blank" rel="noopener">AFP via Arab News - explosions in south Beirut caused by a factory chemical reaction, Hezbollah says</a></li>
+<li><a href="https://www.thenationalnews.com/news/mena/2026/12/28/explosions-in-beirut-caused-by-fire-at-shoe-factory/" target="_blank" rel="noopener">The National - explosions in Beirut caused by a fire at a shoe factory</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-28-daily.pdf">PDF</a></span>
+</div></div></body></html>
