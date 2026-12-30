@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Wednesday, December 30, 2026</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Wednesday, December 30, 2026</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">Two institutions had a chance to check the Havana strike since yesterday’s brief and neither did: the Security Council met and adopted nothing, and the war powers clock ran out with no notification in public view.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>Four states’ AI suit has a docket, and the complaint quantifies the safety-compute gap</h2>
+<p class="field">What happened</p><p>The bipartisan suit filed on 16 December by Rhode Island, Kentucky, New Mexico and New Hampshire is Case 1:26-cv-00944 in the District of Rhode Island, and <a href="https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf">the complaint</a> is now readable. It names 16 entities across ten groups, among them OpenAI, Meta, Anthropic, Google, SpaceX Super Intelligence, DeepSeek, Alibaba, Moonshot AI and Z.AI. It asks the court to declare high-risk AI development an abnormally dangerous activity and a public nuisance, appoint company-funded independent monitors, and require that “at least 10% of computing power” go to safety research. It alleges OpenAI “reneged on its commitment to dedicate 20% of its compute to safety research, instead providing just 1%-2%”, and that Anthropic puts 70 per cent of its compute into research and development, of which 6 per cent goes to safety.</p>
+<p class="field">What it means</p><p>The states are not asking for damages. They are asking a court to run a compute budget. If that survives a motion to dismiss, safety spending stops being a voluntary disclosure and becomes something an auditor checks. We held this item six weeks waiting for a docket number no outlet we trust had published. It was in the filed complaint all along.</p>
+<p class="field">Watch next</p><p>A preliminary-injunction motion targets five of the defendants. Look for the first hearing date.</p>
+</div>
+<div class="item">
+<h2>Meta’s AI chief apologises after a leaked recording contradicts the company line</h2>
+<p class="field">What happened</p><p>The New York Times reported on Tuesday on a recording of Alexandr Wang, Meta’s 29-year-old chief AI officer, speaking to startup founders last summer at an event hosted by the investment firm Greenoaks. Per the Times, Wang said AI would outperform people at building businesses, that firms like Meta could hollow out the economy, and that governments would then redistribute the proceeds. He also used an ableist slur for human beings. Wang <a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/">posted an apology</a> on Tuesday: “Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.” He separately told Fox Business that the Times “used excerpts that are clearly taken out of context”.</p>
+<p class="field">What it means</p><p>Zuckerberg’s public case for AI is that it empowers individual workers. His chief AI officer, in private, described the opposite and treated government redistribution as the fix. Nothing here is policy. It is the clearest sign yet that some of the people building the thing do not believe the story being sold about it.</p>
+<p class="field">Watch next</p><p>Whether Zuckerberg addresses it, and whether the full 45-minute recording surfaces.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>Export controls become law on Friday unsigned, after Trump warned an attack is inevitable</h2>
+<p class="field">What happened</p><p>S. 6088, the Export Controls Modernization Act of 2026, is still not law: no public law package exists for it, and <a href="https://www.whitehouse.gov/presidential-actions/">whitehouse.gov</a> has listed no presidential action since 24 December. It cleared the House 331 to nothing on 21 December, after the Senate passed it by unanimous consent that weekend, as one of five export-control bills. Trump will neither sign nor veto it, so it becomes law at the end of Friday 1 January, with the controls effective the same day. In a written message to cabinet officials and Republican legislators over Christmas, reported by Axios on 27 December, he wrote “Now that attack is inevitable!” and “Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?” Taiwan’s foreign ministry called the remarks erroneous.</p>
+<p class="field">What it means</p><p>The act bans China from buying Nvidia’s Blackwell chips, requires location-verification technology on exported chips and raises penalties. Trump’s objection is not to the controls. It is that enforcing them makes Taiwan worth invading, argued privately to his own party. “Inevitable” is his word; the invasion framing around it is a reporter’s paraphrase.</p>
+<p class="field">Watch next</p><p>A PLAW-119publ package on govinfo.gov is the only test of enactment. None by Friday and it is law anyway.</p>
+</div>
+<div class="item">
+<h2>Moore Threads launches a training chip and a 100,000-GPU architecture two days before the controls bite</h2>
+<p class="field">What happened</p><p>Moore Threads unveiled the MTT S6000 training chip, an MTT T1000 inference part and a supercomputing architecture for clusters of 100,000 GPUs at its Beijing developer conference on Tuesday. <a href="https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/">TechNode reports</a> the company claiming roughly five times the training performance of its S5000 platform for a 16-chip server with 2.3 terabytes of memory; Fortune, also citing the company, puts the gain at three times, so we print both. No production date was given. Fortune has the shares up about 10 per cent early then settling up 0.2 per cent, on third-quarter revenue of 1.6 billion yuan, about 240 million dollars. Chief executive Zhang Jianzhong, quoted by Nikkei Asia, said the S6000 “represents our first major milestone as a fully domestic product designed for training large-scale models”.</p>
+<p class="field">What it means</p><p>Launching two days before the controls take effect is the message. Moore Threads is nowhere near Nvidia, and its founder reportedly puts the compute gap at seven to one. But each generation raises the floor under Chinese AI training, and export controls are what pays for the engineering.</p>
+<p class="field">Watch next</p><p>A production date, and whether the 100,000-GPU architecture gets a named customer.</p>
+</div>
+<div class="item">
+<h2>Singapore charges Megaspeed over 161 million dollars of Nvidia servers; Jakarta denies re-exporting</h2>
+<p class="field">What happened</p><p>Singapore charged the cloud firm Megaspeed International on Monday with two counts alleging a conspiracy to transfer 161 million dollars of Nvidia-powered servers, specifically 512 Dell H800 and 64 Asus H800 machines. Police say five people and seven companies have now been charged in the case. The maximum penalty per count is a fine of one million Singapore dollars or twice the illegal proceeds, whichever is higher. Megaspeed denies chip smuggling. Separately, Indonesia’s chief economic minister Airlangga Hartarto said on Wednesday that “Our position is Nvidia’s semiconductors are used in data centres, not for resale”, after an Indonesian affiliate of Megaspeed was blacklisted this month.</p>
+<p class="field">What it means</p><p>Enforcement has shifted from US agencies to allied jurisdictions, which is what the new act is designed to produce. Singapore prosecuting a company and Jakarta pre-emptively denying re-export, in the week the controls bite, are the same story: transshipment has become a diplomatic liability rather than a commercial opportunity.</p>
+<p class="field">Watch next</p><p>Malaysia’s investigation into the affiliate Speedmatrix, and the US Justice Department probe.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Chips drag Wall Street lower, and our own semiconductor index reference was a day out</h2>
+<p class="field">What happened</p><p><a href="https://mymotherlode.com/news/national/11421179/how-major-us-stock-indexes-fared-tuesday-12-29-2026.html">AP’s index table</a> for Tuesday puts the Dow at 50,455.94, down 25.98 points, the S and P 500 at 7,393.40, down 25.57, the Nasdaq composite at 24,936.33, down 154.30, and the Russell 2000 at 2,686.33, down 5.86. The Philadelphia semiconductor index closed at 9,634.80, down 190.27 points or 1.94 per cent, with Micron off 4.54 per cent. A correction to our own copy: we printed 9,825.07 as Tuesday’s close, and it was Monday’s. London reopened after the Boxing Day substitute and the FTSE 100 closed at 10,945.47, up 7.47 for a seventh straight gain; the DAX ended at 26,493.64 and the CAC 40 at 8,396.09. On Wednesday the Nikkei finished 2026 at 61,060.46, the Kospi fell to 5,177.80 on chip selling and the Taiex closed at 39,075.91.</p>
+<p class="field">What it means</p><p>The whole move is semiconductors. Mega-cap tech sold off into the last sessions of the year, Micron led it down and Seoul inherited it overnight, where SK hynix and Samsung Electronics each fell about 3 per cent. Everything outside chips, a seventh straight London gain included, is year-end drift in thin books.</p>
+<p class="field">Watch next</p><p>Thursday 31 December is the final US session of 2026.</p>
+</div>
+<div class="item">
+<h2>Brent falls more than 2 per cent after an unexpected 8.5 million barrel US crude build</h2>
+<p class="field">What happened</p><p>The American Petroleum Institute reported a rise of 8.5 million barrels in US commercial crude inventories for the week ending 25 December, against a consensus draw of roughly 525,000 barrels. Brent settled at 89.37 dollars on Tuesday, down 78 cents, then fell to 88.43 by 05:10 UTC on Wednesday and 87.36 by 09:56, down 2.3 per cent. West Texas Intermediate was at 77.13, also down 2.3 per cent. Priyanka Sachdeva of Phillip Nova said “The substantial build in US crude inventories reflects a relatively comfortable supply situation within the US.” One wire carried Brent at 86.05 on Wednesday morning; it reconciles with nothing else and we have not used it.</p>
+<p class="field">What it means</p><p>A build of 8.5 million barrels against an expected draw is a miss of roughly nine million, in the week US refiners normally draw stocks down for tax reasons. Either demand is softer than the consensus believes or the holiday week has distorted the series. One week is not a trend, but this one needs explaining.</p>
+<p class="field">Watch next</p><p>The Energy Information Administration’s official weekly, due later on Wednesday, settles it.</p>
+</div>
+<div class="item">
+<h2>Reckitt pays up to 425 million dollars to settle more than 15,000 Enfamil claims</h2>
+<p class="field">What happened</p><p>Reckitt agreed on Wednesday to settle more than 15,000 US claims against its Mead Johnson unit alleging that Enfamil preterm formula causes necrotising enterocolitis, a bowel disease in premature infants with a mortality rate above 20 per cent. The deal covers more than 10,600 filed claims, over 80 per cent of the filed total, plus about 4,400 unfiled, with final payments in 2027 and 2028. Reckitt suspended the remaining 350 million pounds of a 500 million pound buyback to fund it, having completed 150 million. Roughly 600 cases involving about 2,600 claims remain. The company said it “strongly rejects any assertion that Mead Johnson’s products cause NEC”.</p>
+<p class="field">What it means</p><p>Abbott settled around 2,000 lawsuits for 670 million dollars in August, so Reckitt is paying roughly a third as much per claim across seven times the volume, which is a good outcome for Reckitt. Suspending a buyback rather than drawing on cash says the board expects the residual 600 cases to cost real money.</p>
+<p class="field">Watch next</p><p>Whether the remaining cases settle on the same terms or go to trial.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Minus Zero shuts down after five years and about 3 million dollars raised</h2>
+<p class="field">What happened</p><p>The Bengaluru self-driving startup founded by Gagandeep Reehal and Gursimran Kalra is winding down with a team of 20, <a href="https://entrackr.com/snippets/self-driving-tech-startup-minus-zero-to-shut-down-after-five-years-12964292">Entrackr reported</a> on Wednesday. It raised roughly 3 million dollars in total, including a 1.7 million dollar seed in 2022 led by Chiratae Ventures. It shipped a zPod shuttle in 2023, signed a partnership with Ashok Leyland in March 2024 and demonstrated an autopilot tuned to Indian traffic in May 2025. A potential merger or acquisition fell through on undisclosed terms. Reehal wrote in a blog post that “Demonstrating the technology was not the same as building a sustainable business around it”, saying the company underestimated how early it needed paying customers, and that its focus on Indian road conditions became an obstacle to expanding abroad.</p>
+<p class="field">What it means</p><p>The India-specific engineering that made the demos impressive is what made the company hard to sell anywhere else. That is the trap for deep-tech built for a difficult local market: the moat and the ceiling turn out to be the same wall. Five years on 3 million dollars is also a reminder how thin Indian deep-tech funding still is beside consumer internet.</p>
+<p class="field">Watch next</p><p>What actually gets open-sourced, and where the two founders land.</p>
+</div>
+<div class="item">
+<h2>Dvar AI’s first round is revised upward mid-publication, from filings to expectation</h2>
+<p class="field">What happened</p><p>Entrackr reported on Wednesday morning that the Bengaluru business AI-infrastructure startup, founded by Aditya Bansal and Jayesh Jawandhia, is raising a 5 million dollar pre-seed led by General Catalyst. It then revised the figure to 6 million at 12:55 p.m., noting the original had been built from Registrar of Companies filings and that the revision accounts for “additional investments expected in the round”. The filings cover 47.31 crore rupees: 29.57 crore from General Catalyst, about 3.16 million dollars, already received, and 17.74 crore from Picus Capital, about 1.9 million dollars, not yet received. QED Investors and angels also participate. General Catalyst is expected to hold about 14.09 per cent, at a post-money valuation of around 25 million dollars attributed to sources rather than filings.</p>
+<p class="field">What it means</p><p>Worth noticing how the number was made, because this is how most Indian round sizes reach print. The filings are a fact. The 6 million dollars is an expectation. Reported from the registrar before a round closes, the published figure is a forecast wearing a filing’s clothes, and the article slug still says 5 million while the headline says 6.</p>
+<p class="field">Watch next</p><p>The final filing, which will show whether Picus actually sent the 17.74 crore.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The war powers deadline passes with no notification in public view</h2>
+<p class="field">What happened</p><p>The 48-hour clock from the 28 December strike on Cuba expired at roughly 01:57 Eastern on Wednesday. Nothing has appeared on whitehouse.gov, where the latest presidential action is still dated 24 December, and the Senate press office recorded nothing for 29 or 30 December; the chamber has held pro forma sessions only. A report can reach Congress without surfacing in either place, so this is an absence in the channels we can read, not proof none was sent. Eighteen Senate Democrats led by John Hickenlooper <a href="https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf">wrote on 29 December</a> demanding a halt and an unclassified reply by 4 January: “Congress did not authorize this operation, nor was credible evidence presented in advance to justify this illegal strike.” Representative Brian Fitzpatrick, a Republican, said on 28 December that “the required notifications have not occurred”.</p>
+<p class="field">What it means</p><p>The complaint being bipartisan matters more than the signature count. Hakeem Jeffries says House Democrats will move a war powers resolution once the new Congress is sworn in, and the 120th convenes at noon on 3 January, the same day the 119th adjourns sine die. Until then no chamber is in session to receive a notification or to act on its absence.</p>
+<p class="field">Watch next</p><p>The senators’ 4 January reply deadline, and the House floor in the week of 5 January.</p>
+</div>
+<div class="item">
+<h2>Judge Reyes keeps the planning-commission case, and the commission is voting on four projects</h2>
+<p class="field">What happened</p><p>The government moved on Saturday 26 December to have the District of Columbia’s suit over three federal projects treated as unrelated to an earlier case, which would have moved it away from Judge Ana Reyes. She denied it on Monday, finding it “indisputably true” that the cases share “common issues of fact”. The National Capital Planning Commission’s own <a href="https://www.ncpc.gov/docs/final_agendas/FinalAgenda_December312026.pdf">final agenda</a> for its special online meeting at 10 a.m. on Thursday 31 December lists four items, not the three in the suit: the East Potomac Park golf course, the Tidal Basin work, the Lincoln Memorial promenade, and item 3D, an Eisenhower Executive Office Building exterior beautification project submitted by the Executive Office of the President. The agenda says the commission must conclude by the morning of Sunday 3 January.</p>
+<p class="field">What it means</p><p>The fourth item is the one nobody is reporting. The White House has put its own office building before a commission whose authority over the other three projects is in active litigation, with a deadline two days before the new Congress sits. The reassignment attempt and the timetable point the same way.</p>
+<p class="field">Watch next</p><p>Thursday’s vote, and whether the District amends its complaint to cover item 3D.</p>
+</div>
+<div class="item">
+<h2>The Energy Department’s bulk-power rule published on 29 December</h2>
+<p class="field">What happened</p><p>The proposed rule “Securing the United States Bulk-Power System”, document number 2026-26453, carries a Federal Register publication date of 29 December, the date expected when the docket opened. We could not read a permitted full text this run: the government’s own PDF for that document number returned a not-found error and the Federal Register article pages are unreadable to us. Search results suggest a 60-day comment period from publication, but that is unverified and we are not printing it as fact.</p>
+<p class="field">What it means</p><p>The rule governs foreign-sourced equipment in the US grid, the constraint that quietly decides where large data centres can be built and on what hardware. Transformers, breakers and control systems are the long-lead items, and narrowing the supplier list lengthens every queue behind it. Dull, and load-bearing.</p>
+<p class="field">Watch next</p><p>The comment deadline, once a readable text exists.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>The Security Council met on Cuba and adopted nothing</h2>
+<p class="field">What happened</p><p>The Council’s <a href="https://webtv.un.org/en/asset/k1y/k1ybyuilrn">10,314th meeting</a> convened on Tuesday morning and ended with no vote, no resolution, no presidential statement and no veto. Mike Waltz, the US permanent representative, said Trump “will not allow a tottering, destabilizing failed state, the Cuban regime, to become the Houthis of the Caribbean.” Cuba’s Ernesto Soberon Guzman called the charges “utterly slanderous and false”. Britain’s Dame Sarah MacIntosh said the UK had “not seen the evidence that would justify in international law the military action taken on 28 December”. Colombia’s Jose Mauricio Gaona broke from the regional line and defended the strike. Separately, <a href="https://www.eeas.europa.eu/eeas/us-cuba-statement-high-representative-latest-developments-0_en">a European Union statement</a> of 28 December supported by 26 of the 27 member states urged “maximum restraint”; Slovakia alone refused to sign, objecting that the text did not name the United States as the violator of international law. Hungary signed.</p>
+<p class="field">What it means</p><p>Three days on, no institution has produced a binding word. The Council cannot, because the US holds a veto. The EU produced a text so carefully worded that its most Russia-friendly member thought it too soft. CELAC and the Organization of American States, the two bodies with standing in this hemisphere, still have not met. Colombia’s defence hints at why.</p>
+<p class="field">Watch next</p><p>Whether anyone tables a resolution to force the US veto, and whether CELAC or the OAS convene.</p>
+</div>
+<div class="item">
+<h2>Putin says the missile that crossed into Finland was a malfunction</h2>
+<p class="field">What happened</p><p>Speaking to reporters in Moscow on Monday after a call he initiated with President Alexander Stubb, Putin said “I informed my counterpart that this incident was, of course, unintentional,” and said a “technical malfunction caused the missile to deviate from its intended flight path.” He said Russian forces did not have time to act. Finland has still not confirmed what the object was: Stubb said on 25 December it was “highly likely” a Russian cruise missile, and the Finnish Defence Forces called it unidentified. It entered eastern Finland at 11:18 a.m. local on 23 December, engagement was authorised at 11:43 and it was shot down at about 11:53 by an F/A-18 Hornet firing an AIM-120.</p>
+<p class="field">What it means</p><p>The first time Moscow has conceded that one of its weapons crossed a NATO border, and it conceded in the softest available form: a technical fault, an order given too late, regret without liability. Helsinki has pointedly not accepted the identification. At least one major outlet has already hardened “highly likely” into a flat identification. It is not one.</p>
+<p class="field">Watch next</p><p>Whether Finland names the object, and what account Russia gives Stubb in writing.</p>
+</div>
+<div class="item">
+<h2>Russia strikes Kyiv hours before a 48-hour New Year ceasefire</h2>
+<p class="field">What happened</p><p>Ballistic missiles hit Kyiv shortly after midnight on Wednesday, with further explosions between about 2:15 and 2:30 a.m. One person was killed and one wounded in Boryspil, where a warehouse caught fire, and four were injured in Kyiv itself. Kryvyi Rih lost power city-wide and 223 miners were first reported trapped underground; the regional head Oleksandr Vilkul later said 146 remained. Water was cut in four Kyiv districts and Odesa had widespread outages. A 48-hour ceasefire is due to begin at 21:01 UTC on Wednesday, 23:01 in Kyiv. One carrier placed the fatality in Brovary; two others put it in Boryspil and we have followed them.</p>
+<p class="field">What it means</p><p>Hitting the capital’s power and water in the twelve hours before a pause is the familiar pattern: take the damage you can while the window is still open. The trapped miners are the practical test of whether the pause means anything on the ground, because a rescue at depth needs the grid back.</p>
+<p class="field">Watch next</p><p>Whether the pause holds past 21:01 UTC, and the miners at Kryvyi Rih.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://nmdoj.gov/wp-content/uploads/1-Filed-Complaint-12.16.2026-1.pdf" target="_blank" rel="noopener">New Mexico Department of Justice - Filed complaint, State of Rhode Island et al v. OpenAI Foundation et al</a></li>
+<li><a href="https://nmdoj.gov/wp-content/uploads/2-PI-Motion.pdf" target="_blank" rel="noopener">New Mexico Department of Justice - Preliminary injunction motion</a></li>
+<li><a href="https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent" target="_blank" rel="noopener">Rhode Island Attorney General - Bipartisan coalition sues AI companies seeking independent oversight</a></li>
+<li><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener">TechCrunch - Meta has been selling a sunny story about AI</a></li>
+<li><a href="https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces" target="_blank" rel="noopener">Fox Business - Meta AI chief apologizes after leaked audio surfaces</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/PLAW-119publ162/html/PLAW-119publ162.htm" target="_blank" rel="noopener">GovInfo - Public Law 119-162, the highest package currently published</a></li>
+<li><a href="https://www.whitehouse.gov/presidential-actions/" target="_blank" rel="noopener">The White House - Presidential actions, nothing later than 24 December</a></li>
+<li><a href="https://krishnamoorthi.house.gov/media/press-releases/house-unanimously-passes-bipartisan-export-controls-package-including" target="_blank" rel="noopener">US House of Representatives - House unanimously passes bipartisan export controls package</a></li>
+<li><a href="https://www.koreatimes.co.kr/world/20261230/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill" target="_blank" rel="noopener">Korea Times - China blames Taiwan for betraying its own interests over US chip bill</a></li>
+<li><a href="https://focustaiwan.tw/politics/202612280007" target="_blank" rel="noopener">Focus Taiwan - Taiwan rejects erroneous remarks</a></li>
+<li><a href="https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/" target="_blank" rel="noopener">TechNode - Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster</a></li>
+<li><a href="https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/" target="_blank" rel="noopener">Fortune - One of China’s budding Nvidia challengers debuts a new AI training chip</a></li>
+<li><a href="https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges" target="_blank" rel="noopener">Fortune - Singapore hits Megaspeed with criminal charges</a></li>
+<li><a href="https://cp24.com/news/world/2026/12/30/indonesia-says-it-does-not-re-export-nvidia-chips" target="_blank" rel="noopener">CP24 - Indonesia says it does not re-export Nvidia chips</a></li>
+<li><a href="https://mymotherlode.com/news/national/11421179/how-major-us-stock-indexes-fared-tuesday-12-29-2026.html" target="_blank" rel="noopener">AP via My Mother Lode - How major US stock indexes fared, Tuesday 29 December</a></li>
+<li><a href="https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/" target="_blank" rel="noopener">AP via KRMG - How major US stock indexes fared, Monday 28 December</a></li>
+<li><a href="https://indexes.nasdaqomx.com/Index/History/SOX" target="_blank" rel="noopener">Nasdaq OMX - PHLX Semiconductor Sector index history, level field only</a></li>
+<li><a href="https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks" target="_blank" rel="noopener">Korea Times - Kospi ends year on weak note, Kosdaq jumps</a></li>
+<li><a href="https://www.share-talk.com/ftse-100-extends-santa-rally-to-seven-sessions/" target="_blank" rel="noopener">Share Talk - FTSE 100 extends rally to seven sessions</a></li>
+<li><a href="https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-jahresendrally-auf-sparflamme/70709465" target="_blank" rel="noopener">ad-hoc-news - Aktien Frankfurt Schluss, 29 December</a></li>
+<li><a href="https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-a-court-d-elan-le-cac-40-termine-en-tres-legere-baisse-et-met-fin-a-une-serie-de-sept-hausses-consecutives-1176356.html" target="_blank" rel="noopener">TradingSat - Le CAC 40 termine en tres legere baisse</a></li>
+<li><a href="https://focustaiwan.tw/business/202612300014" target="_blank" rel="noopener">Focus Taiwan - Taiex closes up 301.47 points</a></li>
+<li><a href="https://www.thestandard.com.hk/finance/article/352684/Hong-Kong-shares-rise-227-points-at-market-close-as-EV-makers-rally-AI-stocks-tumble" target="_blank" rel="noopener">The Standard - Hong Kong shares rise 227 points at market close</a></li>
+<li><a href="https://www.thenationalnews.com/business/energy/2026/12/30/oil-prices-drop-more-than-1-as-us-inventories-increase/" target="_blank" rel="noopener">The National - Oil prices drop more than 1 per cent as US inventories increase</a></li>
+<li><a href="https://www.brecorder.com/news/40455979/oil-falls-more-than-2-on-rising-us-inventories" target="_blank" rel="noopener">Business Recorder - Oil falls more than 2 per cent on rising US inventories</a></li>
+<li><a href="https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html" target="_blank" rel="noopener">OilPrice - API sees US crude inventories surging</a></li>
+<li><a href="https://www.investegate.co.uk/announcement/rns/reckitt-benckiser-group--rkt/reckitt-resolves-more-than-80-of-filed-nec-claims/9947377" target="_blank" rel="noopener">Investegate - Reckitt resolves more than 80 per cent of filed NEC claims</a></li>
+<li><a href="https://businessplus.ie/news/reckitt-agrees-425m-settlement" target="_blank" rel="noopener">Business Plus - Reckitt agrees 425m settlement</a></li>
+<li><a href="https://entrackr.com/snippets/self-driving-tech-startup-minus-zero-to-shut-down-after-five-years-12964292" target="_blank" rel="noopener">Entrackr - Self-driving tech startup Minus Zero to shut down after five years</a></li>
+<li><a href="https://entrackr.com/exclusive/exclusive-dvar-ai-set-to-raise-maiden-5-mn-round-led-by-general-catalyst-12962614" target="_blank" rel="noopener">Entrackr - Dvar AI set to raise maiden round led by General Catalyst</a></li>
+<li><a href="https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf" target="_blank" rel="noopener">US Senate - Letter to the President on Cuba military action, 29 December</a></li>
+<li><a href="https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/" target="_blank" rel="noopener">CBS News - Cuba strikes live updates, Coons and Fitzpatrick</a></li>
+<li><a href="https://lawandcrime.com/high-profile/doj-asks-court-to-unrelate-a-case-so-judge-reyes-cant-keep-ruling-against-trump-in-her-court/" target="_blank" rel="noopener">Law and Crime - Justice Department asks court to unrelate a case</a></li>
+<li><a href="https://www.ncpc.gov/docs/final_agendas/FinalAgenda_December312026.pdf" target="_blank" rel="noopener">National Capital Planning Commission - Final agenda, 31 December 2026</a></li>
+<li><a href="https://webtv.un.org/en/asset/k1y/k1ybyuilrn" target="_blank" rel="noopener">UN Web TV - Security Council, 10314th meeting, Cuba</a></li>
+<li><a href="https://news.un.org/en/story/2026/12/1169085" target="_blank" rel="noopener">UN News - Security Council meets on the US strike in Cuba</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law" target="_blank" rel="noopener">Al Jazeera - UN Security Council members spar over US strike on Cuba</a></li>
+<li><a href="https://www.arabnews.com/world/the-us-will-not-let-cuba-become-houthis-of-the-caribbean-envoy-tells-un-security-council-3018219" target="_blank" rel="noopener">Arab News - The US will not let Cuba become Houthis of the Caribbean, envoy tells Security Council</a></li>
+<li><a href="https://www.eeas.europa.eu/eeas/us-cuba-statement-high-representative-latest-developments-0_en" target="_blank" rel="noopener">European External Action Service - US and Cuba, statement by the High Representative</a></li>
+<li><a href="https://www.kyivpost.com/post/94177" target="_blank" rel="noopener">Kyiv Post - EU statement on Cuba, Slovakia the holdout</a></li>
+<li><a href="https://www.cbsnews.com/news/russia-finland-vladimir-putin-missile-crossed-border/" target="_blank" rel="noopener">CBS News - Putin says Russian missile crossed the Finnish border</a></li>
+<li><a href="https://www.twz.com/air/finnish-f-a-18-hornet-shot-down-unidentified-craft-in-first-air-to-air-engagement-since-world-war-ii" target="_blank" rel="noopener">The War Zone - Finnish Hornet shot down unidentified craft</a></li>
+<li><a href="https://defence-blog.com/finnish-hornet-shoots-down-drone-that-crossed-from-russia/" target="_blank" rel="noopener">Defence Blog - Finnish Hornet shoots down craft that crossed from Russia</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground" target="_blank" rel="noopener">Al Jazeera - Russian attacks on Ukraine kill at least one, trap miners underground</a></li>
+<li><a href="https://www.kyivpost.com/post/94222" target="_blank" rel="noopener">Kyiv Post - Russia strikes the Kyiv region hours before the ceasefire</a></li>
+<li><a href="https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/" target="_blank" rel="noopener">Kyiv Independent - Casualties and blackouts as Russia targets Kyiv</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2026-12-30-daily.pdf">PDF</a></span>
+</div></div></body></html>
