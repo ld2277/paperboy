@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Friday, January 1, 2027</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Friday, January 1, 2027</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">A federal planning commission spent New Year’s Eve voting through the President’s golf course and signing away its own authority over the Lincoln Memorial, sixty hours before its composition flips — and what it did with the fourth item on its agenda is still not known.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>OpenAI’s agents claim a Riemann result that mathematicians say they cannot yet follow</h2>
+<p class="field">What happened</p><p>TechCrunch reported on 31 December, citing New York Times reporting, that OpenAI set AI agents loose on open problems in mathematics and computer science this autumn and that they produced a technique the piece calls “tensor geometry”, used to resolve the Riemann hypothesis. The route reportedly began with logic circuits in computer chips, moved through a major algebra problem, and ended at the 1859 conjecture. Leading mathematicians are described as not yet fully understanding the method. It lands roughly three weeks after an Anthropic researcher claimed a Riemann proof using Claude by an entirely different route, and the same day a Stanford researcher’s AI-free proof appeared.</p>
+<p class="field">What it means</p><p>Nobody outside the companies has checked either machine proof. What is new here is not a settled theorem but a refereeing problem: two rival AI proofs of the same conjecture, by methods their own authors call opaque, and no independent verification of either. A great deal of cryptography rests on number theory of exactly this kind, which is why a proof nobody can read is not a curiosity.</p>
+<p class="field">Watch next</p><p>Whether any mathematician outside OpenAI or Anthropic verifies either proof.</p>
+</div>
+<div class="item">
+<h2>SK’s chairman opens 2027 telling staff to “vigorously spin the AI flywheel”</h2>
+<p class="field">What happened</p><p>SK Group chairman Chey Tae-won used a New Year message to group staff on 1 January to cast SK as a full-stack AI company, citing capabilities “spanning semiconductors, infrastructure, energy and services”. He told employees to “vigorously spin the AI flywheel” and said the group “must go beyond adding AI to familiar management practices and redesign how a company works from the ground up”. No figures, targets or investment numbers accompanied it, and it is a company’s account of its own internal message.</p>
+<p class="field">What it means</p><p>SK owns SK Hynix, which had one of 2026’s best years anywhere in memory, so the chairman’s framing carries more weight than most New Year messages. The tell is the second half: redesigning how the company works is an admission that the memory windfall has not changed the operating model underneath it. Read it as pressure on SK’s other businesses rather than a new chip strategy.</p>
+<p class="field">Watch next</p><p>Samsung chairman Lee Jae-yong’s New Year CEO dinner on 2 January.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>The chip index ends 2026 up 31.9 per cent while Nvidia falls 27.7 per cent</h2>
+<p class="field">What happened</p><p>The Philadelphia Semiconductor Index closed 2026 at <a href="https://news.cnyes.com/news/id/6710487">9,339.92, down 151.43 points or 1.60 per cent</a> on the final session, but up 31.9 per cent across the year — about five times the S AND P 500’s gain. Inside it the dispersion was extreme. Nvidia fell 27.7 per cent over 2026 and more than 41 per cent in the fourth quarter alone, its first calendar-year decline since 2022, while memory ran hard: Micron up roughly 150 per cent and SanDisk about 192 per cent on Kobeissi data carried by the Commercial Times. Micron fell for a ninth consecutive session into the close.</p>
+<p class="field">What it means</p><p>A chip index up a third while its largest constituent falls more than a quarter means the money moved, not that it left. Memory is scarce and priced accordingly; accelerators are abundant enough to argue about. For anyone pricing the residual value of installed GPUs, a 41 per cent quarterly fall in the reference name matters more than the index does.</p>
+<p class="field">Watch next</p><p>Nvidia’s next quarterly results, and the first 2027 memory contract prices.</p>
+</div>
+<div class="item">
+<h2>The export-control act becomes law unsigned, and still has no public law number</h2>
+<p class="field">What happened</p><p>S. 6088, the Export Controls Modernization Act of 2026, takes effect on 1 January without the President’s signature. The Senate passed it by unanimous consent on 20 December and the House 331-0 on 21 December; on 27 December Trump said he would not sign but would “allow this misguided Legislation to move forward”. Counsel at Hogan Lovells and at Troutman Pepper Locke both put the effective date at 1 January. The <a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm">enrolled text is published</a>, but no public law package exists on govinfo at any slot from 119publ163 through 119publ170, so the act has no number yet.</p>
+<p class="field">What it means</p><p>The substance is wider than a chip law: quadrupled penalties, a ten-year look-back on violations, and new authority over remote access to controlled technology. Most of it phases in through Commerce rulemaking between sixty days and a year out, so 1 January changes the legal exposure rather than the compliance workload.</p>
+<p class="field">Watch next</p><p>The first Bureau of Industry and Security rulemaking under it, and the public law number when govinfo posts it.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<div class="item">
+<h2>Wall Street closes 2026 with a fourth straight down day and its narrowest year in four</h2>
+<p class="field">What happened</p><p>All four US benchmarks fell on 31 December, the last session of the year. The <a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967">S AND P 500 lost 65.83 points, or 0.9 per cent, to 7,265.61</a>; the Dow dropped 441.73 to 49,520.78; the Nasdaq Composite fell 236.65 to 24,493.17; the Russell 2000 lost 23.73 to 2,621.44. For the year the S AND P gained 6.1 per cent, the Dow 3 per cent, the Nasdaq 5.4 per cent and the Russell 5.6 per cent — and it was the S AND P’s fourth straight losing month, its longest such streak since 2011.</p>
+<p class="field">What it means</p><p>Three years of double-digit gains ended in a year that was positive and unhappy. The equal-weight S AND P rose 11.4 per cent against the headline index’s 6.1 per cent, which says the largest companies were the drag rather than the engine — an inversion of 2023 through 2025.</p>
+<p class="field">Watch next</p><p>The FOMC on 26-27 January, its first meeting since December’s hike to 4.00-4.25 per cent.</p>
+</div>
+<div class="item">
+<h2>Oil jumps 7 per cent into the close on a report of fresh Iran strikes; Brent ends 2026 up 48 per cent</h2>
+<p class="field">What happened</p><p>March Brent <a href="https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/">settled at 90.33 dollars a barrel, up 6.01 or 7.1 per cent</a>, and February WTI at 80.87, up 5.9 per cent, after the New York Times reported — citing unnamed US and Israeli officials — that Trump is seriously weighing a return to major strikes on Iran. Brent finished 2026 about 48 per cent above its 60.85 settle a year earlier, the biggest annual gain since 2021. Hours after the settlement, at Mar-a-Lago, Trump told reporters “Nothing imminent. But Iran is misbehaving”, and, asked about backing Israeli strikes, “You’ll be hearing about it.”</p>
+<p class="field">What it means</p><p>The move rests on one outlet’s anonymous sourcing in the thinnest session of the year; Saxo Bank’s Ole Hansen said holiday illiquidity likely exacerbated it. The 48 per cent year is not thin, though. That is twelve months of risk premium that never came out, and the Hormuz disruption underneath it is unresolved.</p>
+<p class="field">Watch next</p><p>Whether “nothing imminent” survives the first week of January.</p>
+</div>
+<div class="item">
+<h2>London books a sixth straight annual gain; Paris barely moves</h2>
+<p class="field">What happened</p><p>The <a href="https://www.lse.co.uk/news/londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years-9vcbz3crbq3ptdq.html">FTSE 100 closed 2026 at 10,954.1</a>, up 10.3 per cent for the year — a sixth consecutive annual gain and, on the Reuters wire’s count, the longest run in 37 years. Energy did it: BP rose 34.6 per cent and Shell 43.2 per cent, making oil the index’s largest 2026 contributor. The FTSE 250 added 10.1 per cent, its best year in five. Paris <a href="https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026">closed at 8,378</a>, up just 2.80 per cent for 2026 excluding dividends, 6.15 per cent with them reinvested.</p>
+<p class="field">What it means</p><p>A seven-and-a-half point gap between London and Paris in one year is mostly a sector accident: London is long oil, Paris is long luxury and banks. Autos and banking were the only two FTSE 350 sectors to finish 2026 lower.</p>
+<p class="field">Watch next</p><p>The ECB on 4 February, its first decision since the 17 December increase took effect.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>The FAA takes a warrant over an AI air-traffic startup, the government’s last equity grab of 2026</h2>
+<p class="field">What happened</p><p>The FAA <a href="https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart">announced on 31 December</a> that it has taken a cashless warrant in Air Space Intelligence, the Boston company whose AI software helps manage air traffic, alongside the roughly 875 million dollar, twelve-year contract it awarded in June for the SMART and Flow Management Data and Services systems. The agency’s own release states no percentage; the Wall Street Journal reported the warrant covers up to 10 per cent, relayed by TechCrunch. Administrator Bryan Bedford said the deal “ensures that as we invest in new technology taxpayers have an opportunity to share in the future value it creates”. ASI raised 325 million dollars at a 3 billion dollar valuation in October.</p>
+<p class="field">What it means</p><p>Federal equity in private companies is now routine — an independent tracker counts about thirty positions, the Cato Institute forty-four if you include public companies and proposed deals. A warrant costs nothing up front and obliges nothing, which is precisely why it spreads: it is the cheapest available way to look like a shareholder.</p>
+<p class="field">Watch next</p><p>A serving air traffic controller’s whistleblower complaint alleging SMART was rolled out too fast.</p>
+</div>
+<div class="item">
+<h2>183 new unicorns in 2026, most of them tied to AI</h2>
+<p class="field">What happened</p><p>TechCrunch’s <a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are">year-end tally</a>, built on Crunchbase and PitchBook estimates, lists 183 US venture-backed companies that crossed a billion dollar valuation in 2026 — although its own headline says “nearly 190”. Most are AI-adjacent, spanning models, chips, data centres, drug discovery and defence. December alone added seventeen, among them Blue Origin at over 140 billion dollars, Atom Computing at 5.9 billion and Discovery Loop at roughly 10 billion. The piece gives no 2025 comparison and no exact AI count.</p>
+<p class="field">What it means</p><p>A count assembled from two commercial databases of estimated valuations is a weather report, not a census, and the valuations are explicitly estimates. What it does show is concentration: when most of a year’s unicorns sit inside one theme, the cohort is a single bet rather than a portfolio.</p>
+<p class="field">Watch next</p><p>Whether any of December’s seventeen raise a down round in the first quarter.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>A planning commission voted through the President’s projects hours before its composition flips</h2>
+<p class="field">What happened</p><p>The National Capital Planning Commission sat from 10:00 a.m. Eastern on 31 December and ran past midnight. On the four items of its <a href="https://www.ncpc.gov/docs/final_agendas/FinalAgenda_December312026.pdf">final agenda</a> it approved preliminary and final plans for the East Potomac Park Golf Links 7-4, approved the Tidal Basin draft master plan 6-4, and — instead of approving comments on the Lincoln Memorial Promenade, which is what that agenda proposed — voted 6-4 to waive its approval authority over the project, leaving it able only to suggest. Every tally is the Associated Press’s alone. Chairman Mark Paoletta was explicit: “It is no secret that the composition of this commission will change at noon on January 3rd, from 8 to 4 to 6 to 6.” Nearly five hours of public comment ran against the projects.</p>
+<p class="field">What it means</p><p>The waiver is the consequential act and the least reported one. An approval can be litigated; handing away the statutory power to approve cannot easily be reclaimed by a differently composed commission. Paoletta’s own arithmetic explains the calendar better than any critic has.</p>
+<p class="field">Watch next</p><p>The commission reconvenes Saturday 2 January at 6 p.m. Eastern, virtually, to confirm an executive committee and amend its bylaws on tied-vote minimums.</p>
+</div>
+<div class="item">
+<h2>What the approvals do not allow: construction at East Potomac is still enjoined</h2>
+<p class="field">What happened</p><p>Judge Ana Reyes denied the District of Columbia’s request for a temporary restraining order against the commission voting, on Wednesday 30 December, on standing — expressly without reaching legality, allowing that the votes “may, as plaintiffs insist, be unlawful”. Separately, a preliminary injunction in a suit brought in February by the DC Preservation League and two local golfers against Interior and the Park Service halts construction at the golf course for the duration of that case, and her 30 December order says it remains in full force. DC Attorney General Brian Schwalb said beforehand he was “prepared to act if these projects are actually approved through a rushed and illegal New Years Eve vote.”</p>
+<p class="field">What it means</p><p>Approvals granted, ground still frozen, and no court has ruled on whether any of it is lawful — both orders are interim. The fourth agenda item, repainting the Eisenhower Executive Office Building for the Executive Office of the President, has no reported outcome at all: the AP says the vote divided federal from local members, 7News says it had not been reached as of 11 p.m.</p>
+<p class="field">Watch next</p><p>Whether Schwalb files, and whether the commission posts an action record for the EEOB item.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>Raul Castro speaks for the first time since the strike on Havana</h2>
+<p class="field">What happened</p><p>Raul Castro — former president, out of office since 2018 and still Cuba’s most influential figure — marked the Revolution’s 68th anniversary in Granma on 1 January with his first remarks since the US attack on the La Habana Naval Shipyard, saying Cuba can overcome all obstacles, per AFP. Two days earlier Manuel Cuesta Morua, who chairs the Council for the Democratic Transition in Cuba, was <a href="https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest">released after 57 hours held incommunicado</a>, charged with incitement, fined 7,000 pesos and put under indefinite house arrest. He was one of seven detained; Al Jazeera, alone, counts at least 73 repression incidents across ten provinces since the attacks.</p>
+<p class="field">What it means</p><p>Havana’s answer to being bombed is an anniversary message from a man who left office in 2018, which is itself information about who speaks for Cuba now. The detentions say more. Releasing the one prisoner whose case drew a UN urgent-action request, and no others, is a calculation about visibility, not a change of policy.</p>
+<p class="field">Watch next</p><p>Whether CELAC or the OAS convenes — neither has met since the strikes.</p>
+</div>
+<div class="item">
+<h2>New Year addresses set three positions for 2027: victory, a pause, and a Party Congress</h2>
+<p class="field">What happened</p><p>Putin, addressing troops on 31 December, called them “true sons and daughters of the Fatherland” and said “we know that together we will win”, while saying nothing at all about the holiday truces. Zelensky did not name the ceasefire but did refer to it: “This pause is no coincidence. It is meant to let us feel the silence.” He said Ukraine is negotiating with Washington for 100 new F-16s, will launch the FREYJA anti-ballistic programme with European partners, and “we will have Gripens in February to shoot down the glide bombs”. Xi put China’s 2026 GDP at a projected 148 trillion yuan, announced the Party’s 21st National Congress for this year, and cited the China-Russia-US “Declaration toward Peace” agreed at Shenzhen on 19 November.</p>
+<p class="field">What it means</p><p>Three leaders, three uses of the same night. Putin framed the war as won-in-progress and the truce as beneath mention. Zelensky put hardware and dates into a speech, which is what you do when you need allies to act rather than sympathise. Xi’s GDP figure is Beijing’s own projection, and the declaration’s operative verbs are “recognised” and “committed to”.</p>
+<p class="field">Watch next</p><p>21:01 UTC tonight, when the second holiday pause lapses; a third is scheduled 5 to 7 January.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-thursday-12312026-139288967" target="_blank" rel="noopener">Associated Press - Major US stock indexes fared Thursday 12/31/2026</a></li>
+<li><a href="https://news.cnyes.com/news/id/6710487" target="_blank" rel="noopener">Anue cnyes - US close and full-year scoreboard, 1 January</a></li>
+<li><a href="https://news.tvbs.com.tw/world/4073702" target="_blank" rel="noopener">TVBS - CNA wire, SOX close with point change</a></li>
+<li><a href="https://www.ftnn.com.tw/news/610060" target="_blank" rel="noopener">FTNN - SOX full-year corroboration</a></li>
+<li><a href="https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today" target="_blank" rel="noopener">Kiplinger - Dow slides 441 points in final session of 2026</a></li>
+<li><a href="https://pro.thestreet.com/market-commentary/the-sp-500-ends-a-winning-year-with-a-losing-streak-not-seen-since-2011" target="_blank" rel="noopener">TheStreet Pro - The S AND P 500 ends a winning year with a losing streak not seen since 2011</a></li>
+<li><a href="https://uk.investing.com/news/stock-market-news/nvidia-closes-2026-down-28-erases-13-trillion-in-value-5056577" target="_blank" rel="noopener">Investing.com - Nvidia closes 2026 down 28 per cent</a></li>
+<li><a href="https://www.ctee.com.tw/news/20261231700147-439901" target="_blank" rel="noopener">Commercial Times - 2026 chip scoreboard, Kobeissi data</a></li>
+<li><a href="https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/" target="_blank" rel="noopener">The National - Brent posts biggest annual gain in five years as Iran looms over 2027</a></li>
+<li><a href="https://squawknews.com/news/1175023-brent-crude-futures-settle-at-90-33-bbl-up-6-01-7-13" target="_blank" rel="noopener">SquawkNews - Brent crude futures settle at 90.33, up 6.01, 7.13 per cent</a></li>
+<li><a href="https://squawknews.com/news/1175012-nymex-wti-crude-futures-settle-at-80-87-a-barrel-up-4-51-5-91" target="_blank" rel="noopener">SquawkNews - NYMEX WTI crude futures settle at 80.87, up 4.51, 5.91 per cent</a></li>
+<li><a href="https://mansfield.energy/2026/12/31/oil-prices-jump-6-on-the-final-day-of-2026/" target="_blank" rel="noopener">Mansfield Energy - Oil prices jump 6 per cent on the final day of 2026</a></li>
+<li><a href="https://www.irishtimes.com/business/markets/2026/12/31/oil-prices-jump-5-amid-reports-us-is-weighing-new-iran-strikes/" target="_blank" rel="noopener">The Irish Times - Oil prices jump 5 per cent amid reports US is weighing new Iran strikes</a></li>
+<li><a href="https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063" target="_blank" rel="noopener">ABC News - Iran live updates, 31 December</a></li>
+<li><a href="https://www.lse.co.uk/news/londons-ftse-100-ends-2026-over-10-up-setting-longest-win-streak-in-37-years-9vcbz3crbq3ptdq.html" target="_blank" rel="noopener">London South East - Reuters, FTSE 100 ends 2026 over 10 per cent up</a></li>
+<li><a href="https://www.moneyvox.fr/bourse/actualites/111948/cac-40-en-baisse-ce-qui-est-attendu-en-2027-le-journal-de-la-bourse-du-jeudi-31-decembre-2026" target="_blank" rel="noopener">MoneyVox - AFP, Paris close and 2026 full year</a></li>
+<li><a href="https://www.boursedirect.fr/fr/actualites/categorie/paris/cac40-cloture-l-annee-sans-saveur-bourse-direct-dda312d47d4b3ce26471a09901a061ae526e33f0" target="_blank" rel="noopener">Bourse Direct - CAC 40 2025 close, the full-year base</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener">govinfo - S. 6088 enrolled, Export Controls Modernization Act of 2026</a></li>
+<li><a href="https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/" target="_blank" rel="noopener">Troutman Pepper Locke - The Export Controls Modernization Act is not just a chip law</a></li>
+<li><a href="https://www.hlc.com/en/publications/us-congress-passes-the-export-controls-modernization-act-of-2026" target="_blank" rel="noopener">Hogan Lovells - US Congress passes the Export Controls Modernization Act of 2026</a></li>
+<li><a href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" target="_blank" rel="noopener">TechCrunch - AI is coming up with math that even experts find strange</a></li>
+<li><a href="https://www.ajupress.com/view/20270101103204077" target="_blank" rel="noopener">Aju Press - SK chairman Chey Tae-won New Year message</a></li>
+<li><a href="https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/" target="_blank" rel="noopener">TechCrunch - The government squeezes in one more startup stake before 2027</a></li>
+<li><a href="https://www.faa.gov/newsroom/trumps-transportation-department-signs-groundbreaking-deal-air-space-intelligence-smart" target="_blank" rel="noopener">FAA - Transportation Department signs deal with Air Space Intelligence</a></li>
+<li><a href="https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are" target="_blank" rel="noopener">TechCrunch - Nearly 190 new unicorns were minted in 2026</a></li>
+<li><a href="https://www.ncpc.gov/docs/final_agendas/FinalAgenda_December312026.pdf" target="_blank" rel="noopener">NCPC - Final agenda, special meeting 31 December 2026</a></li>
+<li><a href="https://www.cbs19news.com/news/planning-commission-approves-trump-s-dc-golf-course-project-despite-overwhelming-public-opposition/article_cced95a2-6e77-560a-872f-bb15af225ff8.html" target="_blank" rel="noopener">Associated Press - Planning commission approves Trump’s DC golf course project</a></li>
+<li><a href="https://wjla.com/features/7news-stories/ncpc-holds-special-meeting-on-trumps-dc-projects-including-east-potomac-golf-links" target="_blank" rel="noopener">7News WJLA - NCPC holds special meeting on Trump’s DC projects</a></li>
+<li><a href="https://www.boston.com/news/politics/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition/" target="_blank" rel="noopener">Boston.com - Planning commission approves Trump’s DC golf course despite opposition</a></li>
+<li><a href="https://courthousenews.com/judge-says-trumps-special-new-years-eve-meeting-must-go-on-as-planned/" target="_blank" rel="noopener">Courthouse News - Judge says Trump’s special New Year’s Eve meeting must go on as planned</a></li>
+<li><a href="https://www.cbsnews.com/news/trump-ncpc-lincoln-memorial-dc-golf-course-hearing-new-years-eve/" target="_blank" rel="noopener">CBS News - Trump, NCPC, Lincoln Memorial and DC golf course hearing</a></li>
+<li><a href="https://www.thedailystar.net/news/world/news/raul-castro-says-cuba-can-overcome-all-obstacles-first-remarks-us-attack-4375131" target="_blank" rel="noopener">The Daily Star - AFP, Raul Castro says Cuba can overcome all obstacles</a></li>
+<li><a href="https://www.pbs.org/newshour/world/cuba-releases-opposition-activist-detained-after-u-s-strike-placing-him-under-house-arrest" target="_blank" rel="noopener">PBS NewsHour - AP, Cuba releases opposition activist detained after US strike</a></li>
+<li><a href="https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says" target="_blank" rel="noopener">Al Jazeera - Cuba opposition leader released after 57-hour detention</a></li>
+<li><a href="https://diariodecuba.com/derechos-humanos/1798715464_70527.html" target="_blank" rel="noopener">Diario de Cuba - Cuesta Morua arrest, release and fine</a></li>
+<li><a href="https://www.lawfaremedia.org/article/trump-submits-to-congress-war-powers-report-on-cuba-strikes" target="_blank" rel="noopener">Lawfare - Trump submits to Congress war powers report on Cuba strikes</a></li>
+<li><a href="https://meduza.io/en/news/2026/12/31/putin-tells-russian-troops-together-we-will-win-in-new-year-s-address" target="_blank" rel="noopener">Meduza - Putin tells Russian troops together we will win</a></li>
+<li><a href="https://www.president.gov.ua/en/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061" target="_blank" rel="noopener">President of Ukraine - New Year address</a></li>
+<li><a href="https://censor.net/en/news/4041637/zelenskyy-delivers-a-new-year-s-address-to-ukrainians" target="_blank" rel="noopener">Censor.net - Zelensky delivers a New Year address to Ukrainians</a></li>
+<li><a href="https://english.www.gov.cn/news/202612/31/content_WS6b364107c6d00ca5f9a0f2e6.html" target="_blank" rel="noopener">The State Council of China - Xi Jinping New Year message, full text</a></li>
+<li><a href="https://www.channelstv.com/2026/11/20/china-us-russia-issue-declaration-toward-peace-after-first-summit/" target="_blank" rel="noopener">Channels TV - China, US and Russia issue Declaration toward Peace</a></li>
+<li><a href="https://mod.gov.ua/en/news/major-pow-exchange-another-350-ukrainian-defenders-return-home-ahead-of-the-new-year" target="_blank" rel="noopener">Ministry of Defence of Ukraine - Another 350 defenders return home</a></li>
+<li><a href="https://mod.gov.ua/en/news/prisoner-exchanges-in-2026-3-681-ukrainians-brought-home" target="_blank" rel="noopener">Ministry of Defence of Ukraine - Prisoner exchanges in 2026, 3,681 brought home</a></li>
+<li><a href="https://www.ukrinform.net/rubric-society/4200739-ukraine-brings-home-3738-citizens-from-russian-captivity-in-2026.html" target="_blank" rel="noopener">Ukrinform - Ukraine brings home 3,738 citizens from Russian captivity in 2026</a></li>
+<li><a href="https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect" target="_blank" rel="noopener">Meduza - New Year ceasefire between Russia and Ukraine takes effect</a></li>
+<li><a href="https://militarnyi.com/en/news/ukraine-brings-home-another-350-defenders-from-russian-captivity/" target="_blank" rel="noopener">Militarnyi - Ukraine brings home another 350 defenders</a></li>
+<li><a href="https://investinglive.com/education/why-is-march-brent-cheaper-than-february-oil-s-2-price-gap-explained/" target="_blank" rel="noopener">InvestingLive - Why March Brent is cheaper than February</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2027-01-01-daily.pdf">PDF</a></span>
+</div></div></body></html>

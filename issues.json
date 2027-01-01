@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-01",
+  "kind": "daily",
+  "dateline": "Friday, January 1, 2027",
+  "month": "January 2027",
+  "href": "issues/2027-01-01-daily.html",
+  "pdf": "pdf/2027-01-01-daily.pdf",
+  "standfirst": "A federal planning commission spent New Year\u2019s Eve voting through the President\u2019s golf course and signing away its own authority over the Lincoln Memorial, sixty hours before its composition flips \u2014 and what it did with the fourth item on its agenda is still not known."
+ },
+ {
   "date": "2026-12-31",
   "kind": "daily",
   "dateline": "Thursday, December 31, 2026",
