@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paperboy">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#FFF1E5">
+<link rel="apple-touch-icon" href="../icon.png">
+<title>Paperboy — Saturday, January 2, 2027</title>
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: #FFF1E5; color: #33302E;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 17px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 680px; margin: 0 auto; padding: 28px 24px 64px; }
+a { color: #0D7680; text-decoration: none; border-bottom: 1px solid #C5D9DB; }
+a:hover { border-bottom-color: #0D7680; }
+
+/* ---- masthead ---- */
+.rule-hair { border: 0; border-top: 1px solid #E0D5CB; margin: 0; }
+.rule-heavy { border: 0; border-top: 2px solid #33302E; margin: 0; }
+.masthead { text-align: center; padding: 14px 0 10px; }
+.masthead h1 {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', Times, serif; font-size: 40px; font-weight: 700;
+  letter-spacing: -0.5px; margin: 0 0 6px;
+}
+.dateline {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 2px; color: #66605C; margin: 0;
+}
+.standfirst {
+  font-style: italic; font-size: 18px; color: #66605C;
+  margin: 22px 0 0; line-height: 1.5;
+}
+
+/* ---- jump links ---- */
+.jump {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin: 22px 0 0; padding: 0; list-style: none;
+}
+.jump a {
+  display: inline-block; font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700;
+  color: #E3120B; border: 1px solid #E0D5CB; border-radius: 2px;
+  padding: 7px 11px; min-height: 34px; line-height: 20px;
+}
+.jump a:hover { border-color: #E3120B; }
+
+/* ---- sections ---- */
+.section { margin-top: 40px; scroll-margin-top: 12px; }
+.topic {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #E3120B;
+  margin: 18px 0 0;
+}
+.item { margin-top: 26px; }
+.item h2 {
+  font-size: 22px; font-weight: 700; line-height: 1.25;
+  margin: 0 0 10px;
+}
+.item h2 .num {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; color: #E3120B;
+  letter-spacing: 1px; vertical-align: 3px; margin-right: 8px;
+}
+/* .item p resets margins below, so this needs the extra class to win */
+.item p.field, .field {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin: 20px 0 4px;
+}
+.item p { margin: 0; }
+.quiet { color: #66605C; font-style: italic; }
+
+/* ---- long-form (weekly) ---- */
+.longform p { margin: 0 0 16px; }
+.longform p.drop::first-letter {
+  font-size: 54px; float: left; line-height: 0.85;
+  padding: 4px 7px 0 0; color: #E3120B; font-weight: 700;
+}
+.pull {
+  font-style: italic; font-size: 21px; line-height: 1.4;
+  border-left: 3px solid #E3120B; padding-left: 16px;
+  margin: 24px 0; color: #33302E;
+}
+.cal { list-style: none; padding: 0; margin: 12px 0 0; }
+.cal li { padding: 8px 0; border-bottom: 1px solid #E0D5CB; }
+.cal .when {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.2px; color: #E3120B; display: block;
+}
+
+/* ---- footer ---- */
+.sources {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12.5px; color: #66605C; line-height: 1.9;
+  list-style: none; padding: 0; margin: 12px 0 0;
+}
+.sources li { margin-bottom: 2px; }
+.foot {
+  margin-top: 48px; padding-top: 14px; border-top: 1px solid #E0D5CB;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C;
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+}
+.foot a { color: #66605C; border-bottom-color: #E0D5CB; }
+
+/* ---- archive ---- */
+.issue { padding: 16px 0; border-bottom: 1px solid #E0D5CB; }
+.issue a.t { font-size: 20px; font-weight: 700; color: #33302E; border: 0; }
+.issue .meta {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  letter-spacing: 1.5px; color: #66605C; margin-top: 6px;
+}
+.issue .peek {
+  font-style: italic; color: #66605C; font-size: 16px;
+  line-height: 1.5; margin: 6px 0 0;
+}
+.badge { color: #E3120B; font-weight: 700; }
+.month {
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11px; text-transform: uppercase;
+  font-weight: 700; letter-spacing: 2px; color: #66605C;
+  margin: 36px 0 0; padding-bottom: 8px; border-bottom: 2px solid #33302E;
+}
+
+/* ---- phone ---- */
+@media (max-width: 480px) {
+  body { font-size: 17px; }
+  .wrap { padding: 20px 18px 56px; }
+  .masthead h1 { font-size: 31px; }
+  .dateline { font-size: 10px; letter-spacing: 1.4px; }
+  .standfirst { font-size: 17px; }
+  .item h2 { font-size: 20px; }
+  .section { margin-top: 34px; }
+}
+
+/* ---- print: ⌘P from the page still behaves ---- */
+@media print {
+  body { font-size: 11pt; }
+  .jump, .foot { display: none; }
+  .item, .issue { break-inside: avoid; page-break-inside: avoid; }
+  .item h2, .topic, .field { break-after: avoid; page-break-after: avoid; }
+  p, div { orphans: 3; widows: 3; }
+  a { border: 0; }
+}
+</style>
+</head><body><div class="wrap">
+
+<hr class="rule-hair">
+<div class="masthead"><h1>PAPERBOY</h1><p class="dateline">Saturday, January 2, 2027</p></div>
+<hr class="rule-heavy">
+<p class="standfirst">The United States and Israel reopened full-scale war on Iran on New Year’s Day, and by Saturday morning Iranian missiles and drones had drawn air-defence fire from six of its neighbours.</p>
+<ul class="jump"><li><a href="#ai">AI</a></li><li><a href="#semiconductors">Semiconductors</a></li><li><a href="#business">Business</a></li><li><a href="#startups">Startups</a></li><li><a href="#us">US</a></li><li><a href="#world-politics">World Politics</a></li></ul>
+<div class="section" id="ai">
+<hr class="rule-hair"><p class="topic">AI</p>
+<div class="item">
+<h2>New York’s frontier-AI law takes effect, with six names on a public register</h2>
+<p class="field">What happened</p><p>The Responsible AI Safety and Education Act came into force on 1 January, creating the first US state register of frontier AI developers. The Department of Financial Services’ <a href="https://www.dfs.ny.gov/digit/public-reporting">DIGIT unit</a> lists six: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence, the company formerly known as xAI. Covered developers have 72 hours to report a serious safety incident to the state, and 24 hours to notify law enforcement where there is imminent risk of death or serious injury. Reports are exempt from New York’s freedom-of-information law. Penalties run to 1 million dollars for a first violation and 3 million thereafter, brought by the attorney general, against a “large developer” threshold of 500 million dollars in prior-year revenue. Illinois’s Artificial Intelligence Safety Measures Act took effect the same day, with third-party audits required from January 2028.</p>
+<p class="field">What it means</p><p>The register is the instrument here, not the fine: 1 million dollars is under a fifth of a per cent of the revenue floor that triggers coverage. What New York now has is a named list and a 72-hour clock, which is the apparatus a subpoena works through. DIGIT is funded entirely by assessments on the companies it supervises.</p>
+<p class="field">Watch next</p><p>DIGIT’s first annual report, due 1 January 2028. California’s Government Operations Agency has recommended cutting its own 15-day reporting deadline to 48 hours.</p>
+</div>
+<div class="item">
+<h2>River AI publishes a 2.66-trillion-parameter base model and says four people trained it in 60 days</h2>
+<p class="field">What happened</p><p>River AI released <a href="https://river.ai/river-1-base">River-1-Base</a> on 31 December with open weights: 2.66 trillion total parameters, 52.8 billion active per token, a native one-million-token context. The company says a team of four trained it in about 60 days on 2,304 Nvidia GB300 GPUs — roughly 1.38 million GPU-hours and 15.42 trillion tokens — for about 7.5 million dollars at an illustrative 5.45 dollars an hour. Every performance and cost figure is River’s own. Its headline benchmark, 0.1856 bits per byte against DeepSeek-V4 Pro Base at 0.2413, is scored on River’s private eval set, and no independent evaluator had published a score at release. River took 1.1 billion dollars in August 2026, co-led by General Catalyst and AMP, when it was two months old.</p>
+<p class="field">What it means</p><p>The claim worth testing is not the parameter count but the cost. If a frontier-scale base model really lands for single-digit millions, the moat moves from compute to data and evaluation. Note what the “four people” framing leaves out: a 2,304-GPU allocation is not a garage.</p>
+<p class="field">Watch next</p><p>An independent score on a public eval set. Until one exists, treat the bits-per-byte figure as marketing.</p>
+</div>
+</div>
+<div class="section" id="semiconductors">
+<hr class="rule-hair"><p class="topic">Semiconductors</p>
+<div class="item">
+<h2>The export-control act is in force, and the next bills are harder</h2>
+<p class="field">What happened</p><p>The Export Controls Modernization Act of 2026 took effect on 1 January by arithmetic rather than announcement: presented to the President on 21 December and never signed, it became law after ten days, Sundays excepted, with Senate pro forma sessions defeating a pocket veto. The enrolled text carries no general effective-date clause, so it takes effect on enactment; no public law number has appeared. It raises the maximum civil penalty from 300,000 to 1.2 million dollars and the maximum fine from twice to four times transaction value, gives Commerce and State 150 days to jointly certify a list of compliant allies, and funds at least 30 export control officers at diplomatic posts for five years. Trump, announcing on 27 December that he would not sign, said the Act “is not necessary, and does serious damage to our relationship with China.”</p>
+<p class="field">What it means</p><p>A law the President declined to sign and cannot now stop is an unusual place to start an enforcement regime. The 150-day allied-certification clock is the provision to watch: it is where Washington turns its own rules into other countries’ rules, and where Tokyo and Brussels have already objected.</p>
+<p class="field">Watch next</p><p>Commerce’s software rule. Secretary Howard Lutnick told Senate Banking on 17 December that the department is working on a requirement for chipmakers to embed “the equivalent of a GPS in their software that says when it goes to China, it breaks and shuts down,” and that “you’ll see that over the next month.”</p>
+</div>
+<div class="item">
+<h2>Lai Ching-te answers Trump’s “Chips are made in China (Taiwan!)” with TSMC’s American fabs</h2>
+<p class="field">What happened</p><p>In a question-and-answer session after his New Year’s Day address, Taiwan’s president called Trump’s 27 December post — “Remember, almost all Chips are made in China (Taiwan!)” — “basically not factual,” and turned the foundry’s US build-out into the argument: “TSMC’s investment in the United States is proof that Taiwan is Taiwan and China is China. Otherwise, China would not have allowed TSMC to invest in the U.S.” He added that “the Republic of China and the People’s Republic of China are not subordinate to each other.” In the same remarks Lai set out a ten-year, 100-billion-dollar government-and-private plan for sovereign AI infrastructure and two gigawatts of advanced compute. A 14-billion-dollar arms package came up in a reporter’s question, not in Lai’s answer, and has not been approved in Washington.</p>
+<p class="field">What it means</p><p>Lai is using the one Taiwanese asset Washington cannot ignore as a sovereignty argument, and it is a narrower claim than it sounds: it rests on Beijing’s permission not having been required. He did not address Trump’s apparent tilt towards Beijing at all.</p>
+<p class="field">Watch next</p><p>Whether the arms package is approved, and what TSMC says about 2027 capital spending at its January earnings call.</p>
+</div>
+</div>
+<div class="section" id="business">
+<hr class="rule-hair"><p class="topic">Business</p>
+<p class="quiet" style="margin-top:16px">Markets were shut on 1 January and it is Saturday. The first 2027 session in New York is Monday 4 January, so there are no closes to report and nothing to compare them with. One story matters, and it is a price that has not printed yet.</p>
+<div class="item">
+<h2>Oil is expected to gap up on Monday after the strikes on Iran</h2>
+<p class="field">What happened</p><p>March Brent settled at 90.33 dollars on Thursday 31 December, up 6.01 or 7.1 per cent on reports of an imminent attack; February WTI settled at 80.87, up 4.51. Brent finished 2026 about 48 per cent higher, its best year since 2021, after peaking near 126 dollars in April. Those settlements preceded Friday evening’s strikes and Saturday’s Iranian retaliation against Gulf states, none of which any market has priced. Traffic through Hormuz was already impaired: Kpler put the seven days to 29 December at 10.9 million barrels a day, about two-thirds of a pre-war 17.1 million, with the UAE and Saudi Arabia shifting volume to pipelines to Fujairah and Yanbu. The IEA’s December report projected a 2.5-million-barrel surplus for 2027, cut from 3.8 million, assuming Middle East output recovers.</p>
+<p class="field">What it means</p><p>That surplus was the entire bear case for 2027 and it always rested on a recovery that has now been bombed twice. With Iranian missiles landing on Emirati and Qatari soil, the risk premium stops being about Iranian barrels alone and starts being about everything shipped past Iran.</p>
+<p class="field">Watch next</p><p>Monday’s open. Umud Shokri of George Mason University expects Brent to “approach 95 dollars a barrel in the coming days” and says whether it holds above 100 “will largely depend on the extent of Iran’s retaliation”; Vanda Insights’ Vandana Hari expects a rally at the open.</p>
+</div>
+</div>
+<div class="section" id="startups">
+<hr class="rule-hair"><p class="topic">Startups</p>
+<div class="item">
+<h2>Indian startup funding falls 62 per cent in the first week of the year</h2>
+<p class="field">What happened</p><p>Entrackr’s weekly tracker counts eight Indian startups raising 74.58 million dollars in the week to 2 January, down 62.3 per cent from 197.6 million across 19 companies the week before, and about a third of the eight-week average. Growth and late stage took 60.2 million across four deals; early stage 14.38 million across four. The largest disclosed item is Zepto’s first tranche of a pre-IPO placement, 444.36 crore rupees of convertible preference shares to ten investors including Glade Brook, Goodwater and Avra. ProcMart took 50 crore from Fundamentum and Alteria; Masai School 47.2 crore; Uppercase 29.06 crore in a continuing Series B. Separately, Dvar AI raised a 6-million-dollar pre-seed co-led by General Catalyst and Picus Capital, and the defence-tech firm UNMANND took 5 million led by Accel and Speciale Invest.</p>
+<p class="field">What it means</p><p>One holiday week proves nothing on its own, and the comparison week was unusually strong. The shape is more telling than the total: four of eight deals were e-commerce, and the biggest single line is a pre-IPO placement rather than growth capital.</p>
+<p class="field">Watch next</p><p>Whether the second week reverts to the 215-million-dollar average. Zepto’s remaining tranches will say more about its IPO than the first one did.</p>
+</div>
+<div class="item">
+<h2>Minus Zero shuts down after five years building autonomous driving in Bengaluru</h2>
+<p class="field">What happened</p><p>The autonomous-vehicle startup is closing after raising about 3 million dollars in total, including a 1.7-million-dollar seed led by Chiratae Ventures in 2022. It is the only shutdown in the week’s Indian tracker, alongside two acquisitions: MoveInSync agreed to buy all of MTAP Technologies for an undisclosed sum, and Honasa Consumer, Mamaearth’s parent, approved taking a further 26 per cent of Couch Commerce for 85 crore rupees.</p>
+<p class="field">What it means</p><p>Three million dollars over five years was never going to build self-driving, and that is the point: the capital needed to stay in this category rose far faster than Indian seed rounds did. The survivors will be the ones selling software into somebody else’s vehicles.</p>
+<p class="field">Watch next</p><p>Whether Chiratae and the other 2021-22 deep-tech vintages write down more of the cohort this quarter.</p>
+</div>
+</div>
+<div class="section" id="us">
+<hr class="rule-hair"><p class="topic">US</p>
+<div class="item">
+<h2>The planning commission approved all four Washington projects, and reconvenes tonight on tie-break rules</h2>
+<p class="field">What happened</p><p>The National Capital Planning Commission’s roughly 15-hour New Year’s Eve meeting ended with East Potomac Park Links approved 7-4 on partisan lines and three items at 6-4: the Lincoln Memorial promenade, the Tidal Basin seawalls and — the item whose outcome was unclear for two days — the Eisenhower Executive Office Building painting, which <a href="https://abcnews.com/Politics/planning-commission-approves-trump-golf-plan-projects-marathon/story?id=139292613">ABC News reports</a> was voted on and approved. One member was absent and another present only for the golf vote, which is why the tallies fell short of the commission’s 8-4 split and why several outlets reported no result at all. On the promenade the commission did not approve plans; it voted to waive its approval authority altogether. It reconvenes online at 6 p.m. Eastern on Saturday on two items: confirming Mayor Janeese Lewis George to the executive committee, and a bylaws amendment on tied votes.</p>
+<p class="field">What it means</p><p>The bylaw is the whole game. Under the proposal a tied vote is referred to the three-member executive committee, where “a majority vote of that Committee is the final decision of the Commission” — and two of the three are Trump appointees. Ties become likely tomorrow, which is why this is being done tonight.</p>
+<p class="field">Watch next</p><p>Tonight’s vote. Council Chairman Phil Mendelson objects that “an amendment to the bylaws requires at least a month’s notice. And the only notice we have of this is today.” Lewis George was sworn in as the District’s eighth elected mayor at 9 a.m. Saturday, nine hours before the meeting that decides whether to seat her.</p>
+</div>
+<div class="item">
+<h2>The 120th Congress convenes tomorrow, and Washington’s planning board goes to 6-6</h2>
+<p class="field">What happened</p><p>Both chambers convene at noon Eastern on Sunday 3 January under the Twentieth Amendment, with Democrats taking the House 260-175 and holding 56 Senate seats. At the same moment the planning commission’s composition flips from 8-4 to 6-6, because two of its twelve seats follow the House majority. Robert White, the District’s House delegate-elect, on the bylaws push: “They are trying to change the rules at literally the last moment in order to push through the president’s agenda.”</p>
+<p class="field">What it means</p><p>Nothing about the commission’s membership is discretionary on Sunday, which is why the fight has been compressed into the 48 hours before it. A 6-6 board either deadlocks or routes decisions to a three-person committee, and which of those it does is being settled tonight.</p>
+<p class="field">Watch next</p><p>A pro forma session at 16:45 UTC on 3 January, then sine die for the 119th. Eighteen senators’ reply deadline on Cuba falls on 4 January, as does a separate request from Senator Coons; the commission’s regular January meeting is on the 7th.</p>
+</div>
+</div>
+<div class="section" id="world-politics">
+<hr class="rule-hair"><p class="topic">World Politics</p>
+<div class="item">
+<h2>The United States and Israel reopen full-scale war on Iran, and Iran fires on the Gulf</h2>
+<p class="field">What happened</p><p>Strikes began on the evening of Friday 1 January under the Israeli name <a href="https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime/">Operation True Alliance</a>; US Central Command calls its own half a resumption of Operation Epic Fury. Blasts were reported in Tehran, Mashhad, Qom, Isfahan and Karaj, and Iran’s atomic energy body says Fordow was struck. CENTCOM confirmed on the record that it dropped a GBU-43 “mother of all bombs” on an island used by the Revolutionary Guard, which CBS places at Farsi Island. US officials say B-1 bombers flew from American bases. Iran fired ballistic missiles at Israel, which closed its airspace, then at its neighbours: Qatar, the United Arab Emirates, Saudi Arabia, Jordan, Kuwait and Oman all say their air defences engaged.</p>
+<p class="field">What it means</p><p>The ceasefire that collapsed in July 2026 held a six-month stalemate in place; what has replaced it is a regional air war in which Gulf states hosting US forces are taking fire on their own soil. The UAE’s Anwar Gargash calls it another Iranian “mistake” — the language of a state that does not want to be a belligerent.</p>
+<p class="field">Watch next</p><p>Whether Iran moves against shipping or energy infrastructure; Trump’s threat to obliterate its economy is explicitly conditional on that. Casualties are each party’s own account — Iranian state television says eight died in Mashhad against Fars’s two, and Dubai one Indian national killed by interception debris.</p>
+</div>
+<div class="item">
+<h2>Ukraine’s New Year pause expired on schedule and Russia resumed strikes within hours</h2>
+<p class="field">What happened</p><p>The second of three declared pauses ran to 23:01 Kyiv time on 1 January, which is 21:01 UTC; missile alerts went up across northern and central Ukraine within minutes. Ukraine’s air force says that from 18:00 Russia launched 107 Shahed and Gerbera drones, 46 of them jet-powered, plus Kh-59 and Kh-69 missiles, and that 92 had been downed or disabled by 08:00. The general staff counts 9,775 violations across the 48 hours, with 16 civilians killed; Russia alleges 4,007 Ukrainian ones.</p>
+<p class="field">What it means</p><p>Both sides kept the headline commitment and comprehensively broke its spirit — what a confidence-building measure looks like when neither wants the blame for ending one. That no missiles or glide bombs were used while it held is the part Washington will cite.</p>
+<p class="field">Watch next</p><p>The third pause, where sources disagree: Kyiv Independent has it starting late on 5 January, Al Jazeera 5 to 7 January, US European Command 6-7 January. A final 500-for-500 prisoner exchange is tentatively set for 7 January.</p>
+</div>
+<div class="item">
+<h2>Four US intelligence chiefs sign a Cuba assessment that stops short of calling it a threat</h2>
+<p class="field">What happened</p><p>A letter dated 31 December and released on 1 January — signed by Director of National Intelligence Jay Clayton, CIA Director John Ratcliffe, NSA Director General Joshua Rudd and DIA Director Lieutenant General James Adams III — went to the congressional intelligence committees. It says Cuba has pursued unmanned systems since at least 2019, relying on China, Russia, Iran and Nicaragua, but that “Cuba is not capable of producing many advanced components” and that the agencies’ ability to assess the programme is limited. It alleges no imminent attack and no active plot.</p>
+<p class="field">What it means</p><p>The closest thing to an on-the-record US assessment since the strike, and it is a capability letter rather than a damage assessment. Four signatures beneath “not capable of producing many advanced components” is an awkward document to have signed days after bombing the facilities that make them.</p>
+<p class="field">Watch next</p><p>A battle damage assessment and any independent casualty count — there is still neither. CELAC and the OAS have still not met. The House votes on a Cuba war powers resolution on 5 January.</p>
+</div>
+</div>
+<div class="section" id="sources">
+<hr class="rule-hair"><p class="topic">Sources</p>
+<ul class="sources">
+<li><a href="https://www.dfs.ny.gov/digit/public-reporting" target="_blank" rel="noopener">NY Department of Financial Services - DIGIT public reporting register</a></li>
+<li><a href="https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101" target="_blank" rel="noopener">NY DFS - RAISE Act press release, 1 January 2027</a></li>
+<li><a href="https://fortune.com/article/hochul-raise-act-ai-safety-72-hours-openai-google-spacex/" target="_blank" rel="noopener">Fortune - Hochul, the RAISE Act and the 72-hour rule</a></li>
+<li><a href="https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf" target="_blank" rel="noopener">California Government Operations Agency - AI Safety in 2026 and Beyond</a></li>
+<li><a href="https://river.ai/river-1-base" target="_blank" rel="noopener">River AI - River-1-Base launch post</a></li>
+<li><a href="https://techcrunch.com/2026/08/11/general-catalyst-leads-1-1b-round-into-2-month-old-river-ai/" target="_blank" rel="noopener">TechCrunch - General Catalyst leads 1.1bn dollar round into two-month-old River AI</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm" target="_blank" rel="noopener">govinfo - Export Controls Modernization Act of 2026, enrolled bill</a></li>
+<li><a href="https://www.techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee/" target="_blank" rel="noopener">Tech Policy Press - transcript of Secretary Lutnick to Senate Banking</a></li>
+<li><a href="https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/" target="_blank" rel="noopener">Reason - the chip crackdown is just getting started</a></li>
+<li><a href="https://focustaiwan.tw/politics/202701010007" target="_blank" rel="noopener">Focus Taiwan - Lai Ching-te on TSMC and Trump</a></li>
+<li><a href="https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/" target="_blank" rel="noopener">The National - oil prices expected to surge after latest strikes on Iran</a></li>
+<li><a href="https://energynow.com/2027/01/oil-enters-2027-after-massive-year-end-rally-wti-gains-41-and-brent-48-in-2026/" target="_blank" rel="noopener">EnergyNow - oil enters 2027 after a year-end rally, with contract months named</a></li>
+<li><a href="https://www.nyse.com/markets/hours-calendars" target="_blank" rel="noopener">NYSE - 2027 hours and holiday calendar</a></li>
+<li><a href="https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264" target="_blank" rel="noopener">Entrackr - funding and acquisitions in Indian startups, 28 December to 2 January</a></li>
+<li><a href="https://abcnews.com/Politics/planning-commission-approves-trump-golf-plan-projects-marathon/story?id=139292613" target="_blank" rel="noopener">ABC News - planning commission approves Trump golf plan and other projects</a></li>
+<li><a href="https://www.ncpc.gov/docs/Memorandum_for_Continued_Meeting_Agenda_January_2,_2027.pdf" target="_blank" rel="noopener">NCPC - memorandum for continued meeting agenda, 2 January 2027</a></li>
+<li><a href="https://www.nbcwashington.com/news/local/ncpc-tiebreaker-trump/4202089/" target="_blank" rel="noopener">NBC4 Washington - the NCPC tie-break proposal</a></li>
+<li><a href="https://janeesefordctransition.com/2026/12/janeese-lewis-george-inauguration-a-day-for-the-people/" target="_blank" rel="noopener">Janeese Lewis George transition - inauguration schedule</a></li>
+<li><a href="https://www.idf.il/en/mini-sites/iran-israel-war-2027/idf-us-military-launch-joint-operation-against-the-iranian-terror-regime/" target="_blank" rel="noopener">IDF - joint Israeli and US operation against Iran</a></li>
+<li><a href="https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far" target="_blank" rel="noopener">Al Jazeera - US and Israel attack Iran again, what we know so far</a></li>
+<li><a href="https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes" target="_blank" rel="noopener">Al Jazeera - alerts issued as Iran attacks Gulf nations</a></li>
+<li><a href="https://cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran" target="_blank" rel="noopener">CBS News - live updates on the US airstrikes on Iran</a></li>
+<li><a href="https://www.thenationalnews.com/news/uae/2027/01/02/gargash-condemns-renewed-iranian-attacks-on-uae-and-gulf-neighbours/" target="_blank" rel="noopener">The National - Gargash condemns renewed Iranian attacks on the UAE and Gulf neighbours</a></li>
+<li><a href="https://www.timesofisrael.com/liveblog_entry/eisenkot-operation-aims-at-inflicting-significant-long-term-damage-on-irans-accelerated-nuclear-and-military-efforts/" target="_blank" rel="noopener">Times of Israel - Eisenkot on the aims of the operation</a></li>
+<li><a href="https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends" target="_blank" rel="noopener">Al Jazeera - missile alerts across Ukraine after the New Year ceasefire ends</a></li>
+<li><a href="https://kyivindependent.com/new-year-passes-without-mass-russian-attack-despite-moscows-9-775-ceasefire-violations-military-says/" target="_blank" rel="noopener">Kyiv Independent - New Year passes without a mass Russian attack despite 9,775 violations</a></li>
+<li><a href="https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html" target="_blank" rel="noopener">LB.ua - Russia attacks Ukraine overnight</a></li>
+<li><a href="https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/" target="_blank" rel="noopener">CBS News - intelligence officials declassify Cuba drone programme details for Congress</a></li>
+<li><a href="https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504" target="_blank" rel="noopener">ABC News - US intelligence officials on Cuba moving forward rapidly on drones</a></li>
+<li><a href="https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990" target="_blank" rel="noopener">ABC Australia - Cuba says drones at the bombed military site are strictly for defence</a></li>
+<li><a href="https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth" target="_blank" rel="noopener">Samsung Newsroom - acquisition of Modexus Solutions</a></li>
+</ul></div>
+<div class="foot">
+<span><a href="../archive.html">Archive</a></span>
+<span><a href="../pdf/2027-01-02-daily.pdf">PDF</a></span>
+</div></div></body></html>
